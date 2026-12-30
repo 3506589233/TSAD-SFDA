@@ -1,0 +1,12 @@
+{
+ "runs": 1064,
+ "rescored": 1043,
+ "metric_error": 2.220446049250313e-16,
+ "summary_error": 2.220446049250313e-16,
+ "published_pairs": 278,
+ "physical_recovery_steps": 984186,
+ "alignment_steps": 166600,
+ "raw_score_files": 728,
+ "seal_items": 2189,
+ "mean_abs_macro_convention": 0.0001941531747605974
+}

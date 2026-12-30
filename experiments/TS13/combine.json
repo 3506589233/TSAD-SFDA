@@ -1,0 +1,79 @@
+{
+ "time": 1798655034.2911816,
+ "count": 63,
+ "signals": {
+  "machine-1-2": {
+   "coverage": 0.9369755022463339,
+   "trace_ratio": 0.17890022879620396,
+   "mae": 12.648407936096191,
+   "N_H_gradient_ratio": 14.361997139464137,
+   "N_marginal_cosine": -0.9531910419464111,
+   "combo_trace_ratio": 0.1731073169024714,
+   "combo_mae": 11.092569351196289,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-3": {
+   "coverage": 0.9364063890183452,
+   "trace_ratio": 0.21837908287350458,
+   "mae": 14.828445434570312,
+   "N_H_gradient_ratio": 4.955686560381212,
+   "N_marginal_cosine": -0.9427906274795532,
+   "combo_trace_ratio": 0.20892849958163362,
+   "combo_mae": 12.273947715759277,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-4": {
+   "coverage": 0.9346380310924726,
+   "trace_ratio": 0.23058983617566778,
+   "mae": 11.466691970825195,
+   "N_H_gradient_ratio": 13.982575675494399,
+   "N_marginal_cosine": -0.9861693382263184,
+   "combo_trace_ratio": 0.23215924639582033,
+   "combo_mae": 8.444375991821289,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-5": {
+   "coverage": 0.9350588833347454,
+   "trace_ratio": 0.2166796691739924,
+   "mae": 21.21843719482422,
+   "N_H_gradient_ratio": 5.83466725093194,
+   "N_marginal_cosine": -0.9960612058639526,
+   "combo_trace_ratio": 0.2094508688370267,
+   "combo_mae": 20.26420783996582,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-6": {
+   "coverage": 0.9354360083089576,
+   "trace_ratio": 0.18031575242293113,
+   "mae": 12.593490600585938,
+   "N_H_gradient_ratio": 1.4080873017368096,
+   "N_marginal_cosine": -0.9375828504562378,
+   "combo_trace_ratio": 0.16772247488997918,
+   "combo_mae": 9.43491268157959,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-8": {
+   "coverage": 0.9354633670918259,
+   "trace_ratio": 0.2111979442166825,
+   "mae": 26.854516983032227,
+   "N_H_gradient_ratio": 0.8145172578282258,
+   "N_marginal_cosine": -0.7183003425598145,
+   "combo_trace_ratio": 0.21787756768419725,
+   "combo_mae": 33.24560546875,
+   "combo_coverage": 1.0,
+   "pass": false
+  }
+ },
+ "alerts": {
+  "coverage_lt_95": 6,
+  "trace_lt_25": 6,
+  "gradient_ratio_gt_3": 4,
+  "conflict": 6
+ },
+ "proposal": null
+}

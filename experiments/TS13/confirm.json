@@ -1,0 +1,79 @@
+{
+ "time": 1798661680.8399122,
+ "count": 196,
+ "signals": {
+  "machine-1-2": {
+   "coverage": 0.9343759712921363,
+   "trace_ratio": 0.16191068451847898,
+   "mae": 8.255257606506348,
+   "N_H_gradient_ratio": 11.690483130716197,
+   "N_marginal_cosine": -0.9705634713172913,
+   "combo_trace_ratio": 0.1545900272494013,
+   "combo_mae": 8.020793914794922,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-3": {
+   "coverage": 0.9344292392210031,
+   "trace_ratio": 0.17522001667682321,
+   "mae": 11.85448408126831,
+   "N_H_gradient_ratio": 4.838212045531884,
+   "N_marginal_cosine": -0.9575341939926147,
+   "combo_trace_ratio": 0.16538038369518998,
+   "combo_mae": 10.859195550282797,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-4": {
+   "coverage": 0.9337908247553691,
+   "trace_ratio": 0.1802838322769739,
+   "mae": 9.88765017191569,
+   "N_H_gradient_ratio": 7.0919573318449665,
+   "N_marginal_cosine": -0.9562355081240336,
+   "combo_trace_ratio": 0.18625819242579478,
+   "combo_mae": 7.296736717224121,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-5": {
+   "coverage": 0.9333079160665368,
+   "trace_ratio": 0.19219525380505445,
+   "mae": 18.567609469095867,
+   "N_H_gradient_ratio": 6.806055152181181,
+   "N_marginal_cosine": -0.8693623940149943,
+   "combo_trace_ratio": 0.1851175997896022,
+   "combo_mae": 17.50183169047038,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-6": {
+   "coverage": 0.9339381350064295,
+   "trace_ratio": 0.15516431679100462,
+   "mae": 9.259635925292969,
+   "N_H_gradient_ratio": 3.818797226506151,
+   "N_marginal_cosine": -0.8763964573542277,
+   "combo_trace_ratio": 0.1469948865635074,
+   "combo_mae": 8.800902525583902,
+   "combo_coverage": 1.0,
+   "pass": false
+  },
+  "machine-1-8": {
+   "coverage": 0.9330621354012175,
+   "trace_ratio": 0.19728724540312317,
+   "mae": 21.601176579793293,
+   "N_H_gradient_ratio": 5.068006850694004,
+   "N_marginal_cosine": -0.39074544111887616,
+   "combo_trace_ratio": 0.19202398448117988,
+   "combo_mae": 23.037170728047688,
+   "combo_coverage": 1.0,
+   "pass": false
+  }
+ },
+ "alerts": {
+  "coverage_lt_95": 6,
+  "trace_lt_25": 6,
+  "gradient_ratio_gt_3": 6,
+  "conflict": 6
+ },
+ "proposal": "retain TS9 UU"
+}

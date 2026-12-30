@@ -1,0 +1,191 @@
+[
+ {
+  "machine": "machine-1-2",
+  "seed": 42,
+  "N": 23594,
+  "visits": 2.712554039162499,
+  "distinct": 22107,
+  "coverage": 0.9369755022463339,
+  "repeat": 0.654578125
+ },
+ {
+  "machine": "machine-1-2",
+  "seed": 1234,
+  "N": 23594,
+  "visits": 2.712554039162499,
+  "distinct": 22043,
+  "coverage": 0.9342629482071713,
+  "repeat": 0.655578125
+ },
+ {
+  "machine": "machine-1-2",
+  "seed": 2026,
+  "N": 23594,
+  "visits": 2.712554039162499,
+  "distinct": 21987,
+  "coverage": 0.9318894634229041,
+  "repeat": 0.6564531250000001
+ },
+ {
+  "machine": "machine-1-3",
+  "seed": 42,
+  "N": 23603,
+  "visits": 2.7115197220692284,
+  "distinct": 22102,
+  "coverage": 0.9364063890183452,
+  "repeat": 0.6546562499999999
+ },
+ {
+  "machine": "machine-1-3",
+  "seed": 1234,
+  "N": 23603,
+  "visits": 2.7115197220692284,
+  "distinct": 22036,
+  "coverage": 0.9336101343049612,
+  "repeat": 0.6556875
+ },
+ {
+  "machine": "machine-1-3",
+  "seed": 2026,
+  "N": 23603,
+  "visits": 2.7115197220692284,
+  "distinct": 22028,
+  "coverage": 0.9332711943397026,
+  "repeat": 0.6558125
+ },
+ {
+  "machine": "machine-1-4",
+  "seed": 42,
+  "N": 23607,
+  "visits": 2.711060278730885,
+  "distinct": 22064,
+  "coverage": 0.9346380310924726,
+  "repeat": 0.65525
+ },
+ {
+  "machine": "machine-1-4",
+  "seed": 1234,
+  "N": 23607,
+  "visits": 2.711060278730885,
+  "distinct": 22038,
+  "coverage": 0.9335366628542382,
+  "repeat": 0.65565625
+ },
+ {
+  "machine": "machine-1-4",
+  "seed": 2026,
+  "N": 23607,
+  "visits": 2.711060278730885,
+  "distinct": 22030,
+  "coverage": 0.9331977803193968,
+  "repeat": 0.65578125
+ },
+ {
+  "machine": "machine-1-5",
+  "seed": 42,
+  "N": 23606,
+  "visits": 2.7111751249682285,
+  "distinct": 22073,
+  "coverage": 0.9350588833347454,
+  "repeat": 0.655109375
+ },
+ {
+  "machine": "machine-1-5",
+  "seed": 1234,
+  "N": 23606,
+  "visits": 2.7111751249682285,
+  "distinct": 22010,
+  "coverage": 0.9323900703211048,
+  "repeat": 0.6560937499999999
+ },
+ {
+  "machine": "machine-1-5",
+  "seed": 2026,
+  "N": 23606,
+  "visits": 2.7111751249682285,
+  "distinct": 22012,
+  "coverage": 0.93247479454376,
+  "repeat": 0.6560625
+ },
+ {
+  "machine": "machine-1-6",
+  "seed": 42,
+  "N": 23589,
+  "visits": 2.71312900080546,
+  "distinct": 22066,
+  "coverage": 0.9354360083089576,
+  "repeat": 0.65521875
+ },
+ {
+  "machine": "machine-1-6",
+  "seed": 1234,
+  "N": 23589,
+  "visits": 2.71312900080546,
+  "distinct": 21999,
+  "coverage": 0.9325957013862394,
+  "repeat": 0.6562656250000001
+ },
+ {
+  "machine": "machine-1-6",
+  "seed": 2026,
+  "N": 23589,
+  "visits": 2.71312900080546,
+  "distinct": 22027,
+  "coverage": 0.9337826953240917,
+  "repeat": 0.655828125
+ },
+ {
+  "machine": "machine-1-7",
+  "seed": 42,
+  "N": 23597,
+  "visits": 2.7122091791329406,
+  "distinct": 22024,
+  "coverage": 0.9333389837691232,
+  "repeat": 0.655875
+ },
+ {
+  "machine": "machine-1-7",
+  "seed": 1234,
+  "N": 23597,
+  "visits": 2.7122091791329406,
+  "distinct": 21960,
+  "coverage": 0.9306267745899902,
+  "repeat": 0.656875
+ },
+ {
+  "machine": "machine-1-7",
+  "seed": 2026,
+  "N": 23597,
+  "visits": 2.7122091791329406,
+  "distinct": 22010,
+  "coverage": 0.9327456880111878,
+  "repeat": 0.6560937499999999
+ },
+ {
+  "machine": "machine-1-8",
+  "seed": 42,
+  "N": 23599,
+  "visits": 2.7119793211576764,
+  "distinct": 22076,
+  "coverage": 0.9354633670918259,
+  "repeat": 0.6550625
+ },
+ {
+  "machine": "machine-1-8",
+  "seed": 1234,
+  "N": 23599,
+  "visits": 2.7119793211576764,
+  "distinct": 22010,
+  "coverage": 0.932666638416882,
+  "repeat": 0.6560937499999999
+ },
+ {
+  "machine": "machine-1-8",
+  "seed": 2026,
+  "N": 23599,
+  "visits": 2.7119793211576764,
+  "distinct": 21972,
+  "coverage": 0.9310564006949447,
+  "repeat": 0.6566875
+ }
+]
