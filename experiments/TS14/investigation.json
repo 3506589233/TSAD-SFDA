@@ -1,0 +1,9 @@
+{
+ "original": "bd2b3ddc349aa46ed425c671e46d91ee45d17b591a31bb53a71bd17424fe8bc8",
+ "group": "sharedFull",
+ "unit": "machine-1-2/seed42",
+ "historical_reload": 1.1048112355638295e-05,
+ "new_reload": 1.8105429262504913e-06,
+ "without_snapshot_vs_history": 0.006938855163753033,
+ "with_snapshot_vs_history": 0.012345097959041595
+}
