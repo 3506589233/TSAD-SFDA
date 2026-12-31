@@ -1,0 +1,107 @@
+{
+ "machine-1-2/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-2/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-2/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-2/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-2/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-2/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-2/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-2/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-2/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-2/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-2/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-2/seed2026/U_Fill_B10.npy"
+ },
+ "machine-1-3/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-3/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-3/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-3/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-3/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-3/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-3/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-3/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-3/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-3/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-3/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-3/seed2026/U_Fill_B10.npy"
+ },
+ "machine-1-4/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-4/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-4/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-4/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-4/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-4/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-4/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-4/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-4/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-4/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-4/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-4/seed2026/U_Fill_B10.npy"
+ },
+ "machine-1-5/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-5/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-5/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-5/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-5/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-5/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-5/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-5/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-5/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-5/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-5/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-5/seed2026/U_Fill_B10.npy"
+ },
+ "machine-1-6/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-6/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-6/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-6/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-6/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-6/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-6/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-6/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-6/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-6/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-6/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-6/seed2026/U_Fill_B10.npy"
+ },
+ "machine-1-7/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-7/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-7/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-7/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-7/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-7/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-7/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-7/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-7/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-7/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-7/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-7/seed2026/U_Fill_B10.npy"
+ },
+ "machine-1-8/seed42": {
+  "A0": "../TS5_v2/blind/machine-1-8/seed42/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-8/seed42/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-8/seed42/U_Fill_B10.npy"
+ },
+ "machine-1-8/seed1234": {
+  "A0": "../TS5_v2/blind/machine-1-8/seed1234/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-8/seed1234/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-8/seed1234/U_Fill_B10.npy"
+ },
+ "machine-1-8/seed2026": {
+  "A0": "../TS5_v2/blind/machine-1-8/seed2026/recovery/ref.npy",
+  "NH": "../TS15/blind/machine-1-8/seed2026/U_Fill_P10.npy",
+  "B10": "../TS15/blind/machine-1-8/seed2026/U_Fill_B10.npy"
+ }
+}
