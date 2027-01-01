@@ -1,0 +1,4 @@
+scope,source,seed,path,bn_keys,bn_buffers,expected_bn_free,status,detail
+A,machine-3-3,42,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\42.pt,,0,True,PASS,TS17/TS18 TCN+Linear has no BatchNorm; pure state_dict checked
+A,machine-3-3,1234,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\1234.pt,,0,True,PASS,TS17/TS18 TCN+Linear has no BatchNorm; pure state_dict checked
+A,machine-3-3,2026,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\2026.pt,,0,True,PASS,TS17/TS18 TCN+Linear has no BatchNorm; pure state_dict checked

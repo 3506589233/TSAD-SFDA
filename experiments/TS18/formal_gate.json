@@ -1,0 +1,13 @@
+{
+ "archives": {
+  "A/outputA.zip": "5e6f7e66fd6022ea84494910ced28cff1c294f1a2595705b9e66d2847d8e15f3",
+  "B/formal.zip": "509aef65654081708082fdb70e8d68b5a8914b48392d41af1a696b277ab4a5b3"
+ },
+ "utc": 1798815052.096194,
+ "files": {
+  "A/seal.json": "16b359ac467225b5ac9e130d41fbf0052264dda7bf6f05594d4b0cb73c8d7114",
+  "B/formal/_SEAL.json": "0d55614789c13b4d890feae1a93f2ad39ca523c9f55d9f6033d4c6073cbc4d87",
+  "B/resume.py": "744491d84414548ee5caa7e01d9324b70c5aae7f76eb29f2e997983c98f346a2",
+  "design.json": "1aa6947702fb8a6cb9369acb395bf2af16e430287f893d89c276dfcfcec3f7cb"
+ }
+}

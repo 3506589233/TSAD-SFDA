@@ -1,0 +1,26 @@
+{
+ "schema": "ts18-source-selection-v1",
+ "candidate_order": [
+  "machine-3-3",
+  "machine-3-4",
+  "machine-3-6",
+  "machine-3-7",
+  "machine-3-9",
+  "machine-3-10",
+  "machine-3-11",
+  "machine-3-2",
+  "machine-3-5",
+  "machine-3-8"
+ ],
+ "results": [
+  {
+   "candidate": "machine-3-3",
+   "passed": true
+  }
+ ],
+ "selected_source": "machine-3-3",
+ "selected_index": 0,
+ "rule": "first candidate whose train and val windows both have normal and anomaly classes",
+ "scheduler_input": "PASS/FAIL only (subprocess stdout token + exit code); no counts or labels read by scheduler",
+ "detailed_records_dir": "screening"
+}

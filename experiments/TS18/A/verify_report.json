@@ -1,0 +1,15 @@
+{
+ "schema": "ts18-a-verify-v1",
+ "verified": true,
+ "units": 30,
+ "targets": 10,
+ "seeds": 3,
+ "score_groups": 21,
+ "source": "machine-3-3",
+ "source_weights": 3,
+ "index_rows": 360,
+ "plan_sha256": "f6fa39c8a4d934c2e317310468e47785b1c298c5dfae576ed4da05595daca369",
+ "workflow_sha256": "dd28d17380f87a630ded867648eae006b1dec9f882422752156f001e3ac83676",
+ "protocol_sha256": "6c8e6cc5d39163da0c037ac9e5b82a881297d127042472d11cc790a95649ba88",
+ "verify_time": 1798813870.8183532
+}

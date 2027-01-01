@@ -1,0 +1,78 @@
+check_id,scope,subject,status,detail,path
+old.seal.present,old_TS17,,PASS,files=264 utc=1798799806.2248893,D:\CodePeojects\TSAD-SFDA\experiments\TS17\seal.json
+old.seal.files,old_TS17,old.seal.files,PASS,files=264 ok=264 mismatch=0 missing=0,
+old.gate.seal,old_TS17,,PASS,gate.seal=45d8d3ffe54e3686fad98299abc42beede1b9dc4c22ab830b02687bdd9bf296a,D:\CodePeojects\TSAD-SFDA\experiments\TS17\gate.json
+old.plan.code_inputs,old_TS17,old.plan.code_inputs,PASS,files=63 ok=63 mismatch=0 missing=0,
+old.models.hashes,old_TS17,,PASS,entries=9,D:\CodePeojects\TSAD-SFDA\experiments\TS17\models.json
+old.weights.seed,old_TS17,seed42,PASS,"seed=42 files=seed42_state_dict.pt,42.pt",
+old.weights.seed,old_TS17,seed1234,PASS,"seed=1234 files=seed1234_state_dict.pt,1234.pt",
+old.weights.seed,old_TS17,seed2026,PASS,"seed=2026 files=seed2026_state_dict.pt,2026.pt",
+old.runs.layout,old_TS17,,PASS,rows=1953 missing_columns=[],D:\CodePeojects\TSAD-SFDA\experiments\TS17\analysis\runs.csv
+old.runs.old_m3_NA,old_TS17,,PASS,rows=630 expected=630 all_NA=True,D:\CodePeojects\TSAD-SFDA\experiments\TS17\analysis\runs.csv
+old.runs.evaluated_reuse,old_TS17,,PASS,rows=1323 expected=1323 metrics_threshold_finite=True,D:\CodePeojects\TSAD-SFDA\experiments\TS17\analysis\runs.csv
+old.runs.routes_seeds,old_TS17,,PASS,"routes=21 expected=21 seeds=[42, 1234, 2026]",D:\CodePeojects\TSAD-SFDA\experiments\TS17\analysis\runs.csv
+A.selection.first_pass,A,,PASS,selected=machine-3-3 results=1,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\selection.json
+A.source.name,A,,PASS,selected=machine-3-3 targets=10,
+A.selection.screen,A,,PASS,"points=23703 bounds=[0, 16592, 20147, 23703] eligible=True",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\source\screening\machine-3-3.json
+A.plan.identity,A,,PASS,version=TS18.A.1 source=machine-3-3 targets=10,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\plan.json
+A.plan.code,A,A.plan.code,PASS,files=35 ok=35 mismatch=0 missing=0,
+A.plan.inputs,A,A.plan.inputs,PASS,files=15 ok=15 mismatch=0 missing=0,
+A.plan.parents,A,,PASS,entries=7 bad=0,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\plan.json
+A.workflow.identity,A,,PASS,source=machine-3-3 targets=10,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\workflow.json
+A.workflow.target_file,A,,PASS,"machine-3-1 shape=[28700, 38] bytes=8724928",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-1.npy
+A.workflow.target_file,A,,PASS,"machine-3-2 shape=[23703, 38] bytes=7205840",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-2.npy
+A.workflow.target_file,A,,PASS,"machine-3-4 shape=[23687, 38] bytes=7200976",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-4.npy
+A.workflow.target_file,A,,PASS,"machine-3-5 shape=[23691, 38] bytes=7202192",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-5.npy
+A.workflow.target_file,A,,PASS,"machine-3-6 shape=[28726, 38] bytes=8732832",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-6.npy
+A.workflow.target_file,A,,PASS,"machine-3-7 shape=[28705, 38] bytes=8726448",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-7.npy
+A.workflow.target_file,A,,PASS,"machine-3-8 shape=[28704, 38] bytes=8726144",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-8.npy
+A.workflow.target_file,A,,PASS,"machine-3-9 shape=[28713, 38] bytes=8728880",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-9.npy
+A.workflow.target_file,A,,PASS,"machine-3-10 shape=[23693, 38] bytes=7202800",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-10.npy
+A.workflow.target_file,A,,PASS,"machine-3-11 shape=[28696, 38] bytes=8723712",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-11.npy
+A.source.config,A,,PASS,schema=ts18-source-s1-config-v1 source=machine-3-3,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\source\config.json
+A.source.standardization,A,,PASS,"bounds=[0, 16592, 20147, 23703] shape=(23703, 38) train_mean_abs=2.575e-06",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\source\cloud_data\machine-3-3\source_sequence.npy
+A.target.standardization_config,A,,PASS,"kind=TS1_DS2_K0_pure_target q=(0.01,0.99) source_fallback=False",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\protocol_template.json
+A.target.standardization,A,,PASS,targets=10/10 fail=0 pending=0,
+A.weights.hash_bn,A,seed42,PASS,seed=42 sha=59689111b6f4 bn_keys=0 ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\42.pt
+A.seeds.epoch_selection,A,seed42,PASS,seed=42 selected=3 recomputed=3 rule=AUROC-first ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\42.json
+A.weights.hash_bn,A,seed1234,PASS,seed=1234 sha=00a1590f6661 bn_keys=0 ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\1234.pt
+A.seeds.epoch_selection,A,seed1234,PASS,seed=1234 selected=9 recomputed=9 rule=AUROC-first ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\1234.json
+A.weights.hash_bn,A,seed2026,PASS,seed=2026 sha=1d356e75ee47 bn_keys=0 ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\2026.pt
+A.seeds.epoch_selection,A,seed2026,PASS,seed=2026 selected=12 recomputed=12 rule=AUROC-first ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\weights\machine-3-3\2026.json
+A.weights.overall,A,,PASS,seeds_found=3,
+A.seal.present,A,,PASS,files=174 utc=1798813871.5728486,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\seal.json
+A.seal.files,A,A.seal.files,PASS,files=174 ok=174 mismatch=0 missing=0,
+A.seal.membership,A,,PASS,unsealed_weight_result_files=0,
+A.models.hashes,A,,PASS,entries=9,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\models.json
+A.result.verify,A,machine-3-1/seed42,PASS,"machine-3-1 seed=42 n=28600 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-1\seed42\scores.npz
+A.result.verify,A,machine-3-1/seed1234,PASS,"machine-3-1 seed=1234 n=28600 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-1\seed1234\scores.npz
+A.result.verify,A,machine-3-1/seed2026,PASS,"machine-3-1 seed=2026 n=28600 keys=True finite=True range=[0.01218,0.9487] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-1\seed2026\scores.npz
+A.result.verify,A,machine-3-2/seed42,PASS,"machine-3-2 seed=42 n=23603 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-2\seed42\scores.npz
+A.result.verify,A,machine-3-2/seed1234,PASS,"machine-3-2 seed=1234 n=23603 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-2\seed1234\scores.npz
+A.result.verify,A,machine-3-2/seed2026,PASS,"machine-3-2 seed=2026 n=23603 keys=True finite=True range=[0.01218,0.9488] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-2\seed2026\scores.npz
+A.result.verify,A,machine-3-4/seed42,PASS,"machine-3-4 seed=42 n=23587 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-4\seed42\scores.npz
+A.result.verify,A,machine-3-4/seed1234,PASS,"machine-3-4 seed=1234 n=23587 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-4\seed1234\scores.npz
+A.result.verify,A,machine-3-4/seed2026,PASS,"machine-3-4 seed=2026 n=23587 keys=True finite=True range=[0.01218,0.9488] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-4\seed2026\scores.npz
+A.result.verify,A,machine-3-5/seed42,PASS,"machine-3-5 seed=42 n=23591 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-5\seed42\scores.npz
+A.result.verify,A,machine-3-5/seed1234,PASS,"machine-3-5 seed=1234 n=23591 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-5\seed1234\scores.npz
+A.result.verify,A,machine-3-5/seed2026,PASS,"machine-3-5 seed=2026 n=23591 keys=True finite=True range=[0.01218,0.9488] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-5\seed2026\scores.npz
+A.result.verify,A,machine-3-6/seed42,PASS,"machine-3-6 seed=42 n=28626 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-6\seed42\scores.npz
+A.result.verify,A,machine-3-6/seed1234,PASS,"machine-3-6 seed=1234 n=28626 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-6\seed1234\scores.npz
+A.result.verify,A,machine-3-6/seed2026,PASS,"machine-3-6 seed=2026 n=28626 keys=True finite=True range=[0.01218,0.9488] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-6\seed2026\scores.npz
+A.result.verify,A,machine-3-7/seed42,PASS,"machine-3-7 seed=42 n=28605 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-7\seed42\scores.npz
+A.result.verify,A,machine-3-7/seed1234,PASS,"machine-3-7 seed=1234 n=28605 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-7\seed1234\scores.npz
+A.result.verify,A,machine-3-7/seed2026,PASS,"machine-3-7 seed=2026 n=28605 keys=True finite=True range=[0.01218,0.9488] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-7\seed2026\scores.npz
+A.result.verify,A,machine-3-8/seed42,PASS,"machine-3-8 seed=42 n=28604 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-8\seed42\scores.npz
+A.result.verify,A,machine-3-8/seed1234,PASS,"machine-3-8 seed=1234 n=28604 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-8\seed1234\scores.npz
+A.result.verify,A,machine-3-8/seed2026,PASS,"machine-3-8 seed=2026 n=28604 keys=True finite=True range=[0.01218,0.9487] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-8\seed2026\scores.npz
+A.result.verify,A,machine-3-9/seed42,PASS,"machine-3-9 seed=42 n=28613 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-9\seed42\scores.npz
+A.result.verify,A,machine-3-9/seed1234,PASS,"machine-3-9 seed=1234 n=28613 keys=True finite=True range=[0.0281,0.9259] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-9\seed1234\scores.npz
+A.result.verify,A,machine-3-9/seed2026,PASS,"machine-3-9 seed=2026 n=28613 keys=True finite=True range=[0.01218,0.9487] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-9\seed2026\scores.npz
+A.result.verify,A,machine-3-10/seed42,PASS,"machine-3-10 seed=42 n=23593 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-10\seed42\scores.npz
+A.result.verify,A,machine-3-10/seed1234,PASS,"machine-3-10 seed=1234 n=23593 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-10\seed1234\scores.npz
+A.result.verify,A,machine-3-10/seed2026,PASS,"machine-3-10 seed=2026 n=23593 keys=True finite=True range=[0.01218,0.9488] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-10\seed2026\scores.npz
+A.result.verify,A,machine-3-11/seed42,PASS,"machine-3-11 seed=42 n=28596 keys=True finite=True range=[0.142,0.7575] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-11\seed42\scores.npz
+A.result.verify,A,machine-3-11/seed1234,PASS,"machine-3-11 seed=1234 n=28596 keys=True finite=True range=[0.0281,0.926] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-11\seed1234\scores.npz
+A.result.verify,A,machine-3-11/seed2026,PASS,"machine-3-11 seed=2026 n=28596 keys=True finite=True range=[0.01218,0.9487] dir=PASS ",D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\result\machine-3-3\machine-3-11\seed2026\scores.npz
+A.results.overall,A,,PASS,ok=30 pending=0 failed=0,
+A.protocol.provenance,A,,PASS,seeds=3 targets=10 ,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\protocol.json

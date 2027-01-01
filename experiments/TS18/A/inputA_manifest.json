@@ -1,0 +1,288 @@
+{
+ "schema": "ts18-a-input-manifest-v1",
+ "archive": "inputA.zip",
+ "archive_bytes": 33699704,
+ "archive_sha256": "6c067fd033541503ab0e7cb05fc99d1839d1f0d6a5f7a523777c82faf1097b93",
+ "member_count": 51,
+ "members": [
+  {
+   "path": "README.md",
+   "sha256": "6f9f797edfd993821cc3bd336286dc293593783cadccf83c1d218d5d28da9b97",
+   "bytes": 3857
+  },
+  {
+   "path": "README_CLOUD.md",
+   "sha256": "b61ab47937cafdb42701a2fa68e9f6e5236b82534cbc4f5223cad89a913db85d",
+   "bytes": 768
+  },
+  {
+   "path": "adapt.py",
+   "sha256": "f7159b8eafb9c6c5524c60688e802654514faaa2ea02af59d3f3fc84527687b0",
+   "bytes": 6544
+  },
+  {
+   "path": "align/bank.py",
+   "sha256": "c8516967d1c34240241705c7563d430fc5f14838b14123cf95aa7d3728c1edb9",
+   "bytes": 19619
+  },
+  {
+   "path": "base9.py",
+   "sha256": "5274e8ab8b5fc2079b5bce6048f2bbf9eea9955adbb32da4c6f81f7211997b3a",
+   "bytes": 612
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-1.npy",
+   "sha256": "5a5f11cc98f92ef60b51428386a2b5a76f3f04e0c6df2cd7c6b051101668d286",
+   "bytes": 8724928
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-10.npy",
+   "sha256": "b01dab90c6d778cf14934b31eb97746ee0d18bffb63288a6b9c2af7584d0d6a8",
+   "bytes": 7202800
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-11.npy",
+   "sha256": "17fd870b3a464600da835e76e9ec3fb881797b365f63bb5c11d1e78c57623479",
+   "bytes": 8723712
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-2.npy",
+   "sha256": "1ea481bf37582bcffbca3a1b33e47a70b8cade12ddea7b5b18a6660372aa78e2",
+   "bytes": 7205840
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-4.npy",
+   "sha256": "2b135e6ac92a6da1dc88ecd7161f1c01f0c93179581324f7a3d7f366fa1376a9",
+   "bytes": 7200976
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-5.npy",
+   "sha256": "3d1a1667aea4fdbefbf5f4c6bf66cc0eb432f8fb0197edb0da2fec2660e7de36",
+   "bytes": 7202192
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-6.npy",
+   "sha256": "2c8779554394fa2ebfe6fb84396162dd45d236b5b48ba556eba9eaaeae5056ba",
+   "bytes": 8732832
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-7.npy",
+   "sha256": "d36463512d15c52c556dae5590643465d3bff93f4d0c10fb57364d78d2b318ea",
+   "bytes": 8726448
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-8.npy",
+   "sha256": "70897b1c5658cc349d9c041d5421df0425355a7263b3d0914c4e3fce6ff027c2",
+   "bytes": 8726144
+  },
+  {
+   "path": "bundle/cloud_data/targets/machine-3-9.npy",
+   "sha256": "9068c9d7f74bc43fa46c63a1a067290c70e8087d5be8fb3aa95e799bd3b71e27",
+   "bytes": 8728880
+  },
+  {
+   "path": "bundle/protocol.json",
+   "sha256": "2de1c833206f8b311573b23c5f8a0e907d5b7306d24692a43293ca8683eec963",
+   "bytes": 7810
+  },
+  {
+   "path": "bundle/protocol_template.json",
+   "sha256": "b0d59b7811245b73d098d0a882d621b22c1ebb3e0e953f991dbae067ab87e133",
+   "bytes": 4264
+  },
+  {
+   "path": "bundle/ts3_model.py",
+   "sha256": "a6cbca00cb79175e1d5bb3757c3a8039b8eaacb85752d3031ffcef95e2874db0",
+   "bytes": 4011
+  },
+  {
+   "path": "bundle/ts3_protocol.py",
+   "sha256": "49e137d22dee86042bed226f385f36e4872723bc26af234e4422bf1dd2b98d92",
+   "bytes": 12058
+  },
+  {
+   "path": "engine.py",
+   "sha256": "c1ac003bb5ba363cae8ba2f70fa9732c580319da02c0e11d444b591158e5ead0",
+   "bytes": 11413
+  },
+  {
+   "path": "finalize.py",
+   "sha256": "a6280f4e9212d6694014898e70e86a068e988cca77cd942ff3ee658ed2e6fe04",
+   "bytes": 4629
+  },
+  {
+   "path": "job.py",
+   "sha256": "b8606d9c9c9722e1648d749b9513b7051cf67b74dbad40bc0e7ad3e545df19eb",
+   "bytes": 17359
+  },
+  {
+   "path": "local_validate.py",
+   "sha256": "a90f143754e6185e7a9be1c86e9a9b3a1231a26133d9e51071069a1c48a098c6",
+   "bytes": 25961
+  },
+  {
+   "path": "pack.py",
+   "sha256": "1c2a245e2bc3265d3e7ed507aee3fa7b5e5b21c38ccda1039b00ea48f347691b",
+   "bytes": 1936
+  },
+  {
+   "path": "plan.json",
+   "sha256": "f6fa39c8a4d934c2e317310468e47785b1c298c5dfae576ed4da05595daca369",
+   "bytes": 10630
+  },
+  {
+   "path": "prefetch.py",
+   "sha256": "d46272730b121821e95cb2113ba3a0e8d4f2f24e283d0225c0dca6dff8c4eb63",
+   "bytes": 2088
+  },
+  {
+   "path": "prepare.py",
+   "sha256": "1c61dd8730fb2300d9f44608da7408920d3400e28b22b2ff699c793a5cc3ecd7",
+   "bytes": 21672
+  },
+  {
+   "path": "protocol.py",
+   "sha256": "144d564b180e93f357da7ea5b320c17cadb3e3635093c2b5b9dd087a9085e685",
+   "bytes": 4557
+  },
+  {
+   "path": "recover/ops.py",
+   "sha256": "8f45a37a843757f3ab557359e5e2aad631dcf3eef871400a2bb00902e0b9e5bf",
+   "bytes": 27734
+  },
+  {
+   "path": "recovery.py",
+   "sha256": "de848f5206e58a7d133b79ca21105408c9dc0df34a69b81bb5145c97770ebb04",
+   "bytes": 40484
+  },
+  {
+   "path": "run5.py",
+   "sha256": "27ce9866fd3bae47d3ea07a1366b6c5b1be7798a3172d6d6661d9e81e218c4f3",
+   "bytes": 84301
+  },
+  {
+   "path": "selection.json",
+   "sha256": "48d3f4ec2bf287a54217381b51468ad7042e845fe968dfcd865788dfd715893d",
+   "bytes": 643
+  },
+  {
+   "path": "selectors/_pool17_design.py",
+   "sha256": "1c345daea0d1250110651da67a704901b7e86f9377c0bea52ae4113f442cfcf0",
+   "bytes": 72190
+  },
+  {
+   "path": "selectors/_pool17_response.py",
+   "sha256": "9ff69a9feb05ed74b64700eb57316f671362dd3499b56bfeb0eba7b939770f70",
+   "bytes": 17268
+  },
+  {
+   "path": "selectors/_pool17_select9.py",
+   "sha256": "76245f60fc26e9f59382bd22ec18a91ae6aa0c901e8e21bbaf8ed5fccd780ddd",
+   "bytes": 52045
+  },
+  {
+   "path": "selectors/_pool17_temporal.py",
+   "sha256": "788215c8e1d00a907cad75d6a1280f305e6411f484172ea80c138aad74b2a2d5",
+   "bytes": 21967
+  },
+  {
+   "path": "selectors/pool17.py",
+   "sha256": "786951c28d5576590b9a3c6f341daa617311cd5e694c96276ef2bf1c4e4c9a98",
+   "bytes": 16668
+  },
+  {
+   "path": "source/cloud_data/machine-3-3/source_sequence.npy",
+   "sha256": "ed343edb803c19e5d1449868a6f8525d6ffec625a2bae750e289600876c688bf",
+   "bytes": 7205840
+  },
+  {
+   "path": "source/cloud_data/machine-3-3/source_trainval_labels.npy",
+   "sha256": "49f60645924d461172a17b7a68f295cb5dfd1ff7273b5b52293897f01f8412cb",
+   "bytes": 161304
+  },
+  {
+   "path": "source/cloud_data/manifest.json",
+   "sha256": "e56abc706788c20d9537df1a83f2b47adee2f2f09e182c5a9475a65d0dcc170b",
+   "bytes": 1933
+  },
+  {
+   "path": "source/config.json",
+   "sha256": "f28b49cdec54f85e4b804639770ccc64a6e3f52ed67eff6022e1d483aad765f4",
+   "bytes": 4775
+  },
+  {
+   "path": "source/model.py",
+   "sha256": "2469d19412f29bacd147013ac4c032695167491f865b2529bdd0debb1eaa3a71",
+   "bytes": 2368
+  },
+  {
+   "path": "source/protocol.py",
+   "sha256": "a2e638223a4bfd6de191c5ae86db89cf0b2131b7daa331a9f5a723133b018f66",
+   "bytes": 7529
+  },
+  {
+   "path": "source/requirements-cloud.txt",
+   "sha256": "2cacffe1641dff5a3b71889ae03edc29f76ebc069f5eb841541b03bc78783d3f",
+   "bytes": 61
+  },
+  {
+   "path": "source/screen.py",
+   "sha256": "ef31129963f49a110f6acf89e0bdfb1d46921a364119f4fcded14ab986e9a057",
+   "bytes": 6564
+  },
+  {
+   "path": "source/screening/machine-3-3.json",
+   "sha256": "ce091255568450370c1deaa6401c124c9281e8e352bc135dcebbb7750aa03a03",
+   "bytes": 1287
+  },
+  {
+   "path": "source/select_source.py",
+   "sha256": "9dfa53b56bbfd81f5ed8ca9b1a0d49549dda8283cb668e6eba6fb4505d914a0b",
+   "bytes": 2936
+  },
+  {
+   "path": "source/tcn_no_norm.py",
+   "sha256": "05db7a4c7004ad4ced610430b561b9325187ae248b0e2bd2965b58b4a826c092",
+   "bytes": 2514
+  },
+  {
+   "path": "source/train.py",
+   "sha256": "2cf958d2023883543a80a4a9c354131e8498718b6d248f71fb8956c3c97fc9c5",
+   "bytes": 15333
+  },
+  {
+   "path": "verify.py",
+   "sha256": "0117587997c557f2ab0f613e465c6d5c02893852695a83f81bee1d49c6b28126",
+   "bytes": 10945
+  },
+  {
+   "path": "workflow.json",
+   "sha256": "dd28d17380f87a630ded867648eae006b1dec9f882422752156f001e3ac83676",
+   "bytes": 6830
+  }
+ ],
+ "selected_source": "machine-3-3",
+ "targets": [
+  "machine-3-1",
+  "machine-3-2",
+  "machine-3-4",
+  "machine-3-5",
+  "machine-3-6",
+  "machine-3-7",
+  "machine-3-8",
+  "machine-3-9",
+  "machine-3-10",
+  "machine-3-11"
+ ],
+ "forbidden_absent": [
+  "target labels",
+  "source test labels",
+  "failed-candidate screening reports",
+  "historical old/reuse data",
+  "result/weights/work trees"
+ ],
+ "extracted_under": "D:\\CodePeojects\\TSAD-SFDA\\experiments\\TS18\\A",
+ "plan_sha256": "f6fa39c8a4d934c2e317310468e47785b1c298c5dfae576ed4da05595daca369",
+ "workflow_sha256": "dd28d17380f87a630ded867648eae006b1dec9f882422752156f001e3ac83676",
+ "source_config_sha256": "f28b49cdec54f85e4b804639770ccc64a6e3f52ed67eff6022e1d483aad765f4"
+}

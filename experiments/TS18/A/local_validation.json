@@ -1,0 +1,1318 @@
+{
+ "schema": "ts18-a-local-validation-v1",
+ "all_passed": true,
+ "n_checks": 258,
+ "environment": {
+  "python": "3.12.16",
+  "numpy": "1.26.4",
+  "torch": "2.7.1+cpu",
+  "cuda_used": false
+ },
+ "selected_source": "machine-3-3",
+ "targets": [
+  "machine-3-1",
+  "machine-3-2",
+  "machine-3-4",
+  "machine-3-5",
+  "machine-3-6",
+  "machine-3-7",
+  "machine-3-8",
+  "machine-3-9",
+  "machine-3-10",
+  "machine-3-11"
+ ],
+ "checks": [
+  {
+   "check": "byte-identical to TS17: base9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: engine.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: run5.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: recovery.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: align/bank.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: recover/ops.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: bundle/ts3_model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: bundle/ts3_protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: selectors/_pool17_design.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: selectors/_pool17_response.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: selectors/_pool17_select9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: selectors/_pool17_temporal.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: selectors/pool17.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: source/model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: source/tcn_no_norm.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source/train.py differs from TS17 only in AUROC-first selection and labels",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source/protocol.py differs from TS17 only in schema/docstring labels",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py has no TS17 hardcode: machine-1-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py has no TS17 hardcode: machine-2-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py has no TS17 hardcode: old/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py has no TS17 hardcode: check.npz",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py has no TS17 hardcode: probe.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch.py has no TS17 hardcode: machine-1-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch.py has no TS17 hardcode: machine-2-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch.py has no TS17 hardcode: old/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch.py has no TS17 hardcode: check.npz",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch.py has no TS17 hardcode: probe.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py has no TS17 hardcode: machine-1-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py has no TS17 hardcode: machine-2-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py has no TS17 hardcode: old/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py has no TS17 hardcode: check.npz",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py has no TS17 hardcode: probe.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job.py has no TS17 hardcode: machine-1-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job.py has no TS17 hardcode: machine-2-",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job.py has no TS17 hardcode: old/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job.py has no TS17 hardcode: check.npz",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job.py has no TS17 hardcode: probe.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py uses workflow target metadata",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job.py uses workflow target metadata",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch reuses adapt locked metadata",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py emits all locked 21 score keys",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.py reuses locked pool17.build",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch atomic index handoff",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job two lanes, auto prefetch, retries",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "job verifies AUROC-first selection",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "21 score groups equal TS17 exactly",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "A0/NH/B10 matrix equal TS17",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "config NH equals TS17",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "config B10 equals TS17",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "config A0 equals TS17",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seeds equal TS17",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source lock consistent",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "candidate order fixed",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "scheduler selection has PASS/FAIL only",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "first passing candidate selected",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "10 independent targets include 3-1 and exclude selected source",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "target set natural order",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "10 targets x 3 seeds units",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "all units use locked source",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "AUROC-first priority locked",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: job.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: adapt.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: prefetch.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: verify.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: pack.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: prepare.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: local_validate.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: finalize.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: base9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: engine.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: run5.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: recovery.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/train.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/tcn_no_norm.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/screen.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/select_source.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/config.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/requirements-cloud.txt",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/ts3_model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/ts3_protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/protocol_template.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: selection.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/screening/machine-3-3.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: align/bank.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: recover/ops.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: selectors/_pool17_design.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: selectors/_pool17_response.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: selectors/_pool17_select9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: selectors/_pool17_temporal.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: selectors/pool17.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: README.md",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: README_CLOUD.md",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: workflow.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/cloud_data/manifest.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/cloud_data/machine-3-3/source_sequence.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: source/cloud_data/machine-3-3/source_trainval_labels.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-1.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-2.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-4.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-5.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-6.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-7.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-8.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-9.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-10.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "plan hash: bundle/cloud_data/targets/machine-3-11.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip exists",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip intact",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip exact allowlist",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: old/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: reuse.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: local_audit",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: local_validation",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: result/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: weights/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: work/",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: source_test_labels",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: source/local_private",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip excludes: SMD_label",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip only 10 target sequences",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "no target label file in cloud bundle",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip only selected screening record",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: README.md",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: README_CLOUD.md",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: adapt.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: align/bank.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: base9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-1.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-10.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-11.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-2.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-4.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-5.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-6.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-7.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-8.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/cloud_data/targets/machine-3-9.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/protocol.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/protocol_template.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/ts3_model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: bundle/ts3_protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: engine.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: finalize.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: job.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: local_validate.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: pack.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: plan.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: prefetch.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: prepare.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: recover/ops.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: recovery.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: run5.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: selection.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: selectors/_pool17_design.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: selectors/_pool17_response.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: selectors/_pool17_select9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: selectors/_pool17_temporal.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: selectors/pool17.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/cloud_data/machine-3-3/source_sequence.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/cloud_data/machine-3-3/source_trainval_labels.npy",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/cloud_data/manifest.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/config.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/requirements-cloud.txt",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/screen.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/screening/machine-3-3.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/select_source.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/tcn_no_norm.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: source/train.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: verify.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "inputA.zip member matches extracted A: workflow.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source cloud manifest locked",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source cloud data allowlist exact",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source cloud labels are train+val prefix only",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: schema",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: window",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: model",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: seeds",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: groups",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: alignment_groups",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: target_standardization",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: recovery",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: alignment",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: sampling",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: states",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: label_access",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: device",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol template key equals TS17: eval_batch_size",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adaptation configs byte-equal TS17",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "alignment protocol text unchanged",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source local validation passed and AUROC-first recorded",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source validation label isolation claims",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS3 sampling streams for machine-3-10 seed42",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery sampling shape for machine-3-10",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS3 sampling streams for machine-3-10 seed1234",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery sampling shape for machine-3-10",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS3 sampling streams for machine-3-10 seed2026",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery sampling shape for machine-3-10",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS3 sampling streams for machine-3-11 seed42",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery sampling shape for machine-3-11",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS3 sampling streams for machine-3-11 seed1234",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery sampling shape for machine-3-11",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS3 sampling streams for machine-3-11 seed2026",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery sampling shape for machine-3-11",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 parses full multi-digit machine suffix",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 pool keys complete",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 flow keys complete",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "L/Q 40% each",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant D60",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 density size D60",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant G60",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 density size G60",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant TP",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset TP",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant TPr",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset TPr",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant G_TP",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset G_TP",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant MatchTP_1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset MatchTP_1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant MatchTP_2",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset MatchTP_2",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant MatchTP_3",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset MatchTP_3",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant MatchTPr_1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset MatchTPr_1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant MatchTPr_2",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset MatchTPr_2",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 invariant MatchTPr_3",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pool17 added subset MatchTPr_3",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "multi-digit machine suffix changes jittered flows",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery.recover tiny CPU interface output",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery output L2 unit",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery ref.npy written",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "recovery leaves frozen source unchanged",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py passes synthetic 30-unit/21-score workspace",
+   "passed": true,
+   "detail": "VERIFIED 30 360 plan_sha256=75d24327e42e87b8423792320443532fa371c6a9de6afcc7e9b4c5ae343464cd\n"
+  },
+  {
+   "check": "verify report counts 30 units, 21 scores, 360 pool rows",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "verify.py rejects corrupted score file",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.process synthetic writes done/scores/index",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.process emits exact 21 keys",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "done hash index.npz",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "done hash scores.npz",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "done hash state.json",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt.process resume skips completed unit",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch.one writes locked index atomically",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch skips already materialized index",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "prefetch index content matches locked pools/ref",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "locked job/adapt keep the historical single-prefix bundle path",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "adapt resolves protocol state under bundle root (legacy double-bundle path)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "single-prefix bundle/cloud_data/s1 path exists",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "legacy bundle/bundle/cloud_data link resolves state file",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "protocol state path join reproduces historical double-bundle path",
+   "passed": true,
+   "detail": null
+  }
+ ],
+ "seconds": 27.472659587860107,
+ "note": "local CPU audit only; synthetic verify/adapt/prefetch smoke uses stubs and is not an experiment result; full protocol values (500/200/21 scores/3 seeds) are locked in plan.json"
+}

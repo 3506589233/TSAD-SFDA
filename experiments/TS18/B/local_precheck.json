@@ -1,0 +1,93 @@
+{
+  "config_sha256": "3d45efed07b1799166eb998e5f516c5a8bc287e051bfe82f60303a6762157081",
+  "core": {
+    "n_units": 18,
+    "ok": true,
+    "old_scores_keys": [
+      "Frozen",
+      "NH_UU",
+      "NH_G60"
+    ],
+    "ts17_plan_sha256": "6f3279c781b97f93cf43ffb78531d8037d3cb1c2abf1fb266838dc86792b8826"
+  },
+  "elapsed_seconds": 539.268,
+  "frozen_probe": {
+    "batch_size": 64,
+    "device": "cpu",
+    "full_window_set": true,
+    "mae": 1.837856871134136e-05,
+    "max_abs": 0.0033167004585266113,
+    "ok": true,
+    "tolerance_mae": 0.0005,
+    "unit": "machine-1-1/machine-2-2/seed42",
+    "windows_checked": 23600
+  },
+  "gradient_review": {
+    "combos": {
+      "raw_fixed_G60": {
+        "batch_used": 128,
+        "classifier_grad_none": true,
+        "grad_finite": true,
+        "grad_max_abs": 0.004344913177192211,
+        "grad_norm": 0.05435748582926318,
+        "grad_tiny": false,
+        "grad_zero": false,
+        "independent_streams": true,
+        "loss": 0.018608063459396362,
+        "reference_requires_grad": false,
+        "target_requires_grad": true
+      },
+      "raw_fixed_UU": {
+        "batch_used": 128,
+        "classifier_grad_none": true,
+        "grad_finite": true,
+        "grad_max_abs": 0.002218880457803607,
+        "grad_norm": 0.04325962065336384,
+        "grad_tiny": false,
+        "grad_zero": false,
+        "independent_streams": true,
+        "loss": 0.0011830925941467285,
+        "reference_requires_grad": false,
+        "target_requires_grad": true
+      },
+      "raw_shared_G60": {
+        "batch_used": 128,
+        "classifier_grad_none": true,
+        "grad_finite": true,
+        "grad_max_abs": 0.01263310108333826,
+        "grad_norm": 0.3587605828209879,
+        "grad_tiny": false,
+        "grad_zero": false,
+        "independent_streams": true,
+        "loss": 0.018608063459396362,
+        "reference_requires_grad": true,
+        "target_requires_grad": true
+      },
+      "raw_shared_UU": {
+        "batch_used": 128,
+        "classifier_grad_none": true,
+        "grad_finite": true,
+        "grad_max_abs": 0.0011250999523326755,
+        "grad_norm": 0.026392133871995415,
+        "grad_tiny": false,
+        "grad_zero": false,
+        "independent_streams": true,
+        "loss": 0.0011830925941467285,
+        "reference_requires_grad": true,
+        "target_requires_grad": true
+      }
+    },
+    "device": "cpu",
+    "ok": true,
+    "old_index_streams_used": [
+      "ref[0]",
+      "f_UU[0]",
+      "f_G60[0]"
+    ],
+    "unit": "machine-1-1/machine-2-2/seed42"
+  },
+  "numpy_version": "1.26.4",
+  "ok": true,
+  "schema": "ts18-b-local-precheck-v1",
+  "torch_version": "2.7.1+cpu"
+}

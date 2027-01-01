@@ -1,0 +1,7 @@
+{
+  "config_sha256": "3d45efed07b1799166eb998e5f516c5a8bc287e051bfe82f60303a6762157081",
+  "done_units": 18,
+  "manifest_sha256": "e0d459ed33782a91bb280ca96d2be308ca94e8f0fd44b5125cf8b0538ed902b2",
+  "mode": "oracle",
+  "schema": "ts18-b-archive-seal-v1"
+}

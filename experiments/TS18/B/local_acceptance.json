@@ -1,0 +1,101 @@
+{
+  "archives": {
+    "formal.zip": {
+      "bytes": 53797355,
+      "config_sha256": "3d45efed07b1799166eb998e5f516c5a8bc287e051bfe82f60303a6762157081",
+      "max_reuse_mae": 0.00028821465093642473,
+      "n_snapshot_rows": 576,
+      "n_trajectory_rows": 28800,
+      "n_units": 18,
+      "ok": true,
+      "reuse_mae": {
+        "machine-1-1/machine-2-2/seed1234": {
+          "NH_P10_fixed_G60": 0.0020254941191524267,
+          "NH_P10_fixed_UU": 0.001388767035678029
+        },
+        "machine-1-1/machine-2-2/seed2026": {
+          "NH_P10_fixed_G60": 2.654365380294621e-05,
+          "NH_P10_fixed_UU": 3.3872736821649596e-05
+        },
+        "machine-1-1/machine-2-2/seed42": {
+          "NH_P10_fixed_G60": 3.554438990249764e-06,
+          "NH_P10_fixed_UU": 3.5977632251160685e-06
+        },
+        "machine-1-1/machine-2-5/seed1234": {
+          "NH_P10_fixed_G60": 0.002974829636514187,
+          "NH_P10_fixed_UU": 0.0007096999324858189
+        },
+        "machine-1-1/machine-2-5/seed2026": {
+          "NH_P10_fixed_G60": 0.0002510506601538509,
+          "NH_P10_fixed_UU": 6.3876154854369815e-06
+        },
+        "machine-1-1/machine-2-5/seed42": {
+          "NH_P10_fixed_G60": 2.611741592772887e-06,
+          "NH_P10_fixed_UU": 6.552076956722885e-05
+        },
+        "machine-1-1/machine-2-8/seed1234": {
+          "NH_P10_fixed_G60": 0.008708321489393711,
+          "NH_P10_fixed_UU": 0.0013729307102039456
+        },
+        "machine-1-1/machine-2-8/seed2026": {
+          "NH_P10_fixed_G60": 0.002457892755046487,
+          "NH_P10_fixed_UU": 0.00028821465093642473
+        },
+        "machine-1-1/machine-2-8/seed42": {
+          "NH_P10_fixed_G60": 0.0006465922924689949,
+          "NH_P10_fixed_UU": 0.00018273443856742233
+        },
+        "machine-2-1/machine-2-2/seed1234": {
+          "NH_P10_fixed_G60": 1.980465640372131e-05,
+          "NH_P10_fixed_UU": 2.497567402315326e-05
+        },
+        "machine-2-1/machine-2-2/seed2026": {
+          "NH_P10_fixed_G60": 3.580732709451695e-06,
+          "NH_P10_fixed_UU": 7.048738098092144e-06
+        },
+        "machine-2-1/machine-2-2/seed42": {
+          "NH_P10_fixed_G60": 0.000650960486382246,
+          "NH_P10_fixed_UU": 0.0007335727568715811
+        },
+        "machine-2-1/machine-2-5/seed1234": {
+          "NH_P10_fixed_G60": 3.1534003937849775e-05,
+          "NH_P10_fixed_UU": 1.337929097644519e-05
+        },
+        "machine-2-1/machine-2-5/seed2026": {
+          "NH_P10_fixed_G60": 6.465323622251162e-06,
+          "NH_P10_fixed_UU": 8.471460205328185e-06
+        },
+        "machine-2-1/machine-2-5/seed42": {
+          "NH_P10_fixed_G60": 0.0010284805903211236,
+          "NH_P10_fixed_UU": 0.0011244319612160325
+        },
+        "machine-2-1/machine-2-8/seed1234": {
+          "NH_P10_fixed_G60": 6.849863439128967e-06,
+          "NH_P10_fixed_UU": 1.2233179404574912e-05
+        },
+        "machine-2-1/machine-2-8/seed2026": {
+          "NH_P10_fixed_G60": 2.396956188022159e-05,
+          "NH_P10_fixed_UU": 3.001054392370861e-05
+        },
+        "machine-2-1/machine-2-8/seed42": {
+          "NH_P10_fixed_G60": 0.007186430506408215,
+          "NH_P10_fixed_UU": 0.0012262427480891347
+        }
+      },
+      "schema": "ts18-b-verify-formal-v1",
+      "zip_sha256": "509aef65654081708082fdb70e8d68b5a8914b48392d41af1a696b277ab4a5b3"
+    },
+    "oracle.zip": {
+      "bytes": 51593179,
+      "config_sha256": "3d45efed07b1799166eb998e5f516c5a8bc287e051bfe82f60303a6762157081",
+      "n_snapshot_rows": 576,
+      "n_trajectory_rows": 28800,
+      "n_units": 18,
+      "ok": true,
+      "schema": "ts18-b-verify-oracle-v1",
+      "zip_sha256": "669a445d859186f9c9f51dd0a211ac2daa46f4c6f30a07014bba3d77717b7c84"
+    }
+  },
+  "ok": true,
+  "schema": "ts18-b-local-acceptance-v1"
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "ts18-a-gate-v1",
+ "source": "machine-3-3",
+ "seal": "16b359ac467225b5ac9e130d41fbf0052264dda7bf6f05594d4b0cb73c8d7114",
+ "ts17_seal": "45d8d3ffe54e3686fad98299abc42beede1b9dc4c22ab830b02687bdd9bf296a",
+ "ts17_runs_sha": "76a93fca5b2b2f86326c836ed2661e9843de93132197607c4fff5edcb4e92583",
+ "time": 1798815598.9102201,
+ "n_rows": 2583,
+ "n_new_rows": 630,
+ "reused_rows": 1323,
+ "old_3_1_na_rows": 630,
+ "new_targets": [
+  "machine-3-1",
+  "machine-3-2",
+  "machine-3-4",
+  "machine-3-5",
+  "machine-3-6",
+  "machine-3-7",
+  "machine-3-8",
+  "machine-3-9",
+  "machine-3-10",
+  "machine-3-11"
+ ],
+ "label_dir": "D:/Datasets/DACAD/SMD_label"
+}

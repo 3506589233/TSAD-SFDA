@@ -1,0 +1,386 @@
+{
+ "schema": "ts3-protocol-v1",
+ "experiment": "TS18-A",
+ "title": "TS18 A: locked machine-3 source to 10 independent targets (TS17 21 scores)",
+ "window": {
+  "length": 100,
+  "stride": 1,
+  "channels": 38,
+  "rule": "all N-100 windows, natural sampling, no filtering"
+ },
+ "model": {
+  "architecture": "TS1TemporalClassifier",
+  "temporal_conv": {
+   "num_inputs": 38,
+   "num_channels": [
+    128,
+    256,
+    512
+   ],
+   "kernel_size": 7,
+   "dilation_factor": 3,
+   "stride": 1,
+   "dropout": 0.1
+  },
+  "classifier": "Linear(512, 2)",
+  "num_classes": 2,
+  "layernorm": false,
+  "feature": "last_step_L2_unit",
+  "normal_class": 0,
+  "anomaly_class": 1,
+  "eval_mode": true
+ },
+ "seeds": [
+  42,
+  1234,
+  2026
+ ],
+ "groups": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "alignment_groups": [
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "target_standardization": {
+  "kind": "TS1_DS2_K0_pure_target",
+  "source_fallback": false,
+  "q_low": 0.01,
+  "q_high": 0.99,
+  "std_ddof": 0,
+  "eps": 1e-08
+ },
+ "recovery": {
+  "groups": [
+   "C",
+   "D",
+   "E"
+  ],
+  "n_blocks": 10,
+  "mask_blocks": 3,
+  "random_block_mask": true,
+  "block_order": "time",
+  "all_channels_zero": true,
+  "mask_channel": true,
+  "recoverer": {
+   "in_channels": 39,
+   "hidden_channels": [
+    64,
+    64
+   ],
+   "out_channels": 38,
+   "kernel_size": 5,
+   "padding": 2,
+   "relu_layers": 2
+  },
+  "optimizer": {
+   "name": "Adam",
+   "lr": 0.001,
+   "weight_decay": 0.0,
+   "betas": [
+    0.9,
+    0.999
+   ],
+   "eps": 1e-08
+  },
+  "batch_size": 128,
+  "steps": 500,
+  "replacement": true,
+  "checkpoint_every": 50,
+  "update_scope": "recoverer_only",
+  "gradient_through_frozen_model_to_input": true,
+  "same_init_batch_mask_across_C_D_E": true,
+  "init_seed_rule": "sha256('ts3-recoverer-init-v1|machine|seed')",
+  "reconstruction": {
+   "loss": "smooth_l1",
+   "beta": 1.0,
+   "reduction": "masked_element_mean"
+  },
+  "smooth_l1_beta": 1.0,
+  "tau": {
+   "percentile": 25,
+   "interpolation": "linear",
+   "reference": "A_original_windows_normal_class_ce",
+   "per_machine_per_seed": true
+  },
+  "constraints": {
+   "C": "none",
+   "D": "mean_normal_ce",
+   "E": "mean_relu_normal_ce_minus_tau"
+  },
+  "log_all_steps": true
+ },
+ "alignment": {
+  "groups": [
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "batch_size": 128,
+  "steps": 200,
+  "checkpoint_every": 50,
+  "trend_steps": [
+   50
+  ],
+  "snapshots": [
+   0,
+   50,
+   200
+  ],
+  "sampling_with_replacement": true,
+  "shared_orig_and_ref_index_streams_across_B_C_D_E": true,
+  "reference": {
+   "fixed_recoverer": true,
+   "one_generation_per_window": true,
+   "common_new_mask_for_C_D_E": true,
+   "cached_features": true,
+   "detached": true
+  },
+  "target_encoder": {
+   "copy_from_s1_per_group": true,
+   "classifier_frozen": true,
+   "eval_mode": true,
+   "update_encoder_only": true
+  },
+  "optimizer": {
+   "name": "Adam",
+   "lr": 1e-05,
+   "weight_decay": 0.0,
+   "betas": [
+    0.9,
+    0.999
+   ],
+   "eps": 1e-08
+  },
+  "mmd": {
+   "type": "biased_mmd2_with_diagonal",
+   "kernel": "rbf",
+   "sigmas": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+   ],
+   "sigma_weighting": "equal",
+   "sigma_aggregation": "mean_of_four_sigma_mmd2",
+   "include_diagonal": true,
+   "formula": "Kxx.mean()+Kyy.mean()-2*Kxy.mean(), each mean over all n*n pairs including i==j",
+   "distance": "squared_euclidean",
+   "mean": "n_squared_mean"
+  },
+  "inference_input": "unmasked_original_windows_only"
+ },
+ "sampling": {
+  "algorithm": "numpy PCG64; SeedSequence from sha256('ts3-sampling-v1|machine|seed')",
+  "arrays": {
+   "recovery_orig_idx": [
+    500,
+    128
+   ],
+   "recovery_blocks": [
+    500,
+    128,
+    3
+   ],
+   "reference_blocks": [
+    "N-100",
+    3
+   ],
+   "alignment_orig_idx": [
+    200,
+    128
+   ],
+   "alignment_ref_idx": [
+    200,
+    128
+   ]
+  }
+ },
+ "states": {
+  "include_step000": true,
+  "include_step050": true,
+  "include_step200": true,
+  "step000_is_s1": true
+ },
+ "label_access": "TS3 code contains no label reader; scores sealed before any external label use",
+ "device": "auto: cuda if available else cpu",
+ "eval_batch_size": 512,
+ "targets_order": [
+  "machine-3-1",
+  "machine-3-2",
+  "machine-3-4",
+  "machine-3-5",
+  "machine-3-6",
+  "machine-3-7",
+  "machine-3-8",
+  "machine-3-9",
+  "machine-3-10",
+  "machine-3-11"
+ ],
+ "targets": {
+  "machine-3-1": {
+   "path": "cloud_data/targets/machine-3-1.npy",
+   "sha256": "5a5f11cc98f92ef60b51428386a2b5a76f3f04e0c6df2cd7c6b051101668d286",
+   "bytes": 8724928,
+   "shape": [
+    28700,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "b110b204ba4919250351eba7aa253d73ab54af0cf18e272b9b284de5fa7df88d"
+  },
+  "machine-3-2": {
+   "path": "cloud_data/targets/machine-3-2.npy",
+   "sha256": "1ea481bf37582bcffbca3a1b33e47a70b8cade12ddea7b5b18a6660372aa78e2",
+   "bytes": 7205840,
+   "shape": [
+    23703,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "5f83ded5fbfb9b682030bdd7dd82eb53a77f9caa3773ddcc7e38db73c25db46e"
+  },
+  "machine-3-4": {
+   "path": "cloud_data/targets/machine-3-4.npy",
+   "sha256": "2b135e6ac92a6da1dc88ecd7161f1c01f0c93179581324f7a3d7f366fa1376a9",
+   "bytes": 7200976,
+   "shape": [
+    23687,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "07e1b43e20b7d8300fcd4b4f45ea47ea8c851f3dbd7d1fe971139c32f039357e"
+  },
+  "machine-3-5": {
+   "path": "cloud_data/targets/machine-3-5.npy",
+   "sha256": "3d1a1667aea4fdbefbf5f4c6bf66cc0eb432f8fb0197edb0da2fec2660e7de36",
+   "bytes": 7202192,
+   "shape": [
+    23691,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "85dbb13b3076981ad917f42081b71a1440d8b2aafd9bee626f0d1cacff43fcd6"
+  },
+  "machine-3-6": {
+   "path": "cloud_data/targets/machine-3-6.npy",
+   "sha256": "2c8779554394fa2ebfe6fb84396162dd45d236b5b48ba556eba9eaaeae5056ba",
+   "bytes": 8732832,
+   "shape": [
+    28726,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "04f746a4dde41adbfe5727c6ff77839d1b0b21d6d65bdb0253557e0391c5d44c"
+  },
+  "machine-3-7": {
+   "path": "cloud_data/targets/machine-3-7.npy",
+   "sha256": "d36463512d15c52c556dae5590643465d3bff93f4d0c10fb57364d78d2b318ea",
+   "bytes": 8726448,
+   "shape": [
+    28705,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "a4588c1f39905d03bd24fce65052e7b175fba336d081843325ef780c9ed8cdad"
+  },
+  "machine-3-8": {
+   "path": "cloud_data/targets/machine-3-8.npy",
+   "sha256": "70897b1c5658cc349d9c041d5421df0425355a7263b3d0914c4e3fce6ff027c2",
+   "bytes": 8726144,
+   "shape": [
+    28704,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "fa79d5dad3a703fbc13faf0eab26d9466b74789f2bb0d22776f2adaa4236f085"
+  },
+  "machine-3-9": {
+   "path": "cloud_data/targets/machine-3-9.npy",
+   "sha256": "9068c9d7f74bc43fa46c63a1a067290c70e8087d5be8fb3aa95e799bd3b71e27",
+   "bytes": 8728880,
+   "shape": [
+    28713,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "5a8968c269a8a3562e54235aa05344b262f44829c2bae04cf9f5d364f388310d"
+  },
+  "machine-3-10": {
+   "path": "cloud_data/targets/machine-3-10.npy",
+   "sha256": "b01dab90c6d778cf14934b31eb97746ee0d18bffb63288a6b9c2af7584d0d6a8",
+   "bytes": 7202800,
+   "shape": [
+    23693,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "febaf197d4a8864f3a70a5e5c0926d6dab8f1b515cf0d90d31ee81a22d80392f"
+  },
+  "machine-3-11": {
+   "path": "cloud_data/targets/machine-3-11.npy",
+   "sha256": "17fd870b3a464600da835e76e9ec3fb881797b365f63bb5c11d1e78c57623479",
+   "bytes": 8723712,
+   "shape": [
+    28696,
+    38
+   ],
+   "dtype": "float64",
+   "raw_sha": "c62f52e65d1b892ef8c556b38aa5c1d3504cf0cdd97a94e7df08985b922d7af0"
+  }
+ },
+ "s1": {
+  "42": {
+   "run_id": "s1_machine-3-3_seed42",
+   "selected_epoch": 3,
+   "state_dict_path": "bundle/cloud_data/s1/seed42_state_dict.pt",
+   "state_dict_sha256": "59689111b6f407018300693b884e1316056f10e3b14e61e1f601a75d48d50ab8",
+   "state_dict_bytes": 29422249,
+   "state_dict_digest": "c4e0247297af13681cf3c703fb4cad2da70479faa935de57b712effd5605cfc1",
+   "source_checkpoint_sha256": "59689111b6f407018300693b884e1316056f10e3b14e61e1f601a75d48d50ab8",
+   "source_checkpoint_bytes": 29422249,
+   "selection_rule": "max val_auroc, then max val_average_precision, then earliest epoch",
+   "training": "trained from scratch by TS18/source S1 protocol; validation AUROC first, then AP, then earliest epoch"
+  },
+  "1234": {
+   "run_id": "s1_machine-3-3_seed1234",
+   "selected_epoch": 9,
+   "state_dict_path": "bundle/cloud_data/s1/seed1234_state_dict.pt",
+   "state_dict_sha256": "00a1590f66612257cf8f6b0b34dd3c98a9b054454b7edc014c115535d000fdf1",
+   "state_dict_bytes": 29422249,
+   "state_dict_digest": "c299c0ef652253957d0f121b885250584c5ad5ac1c1ef203e2c270133f7f7c0a",
+   "source_checkpoint_sha256": "00a1590f66612257cf8f6b0b34dd3c98a9b054454b7edc014c115535d000fdf1",
+   "source_checkpoint_bytes": 29422249,
+   "selection_rule": "max val_auroc, then max val_average_precision, then earliest epoch",
+   "training": "trained from scratch by TS18/source S1 protocol; validation AUROC first, then AP, then earliest epoch"
+  },
+  "2026": {
+   "run_id": "s1_machine-3-3_seed2026",
+   "selected_epoch": 12,
+   "state_dict_path": "bundle/cloud_data/s1/seed2026_state_dict.pt",
+   "state_dict_sha256": "1d356e75ee47099cb7045abd13b20b7ad923757a5a74e60bff40ec6e9b2eafd5",
+   "state_dict_bytes": 29422249,
+   "state_dict_digest": "3bbd63239e86f7376e327a7a8c4bfd49edd1f3bece74b5f95b4a6beec5227ddb",
+   "source_checkpoint_sha256": "1d356e75ee47099cb7045abd13b20b7ad923757a5a74e60bff40ec6e9b2eafd5",
+   "source_checkpoint_bytes": 29422249,
+   "selection_rule": "max val_auroc, then max val_average_precision, then earliest epoch",
+   "training": "trained from scratch by TS18/source S1 protocol; validation AUROC first, then AP, then earliest epoch"
+  }
+ },
+ "source_provenance": {
+  "selected_source": "machine-3-3",
+  "plan_sha256": "f6fa39c8a4d934c2e317310468e47785b1c298c5dfae576ed4da05595daca369",
+  "workflow_sha256": "dd28d17380f87a630ded867648eae006b1dec9f882422752156f001e3ac83676",
+  "source_config_sha256": "f28b49cdec54f85e4b804639770ccc64a6e3f52ed67eff6022e1d483aad765f4",
+  "selection_sha256": "48d3f4ec2bf287a54217381b51468ad7042e845fe968dfcd865788dfd715893d",
+  "selection_rule": "max val_auroc, then max val_average_precision, then earliest epoch",
+  "note": "targets contain raw sequences only; no target labels in cloud data"
+ }
+}

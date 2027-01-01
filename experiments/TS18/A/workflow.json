@@ -1,0 +1,245 @@
+{
+ "schema": "ts18-a-workflow-v1",
+ "experiment": "TS18-A",
+ "selected_source": "machine-3-3",
+ "targets": [
+  "machine-3-1",
+  "machine-3-2",
+  "machine-3-4",
+  "machine-3-5",
+  "machine-3-6",
+  "machine-3-7",
+  "machine-3-8",
+  "machine-3-9",
+  "machine-3-10",
+  "machine-3-11"
+ ],
+ "targets_meta": {
+  "machine-3-1": {
+   "path": "cloud_data/targets/machine-3-1.npy",
+   "sha256": "5a5f11cc98f92ef60b51428386a2b5a76f3f04e0c6df2cd7c6b051101668d286",
+   "bytes": 8724928,
+   "shape": [
+    28700,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-1.txt",
+   "raw_sha": "b110b204ba4919250351eba7aa253d73ab54af0cf18e272b9b284de5fa7df88d",
+   "machine": "machine-3-1"
+  },
+  "machine-3-2": {
+   "path": "cloud_data/targets/machine-3-2.npy",
+   "sha256": "1ea481bf37582bcffbca3a1b33e47a70b8cade12ddea7b5b18a6660372aa78e2",
+   "bytes": 7205840,
+   "shape": [
+    23703,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-2.txt",
+   "raw_sha": "5f83ded5fbfb9b682030bdd7dd82eb53a77f9caa3773ddcc7e38db73c25db46e",
+   "machine": "machine-3-2"
+  },
+  "machine-3-4": {
+   "path": "cloud_data/targets/machine-3-4.npy",
+   "sha256": "2b135e6ac92a6da1dc88ecd7161f1c01f0c93179581324f7a3d7f366fa1376a9",
+   "bytes": 7200976,
+   "shape": [
+    23687,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-4.txt",
+   "raw_sha": "07e1b43e20b7d8300fcd4b4f45ea47ea8c851f3dbd7d1fe971139c32f039357e",
+   "machine": "machine-3-4"
+  },
+  "machine-3-5": {
+   "path": "cloud_data/targets/machine-3-5.npy",
+   "sha256": "3d1a1667aea4fdbefbf5f4c6bf66cc0eb432f8fb0197edb0da2fec2660e7de36",
+   "bytes": 7202192,
+   "shape": [
+    23691,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-5.txt",
+   "raw_sha": "85dbb13b3076981ad917f42081b71a1440d8b2aafd9bee626f0d1cacff43fcd6",
+   "machine": "machine-3-5"
+  },
+  "machine-3-6": {
+   "path": "cloud_data/targets/machine-3-6.npy",
+   "sha256": "2c8779554394fa2ebfe6fb84396162dd45d236b5b48ba556eba9eaaeae5056ba",
+   "bytes": 8732832,
+   "shape": [
+    28726,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-6.txt",
+   "raw_sha": "04f746a4dde41adbfe5727c6ff77839d1b0b21d6d65bdb0253557e0391c5d44c",
+   "machine": "machine-3-6"
+  },
+  "machine-3-7": {
+   "path": "cloud_data/targets/machine-3-7.npy",
+   "sha256": "d36463512d15c52c556dae5590643465d3bff93f4d0c10fb57364d78d2b318ea",
+   "bytes": 8726448,
+   "shape": [
+    28705,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-7.txt",
+   "raw_sha": "a4588c1f39905d03bd24fce65052e7b175fba336d081843325ef780c9ed8cdad",
+   "machine": "machine-3-7"
+  },
+  "machine-3-8": {
+   "path": "cloud_data/targets/machine-3-8.npy",
+   "sha256": "70897b1c5658cc349d9c041d5421df0425355a7263b3d0914c4e3fce6ff027c2",
+   "bytes": 8726144,
+   "shape": [
+    28704,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-8.txt",
+   "raw_sha": "fa79d5dad3a703fbc13faf0eab26d9466b74789f2bb0d22776f2adaa4236f085",
+   "machine": "machine-3-8"
+  },
+  "machine-3-9": {
+   "path": "cloud_data/targets/machine-3-9.npy",
+   "sha256": "9068c9d7f74bc43fa46c63a1a067290c70e8087d5be8fb3aa95e799bd3b71e27",
+   "bytes": 8728880,
+   "shape": [
+    28713,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-9.txt",
+   "raw_sha": "5a8968c269a8a3562e54235aa05344b262f44829c2bae04cf9f5d364f388310d",
+   "machine": "machine-3-9"
+  },
+  "machine-3-10": {
+   "path": "cloud_data/targets/machine-3-10.npy",
+   "sha256": "b01dab90c6d778cf14934b31eb97746ee0d18bffb63288a6b9c2af7584d0d6a8",
+   "bytes": 7202800,
+   "shape": [
+    23693,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-10.txt",
+   "raw_sha": "febaf197d4a8864f3a70a5e5c0926d6dab8f1b515cf0d90d31ee81a22d80392f",
+   "machine": "machine-3-10"
+  },
+  "machine-3-11": {
+   "path": "cloud_data/targets/machine-3-11.npy",
+   "sha256": "17fd870b3a464600da835e76e9ec3fb881797b365f63bb5c11d1e78c57623479",
+   "bytes": 8723712,
+   "shape": [
+    28696,
+    38
+   ],
+   "dtype": "float64",
+   "raw_path": "D:\\Datasets\\DACAD\\SMD\\machine-3-11.txt",
+   "raw_sha": "c62f52e65d1b892ef8c556b38aa5c1d3504cf0cdd97a94e7df08985b922d7af0",
+   "machine": "machine-3-11"
+  }
+ },
+ "seeds": [
+  42,
+  1234,
+  2026
+ ],
+ "matrix": {
+  "A0": [
+   "UU",
+   "D60",
+   "G60",
+   "TP",
+   "TPr",
+   "G_TP"
+  ],
+  "NH": [
+   "UU",
+   "D60",
+   "G60",
+   "TP",
+   "TPr",
+   "G_TP",
+   "MatchTP_1",
+   "MatchTP_2",
+   "MatchTP_3",
+   "MatchTPr_1",
+   "MatchTPr_2",
+   "MatchTPr_3"
+  ],
+  "B10": [
+   "D60",
+   "G60"
+  ]
+ },
+ "groups": [
+  "Frozen",
+  "A0_UU",
+  "A0_D60",
+  "A0_G60",
+  "A0_TP",
+  "A0_TPr",
+  "A0_G_TP",
+  "NH_UU",
+  "NH_D60",
+  "NH_G60",
+  "NH_TP",
+  "NH_TPr",
+  "NH_G_TP",
+  "NH_MatchTP_1",
+  "NH_MatchTP_2",
+  "NH_MatchTP_3",
+  "NH_MatchTPr_1",
+  "NH_MatchTPr_2",
+  "NH_MatchTPr_3",
+  "B10_D60",
+  "B10_G60"
+ ],
+ "units": [
+  "machine-3-3/machine-3-1/seed42",
+  "machine-3-3/machine-3-1/seed1234",
+  "machine-3-3/machine-3-1/seed2026",
+  "machine-3-3/machine-3-2/seed42",
+  "machine-3-3/machine-3-2/seed1234",
+  "machine-3-3/machine-3-2/seed2026",
+  "machine-3-3/machine-3-4/seed42",
+  "machine-3-3/machine-3-4/seed1234",
+  "machine-3-3/machine-3-4/seed2026",
+  "machine-3-3/machine-3-5/seed42",
+  "machine-3-3/machine-3-5/seed1234",
+  "machine-3-3/machine-3-5/seed2026",
+  "machine-3-3/machine-3-6/seed42",
+  "machine-3-3/machine-3-6/seed1234",
+  "machine-3-3/machine-3-6/seed2026",
+  "machine-3-3/machine-3-7/seed42",
+  "machine-3-3/machine-3-7/seed1234",
+  "machine-3-3/machine-3-7/seed2026",
+  "machine-3-3/machine-3-8/seed42",
+  "machine-3-3/machine-3-8/seed1234",
+  "machine-3-3/machine-3-8/seed2026",
+  "machine-3-3/machine-3-9/seed42",
+  "machine-3-3/machine-3-9/seed1234",
+  "machine-3-3/machine-3-9/seed2026",
+  "machine-3-3/machine-3-10/seed42",
+  "machine-3-3/machine-3-10/seed1234",
+  "machine-3-3/machine-3-10/seed2026",
+  "machine-3-3/machine-3-11/seed42",
+  "machine-3-3/machine-3-11/seed1234",
+  "machine-3-3/machine-3-11/seed2026"
+ ],
+ "source_config": "source/config.json",
+ "source_cloud_manifest": "source/cloud_data/manifest.json",
+ "bundle_protocol_template": "bundle/protocol_template.json",
+ "selection_rule": "max val_auroc, then max val_average_precision, then earliest epoch",
+ "selection_json": "selection.json",
+ "selected_screening_record": "source/screening/machine-3-3.json",
+ "target_labels_included": false,
+ "source_test_labels_included": false
+}

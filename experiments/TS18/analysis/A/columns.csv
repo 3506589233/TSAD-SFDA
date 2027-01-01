@@ -1,0 +1,603 @@
+table,column,description
+summary,scope,统计范围名；详见 scopes.csv。
+summary,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+summary,best_f1,Best F1：TS17 升序 PR 阈值中首次最大异常 F1 点。
+summary,macro_f1,Macro-F1：在该阈值上严格大于判别后计算。
+summary,ap,AUPR / average_precision_score。
+summary,auroc,AUROC / roc_auc_score。
+summary,best_f1_rank,best_f1 scope 内排名。
+summary,macro_f1_rank,macro_f1 scope 内排名。
+summary,ap_rank,ap scope 内排名。
+summary,auroc_rank,auroc scope 内排名。
+summary,n_valid_targets,有至少一个有效配对单元的目标机数。
+summary,n_expected_targets,scope 预期目标机数。
+summary,n_valid_cells,有效单元格数。
+summary,n_expected_cells,scope 预期目标×种子单元格数。
+summary,n_valid_components,有效 scope 组件数（目标机等权或三组等权；全空组件不计）。
+summary,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+rankings,scope,统计范围名；详见 scopes.csv。
+rankings,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+rankings,rank,scope 内按指标降序排名（平均秩，并列同秩）。
+rankings,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+rankings,score,排名表中的指标值。
+rankings,n_valid_targets,有至少一个有效配对单元的目标机数。
+rankings,n_expected_targets,scope 预期目标机数。
+scopes,scope,统计范围名；详见 scopes.csv。
+scopes,description,scope 中文说明。
+scopes,n_targets,scope 目标机数。
+scopes,n_seeds,种子数。
+scopes,n_expected_units_per_group,每组预期配对数。
+scopes,n_components,scope 组件数。
+scopes,component_weights,组件名及权重。
+scopes,routes,scope 内路线 source->target 列表。
+cells,source,源机器（machine-3-3 等）。
+cells,target,目标机（machine-3-1 等）。
+cells,seed,随机种子 42/1234/2026。
+cells,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+cells,n_reps,纳入求和的完整重复数。
+cells,best_f1,Best F1：TS17 升序 PR 阈值中首次最大异常 F1 点。
+cells,macro_f1,Macro-F1：在该阈值上严格大于判别后计算。
+cells,ap,AUPR / average_precision_score。
+cells,auroc,AUROC / roc_auc_score。
+target_scores,source,源机器（machine-3-3 等）。
+target_scores,target,目标机（machine-3-1 等）。
+target_scores,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+target_scores,n_seeds,种子数。
+target_scores,seeds,有效种子列表，分号分隔。
+target_scores,missing_seeds,缺失种子列表，分号分隔。
+target_scores,best_f1,Best F1：TS17 升序 PR 阈值中首次最大异常 F1 点。
+target_scores,macro_f1,Macro-F1：在该阈值上严格大于判别后计算。
+target_scores,ap,AUPR / average_precision_score。
+target_scores,auroc,AUROC / roc_auc_score。
+availability,source,源机器（machine-3-3 等）。
+availability,target,目标机（machine-3-1 等）。
+availability,seed,随机种子 42/1234/2026。
+availability,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+availability,expected_reps,预期重复编号。
+availability,observed_reps,观测重复编号。
+availability,missing_reps,缺失重复编号。
+availability,complete,三个节点均在该机该种子有效。
+availability,nonfinite_rows,有 NA/无穷指标的行数。
+coverage,scope,统计范围名；详见 scopes.csv。
+coverage,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+coverage,n_expected_targets,scope 预期目标机数。
+coverage,n_valid_targets,有至少一个有效配对单元的目标机数。
+coverage,n_expected_cells,scope 预期目标×种子单元格数。
+coverage,n_valid_cells,有效单元格数。
+coverage,n_missing_cells,缺失单元格数。
+coverage,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+coverage,missing_cells,缺失单元格 source->target:seed 列表。
+paired_frozen,scope,统计范围名；详见 scopes.csv。
+paired_frozen,reference,配对参照：Frozen 或同前缀 UU。
+paired_frozen,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+paired_frozen,base,配对后项组名。
+paired_frozen,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+paired_frozen,mean_delta,配对差均值（前项减后项）；先目标机内有效种子等权，再按 scope 目标机/组权重等权。
+paired_frozen,median_delta,"全部有效 (源,目标,种子) 配对单元差值的中位数。"
+paired_frozen,median_target_delta,目标机层面（种子内先均值）差值中位数。
+paired_frozen,wins,配对单元差值 > +1e-12 的个数。
+paired_frozen,ties,配对单元 |差值| <= 1e-12 的个数。
+paired_frozen,losses,配对单元差值 < -1e-12 的个数。
+paired_frozen,target_wins,目标机层面胜数。
+paired_frozen,target_ties,目标机层面平数。
+paired_frozen,target_losses,目标机层面负数。
+paired_frozen,worst_degradation,最差配对单元差值（最小 delta）。
+paired_frozen,worst_source,最差配对单元来源 source。
+paired_frozen,worst_target,最差配对单元目标 target。
+paired_frozen,worst_seed,最差配对单元 seed。
+paired_frozen,worst_target_degradation,最差目标机层面差值。
+paired_frozen,worst_target_source,最差目标机层面 source。
+paired_frozen,worst_target_target,最差目标机层面 target。
+paired_frozen,delta_seed_42,seed=42 下 scope 加权配对差。
+paired_frozen,delta_seed_1234,seed=1234 下 scope 加权配对差。
+paired_frozen,delta_seed_2026,seed=2026 下 scope 加权配对差。
+paired_frozen,n_valid_targets_seed_42,seed=42 有效目标机数。
+paired_frozen,n_valid_targets_seed_1234,seed=1234 有效目标机数。
+paired_frozen,n_valid_targets_seed_2026,seed=2026 有效目标机数。
+paired_frozen,n_valid_units,"有效配对 (目标,种子) 单元数。"
+paired_frozen,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+paired_frozen,n_missing_units,缺失配对单元数。
+paired_frozen,n_valid_targets,有至少一个有效配对单元的目标机数。
+paired_frozen,n_expected_targets,scope 预期目标机数。
+paired_frozen,n_valid_components,有效 scope 组件数（目标机等权或三组等权；全空组件不计）。
+paired_frozen,n_expected_components,scope 组件总数。
+paired_frozen,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+paired_frozen,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+paired_uu,scope,统计范围名；详见 scopes.csv。
+paired_uu,reference,配对参照：Frozen 或同前缀 UU。
+paired_uu,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+paired_uu,base,配对后项组名。
+paired_uu,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+paired_uu,mean_delta,配对差均值（前项减后项）；先目标机内有效种子等权，再按 scope 目标机/组权重等权。
+paired_uu,median_delta,"全部有效 (源,目标,种子) 配对单元差值的中位数。"
+paired_uu,median_target_delta,目标机层面（种子内先均值）差值中位数。
+paired_uu,wins,配对单元差值 > +1e-12 的个数。
+paired_uu,ties,配对单元 |差值| <= 1e-12 的个数。
+paired_uu,losses,配对单元差值 < -1e-12 的个数。
+paired_uu,target_wins,目标机层面胜数。
+paired_uu,target_ties,目标机层面平数。
+paired_uu,target_losses,目标机层面负数。
+paired_uu,worst_degradation,最差配对单元差值（最小 delta）。
+paired_uu,worst_source,最差配对单元来源 source。
+paired_uu,worst_target,最差配对单元目标 target。
+paired_uu,worst_seed,最差配对单元 seed。
+paired_uu,worst_target_degradation,最差目标机层面差值。
+paired_uu,worst_target_source,最差目标机层面 source。
+paired_uu,worst_target_target,最差目标机层面 target。
+paired_uu,delta_seed_42,seed=42 下 scope 加权配对差。
+paired_uu,delta_seed_1234,seed=1234 下 scope 加权配对差。
+paired_uu,delta_seed_2026,seed=2026 下 scope 加权配对差。
+paired_uu,n_valid_targets_seed_42,seed=42 有效目标机数。
+paired_uu,n_valid_targets_seed_1234,seed=1234 有效目标机数。
+paired_uu,n_valid_targets_seed_2026,seed=2026 有效目标机数。
+paired_uu,n_valid_units,"有效配对 (目标,种子) 单元数。"
+paired_uu,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+paired_uu,n_missing_units,缺失配对单元数。
+paired_uu,n_valid_targets,有至少一个有效配对单元的目标机数。
+paired_uu,n_expected_targets,scope 预期目标机数。
+paired_uu,n_valid_components,有效 scope 组件数（目标机等权或三组等权；全空组件不计）。
+paired_uu,n_expected_components,scope 组件总数。
+paired_uu,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+paired_uu,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+paired,scope,统计范围名；详见 scopes.csv。
+paired,reference,配对参照：Frozen 或同前缀 UU。
+paired,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+paired,base,配对后项组名。
+paired,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+paired,mean_delta,配对差均值（前项减后项）；先目标机内有效种子等权，再按 scope 目标机/组权重等权。
+paired,median_delta,"全部有效 (源,目标,种子) 配对单元差值的中位数。"
+paired,median_target_delta,目标机层面（种子内先均值）差值中位数。
+paired,wins,配对单元差值 > +1e-12 的个数。
+paired,ties,配对单元 |差值| <= 1e-12 的个数。
+paired,losses,配对单元差值 < -1e-12 的个数。
+paired,target_wins,目标机层面胜数。
+paired,target_ties,目标机层面平数。
+paired,target_losses,目标机层面负数。
+paired,worst_degradation,最差配对单元差值（最小 delta）。
+paired,worst_source,最差配对单元来源 source。
+paired,worst_target,最差配对单元目标 target。
+paired,worst_seed,最差配对单元 seed。
+paired,worst_target_degradation,最差目标机层面差值。
+paired,worst_target_source,最差目标机层面 source。
+paired,worst_target_target,最差目标机层面 target。
+paired,delta_seed_42,seed=42 下 scope 加权配对差。
+paired,delta_seed_1234,seed=1234 下 scope 加权配对差。
+paired,delta_seed_2026,seed=2026 下 scope 加权配对差。
+paired,n_valid_targets_seed_42,seed=42 有效目标机数。
+paired,n_valid_targets_seed_1234,seed=1234 有效目标机数。
+paired,n_valid_targets_seed_2026,seed=2026 有效目标机数。
+paired,n_valid_units,"有效配对 (目标,种子) 单元数。"
+paired,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+paired,n_missing_units,缺失配对单元数。
+paired,n_valid_targets,有至少一个有效配对单元的目标机数。
+paired,n_expected_targets,scope 预期目标机数。
+paired,n_valid_components,有效 scope 组件数（目标机等权或三组等权；全空组件不计）。
+paired,n_expected_components,scope 组件总数。
+paired,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+paired,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+contrasts,scope,统计范围名；详见 scopes.csv。
+contrasts,family,重点对比族。
+contrasts,contrast,对比名 前组-后组。
+contrasts,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+contrasts,base,配对后项组名。
+contrasts,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+contrasts,mean_delta,配对差均值（前项减后项）；先目标机内有效种子等权，再按 scope 目标机/组权重等权。
+contrasts,median_delta,"全部有效 (源,目标,种子) 配对单元差值的中位数。"
+contrasts,median_target_delta,目标机层面（种子内先均值）差值中位数。
+contrasts,wins,配对单元差值 > +1e-12 的个数。
+contrasts,ties,配对单元 |差值| <= 1e-12 的个数。
+contrasts,losses,配对单元差值 < -1e-12 的个数。
+contrasts,target_wins,目标机层面胜数。
+contrasts,target_ties,目标机层面平数。
+contrasts,target_losses,目标机层面负数。
+contrasts,worst_degradation,最差配对单元差值（最小 delta）。
+contrasts,worst_source,最差配对单元来源 source。
+contrasts,worst_target,最差配对单元目标 target。
+contrasts,worst_seed,最差配对单元 seed。
+contrasts,worst_target_degradation,最差目标机层面差值。
+contrasts,worst_target_source,最差目标机层面 source。
+contrasts,worst_target_target,最差目标机层面 target。
+contrasts,delta_seed_42,seed=42 下 scope 加权配对差。
+contrasts,delta_seed_1234,seed=1234 下 scope 加权配对差。
+contrasts,delta_seed_2026,seed=2026 下 scope 加权配对差。
+contrasts,n_valid_targets_seed_42,seed=42 有效目标机数。
+contrasts,n_valid_targets_seed_1234,seed=1234 有效目标机数。
+contrasts,n_valid_targets_seed_2026,seed=2026 有效目标机数。
+contrasts,n_valid_units,"有效配对 (目标,种子) 单元数。"
+contrasts,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+contrasts,n_missing_units,缺失配对单元数。
+contrasts,n_valid_targets,有至少一个有效配对单元的目标机数。
+contrasts,n_expected_targets,scope 预期目标机数。
+contrasts,n_valid_components,有效 scope 组件数（目标机等权或三组等权；全空组件不计）。
+contrasts,n_expected_components,scope 组件总数。
+contrasts,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+contrasts,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+direction_reversal,scope,统计范围名；详见 scopes.csv。
+direction_reversal,family,重点对比族。
+direction_reversal,contrast,对比名 前组-后组。
+direction_reversal,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+direction_reversal,base,配对后项组名。
+direction_reversal,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+direction_reversal,old_scope,方向参照 scope：old_m1_six。
+direction_reversal,old_delta,old_m1_six 的均差。
+direction_reversal,old_sign,old_m1_six 差值符号。
+direction_reversal,delta,group_score - base_score 或逐机剔除后 scope 均值差。
+direction_reversal,sign,当前差值符号。
+direction_reversal,mean_delta,配对差均值（前项减后项）；先目标机内有效种子等权，再按 scope 目标机/组权重等权。
+direction_reversal,median_delta,"全部有效 (源,目标,种子) 配对单元差值的中位数。"
+direction_reversal,reversed,当前符号与旧符号均非零且相反。
+direction_reversal,wins,配对单元差值 > +1e-12 的个数。
+direction_reversal,ties,配对单元 |差值| <= 1e-12 的个数。
+direction_reversal,losses,配对单元差值 < -1e-12 的个数。
+direction_reversal,worst_degradation,最差配对单元差值（最小 delta）。
+direction_reversal,worst_source,最差配对单元来源 source。
+direction_reversal,worst_target,最差配对单元目标 target。
+direction_reversal,worst_seed,最差配对单元 seed。
+direction_reversal,delta_seed_42,seed=42 下 scope 加权配对差。
+direction_reversal,delta_seed_1234,seed=1234 下 scope 加权配对差。
+direction_reversal,delta_seed_2026,seed=2026 下 scope 加权配对差。
+direction_reversal,seed_42_sign,seed42 差值符号。
+direction_reversal,seed_1234_sign,seed1234 差值符号。
+direction_reversal,seed_2026_sign,seed2026 差值符号。
+direction_reversal,seed_42_reversed,seed42 相对 old_sign 是否反向。
+direction_reversal,seed_1234_reversed,seed1234 相对 old_sign 是否反向。
+direction_reversal,seed_2026_reversed,seed2026 相对 old_sign 是否反向。
+direction_reversal,n_seeds_valid,有效种子数。
+direction_reversal,seed_reversed_count,反向种子计数。
+direction_reversal,seeds_consistent,三种子同号且与总符号一致。
+direction_reversal,all_seeds_reversed,三种子均相对旧符号反向且旧符号非零。
+direction_reversal,n_valid_units,"有效配对 (目标,种子) 单元数。"
+direction_reversal,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+direction_reversal,n_missing_units,缺失配对单元数。
+direction_reversal,n_valid_targets,有至少一个有效配对单元的目标机数。
+direction_reversal,n_expected_targets,scope 预期目标机数。
+direction_reversal,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+direction_reversal,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+direction_reversal,n_leaveout,可剔除路线数。
+direction_reversal,n_leaveout_determinate,剔除后有确定符号的路线数。
+direction_reversal,n_leaveout_reversed,剔除后反向的路线数。
+direction_reversal,leaveout_all_reversed,所有剔除均反向。
+direction_reversal,leaveout_reversed_targets,剔除后反向的目标机列表。
+direction_reversal,leaveout_not_reversed_targets,未反向目标机列表。
+direction_seed,scope,统计范围名；详见 scopes.csv。
+direction_seed,family,重点对比族。
+direction_seed,contrast,对比名 前组-后组。
+direction_seed,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+direction_seed,base,配对后项组名。
+direction_seed,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+direction_seed,seed,随机种子 42/1234/2026。
+direction_seed,delta,group_score - base_score 或逐机剔除后 scope 均值差。
+direction_seed,sign,当前差值符号。
+direction_seed,old_scope,方向参照 scope：old_m1_six。
+direction_seed,old_delta,old_m1_six 的均差。
+direction_seed,old_sign,old_m1_six 差值符号。
+direction_seed,reversed,当前符号与旧符号均非零且相反。
+direction_seed,n_valid_units,"有效配对 (目标,种子) 单元数。"
+direction_seed,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+direction_seed,n_valid_targets,有至少一个有效配对单元的目标机数。
+direction_seed,n_expected_targets,scope 预期目标机数。
+direction_seed,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+route_direction,route,路线 source->target。
+route_direction,source,源机器（machine-3-3 等）。
+route_direction,target,目标机（machine-3-1 等）。
+route_direction,route_group,路线分组。
+route_direction,family,重点对比族。
+route_direction,contrast,对比名 前组-后组。
+route_direction,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+route_direction,base,配对后项组名。
+route_direction,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+route_direction,delta,group_score - base_score 或逐机剔除后 scope 均值差。
+route_direction,sign,当前差值符号。
+route_direction,old_scope,方向参照 scope：old_m1_six。
+route_direction,old_delta,old_m1_six 的均差。
+route_direction,old_sign,old_m1_six 差值符号。
+route_direction,reversed,当前符号与旧符号均非零且相反。
+route_direction,wins,配对单元差值 > +1e-12 的个数。
+route_direction,ties,配对单元 |差值| <= 1e-12 的个数。
+route_direction,losses,配对单元差值 < -1e-12 的个数。
+route_direction,worst_degradation,最差配对单元差值（最小 delta）。
+route_direction,worst_seed,最差配对单元 seed。
+route_direction,delta_seed_42,seed=42 下 scope 加权配对差。
+route_direction,delta_seed_1234,seed=1234 下 scope 加权配对差。
+route_direction,delta_seed_2026,seed=2026 下 scope 加权配对差。
+route_direction,seed_42_sign,seed42 差值符号。
+route_direction,seed_1234_sign,seed1234 差值符号。
+route_direction,seed_2026_sign,seed2026 差值符号。
+route_direction,seed_42_reversed,seed42 相对 old_sign 是否反向。
+route_direction,seed_1234_reversed,seed1234 相对 old_sign 是否反向。
+route_direction,seed_2026_reversed,seed2026 相对 old_sign 是否反向。
+route_direction,n_valid_units,"有效配对 (目标,种子) 单元数。"
+route_direction,n_expected_units,预期配对单元数（scope 目标机数 × 3 种子）。
+route_direction,n_missing_units,缺失配对单元数。
+route_direction,missing_units,缺失配对单元列表 source->target:seed，分号分隔。
+route_direction,seeds_consistent,三种子同号且与总符号一致。
+leave_one_out,scope,统计范围名；详见 scopes.csv。
+leave_one_out,family,重点对比族。
+leave_one_out,contrast,对比名 前组-后组。
+leave_one_out,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+leave_one_out,base,配对后项组名。
+leave_one_out,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+leave_one_out,excluded_route,被剔除的 source->target。
+leave_one_out,excluded_source,被剔除 source。
+leave_one_out,excluded_target,被剔除 target。
+leave_one_out,n_valid_targets_left,剔除后有效目标机数。
+leave_one_out,n_valid_components_left,剔除后有效组件数。
+leave_one_out,delta,group_score - base_score 或逐机剔除后 scope 均值差。
+leave_one_out,sign,当前差值符号。
+leave_one_out,old_scope,方向参照 scope：old_m1_six。
+leave_one_out,old_delta,old_m1_six 的均差。
+leave_one_out,old_sign,old_m1_six 差值符号。
+leave_one_out,reversed,当前符号与旧符号均非零且相反。
+paired_route_seed,route,路线 source->target。
+paired_route_seed,source,源机器（machine-3-3 等）。
+paired_route_seed,target,目标机（machine-3-1 等）。
+paired_route_seed,route_group,路线分组。
+paired_route_seed,reference,配对参照：Frozen 或同前缀 UU。
+paired_route_seed,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+paired_route_seed,base,配对后项组名。
+paired_route_seed,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+paired_route_seed,seed,随机种子 42/1234/2026。
+paired_route_seed,group_score,group 在该机该种子的指标值（重复已平均）。
+paired_route_seed,base_score,base 配对值。
+paired_route_seed,delta,group_score - base_score 或逐机剔除后 scope 均值差。
+paired_route_seed,outcome,配对结果 win/tie/loss，1e-12 容差；无效为空。
+paired_route_seed,valid,该配对单元是否有效。
+paired_route,route,路线 source->target。
+paired_route,source,源机器（machine-3-3 等）。
+paired_route,target,目标机（machine-3-1 等）。
+paired_route,route_group,路线分组。
+paired_route,reference,配对参照：Frozen 或同前缀 UU。
+paired_route,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+paired_route,base,配对后项组名。
+paired_route,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+paired_route,n_valid_seeds,n_valid_seeds
+paired_route,seeds,有效种子列表，分号分隔。
+paired_route,missing_seeds,缺失种子列表，分号分隔。
+paired_route,mean_delta,配对差均值（前项减后项）；先目标机内有效种子等权，再按 scope 目标机/组权重等权。
+paired_route,median_delta,"全部有效 (源,目标,种子) 配对单元差值的中位数。"
+paired_route,wins,配对单元差值 > +1e-12 的个数。
+paired_route,ties,配对单元 |差值| <= 1e-12 的个数。
+paired_route,losses,配对单元差值 < -1e-12 的个数。
+paired_route,worst_seed,最差配对单元 seed。
+paired_route,worst_degradation,最差配对单元差值（最小 delta）。
+paired_leave_one_out,scope,统计范围名；详见 scopes.csv。
+paired_leave_one_out,reference,配对参照：Frozen 或同前缀 UU。
+paired_leave_one_out,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+paired_leave_one_out,base,配对后项组名。
+paired_leave_one_out,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+paired_leave_one_out,excluded_route,被剔除的 source->target。
+paired_leave_one_out,excluded_source,被剔除 source。
+paired_leave_one_out,excluded_target,被剔除 target。
+paired_leave_one_out,n_valid_targets_left,剔除后有效目标机数。
+paired_leave_one_out,n_valid_components_left,剔除后有效组件数。
+paired_leave_one_out,delta,group_score - base_score 或逐机剔除后 scope 均值差。
+paired_leave_one_out,sign,当前差值符号。
+paired_leave_one_out,full_delta,未剔除时的 scope 加权配对差。
+paired_leave_one_out,full_sign,未剔除时符号。
+paired_leave_one_out,sign_flip,剔除后符号相对全量是否翻转（任一为 0 则空）。
+decomposition,scope,统计范围名；详见 scopes.csv。
+decomposition,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+decomposition,seed,随机种子 42/1234/2026。
+decomposition,n_valid_targets,有至少一个有效配对单元的目标机数。
+decomposition,n_expected_targets,scope 预期目标机数。
+decomposition,n_valid_components,有效 scope 组件数（目标机等权或三组等权；全空组件不计）。
+decomposition,n_expected_components,scope 组件总数。
+decomposition,missing_targets,无任何有效配对单元的目标机列表 source->target，分号分隔。
+decomposition,frozen,Frozen 指标值。
+decomposition,nh_uu,NH_UU 指标值。
+decomposition,nh_g60,NH_G60 指标值。
+decomposition,delta_frozen_nh_uu,NH_UU - Frozen。
+decomposition,delta_nh_uu_nh_g60,NH_G60 - NH_UU。
+decomposition,delta_frozen_nh_g60,NH_G60 - Frozen。
+decomposition,additivity_error,(NH_UU-Frozen)+(NH_G60-NH_UU)-(NH_G60-Frozen)，应为 0。
+decomposition_route_seed,route,路线 source->target。
+decomposition_route_seed,source,源机器（machine-3-3 等）。
+decomposition_route_seed,target,目标机（machine-3-1 等）。
+decomposition_route_seed,route_group,路线分组。
+decomposition_route_seed,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+decomposition_route_seed,seed,随机种子 42/1234/2026。
+decomposition_route_seed,complete,三个节点均在该机该种子有效。
+decomposition_route_seed,frozen,Frozen 指标值。
+decomposition_route_seed,nh_uu,NH_UU 指标值。
+decomposition_route_seed,nh_g60,NH_G60 指标值。
+decomposition_route_seed,delta_frozen_nh_uu,NH_UU - Frozen。
+decomposition_route_seed,delta_nh_uu_nh_g60,NH_G60 - NH_UU。
+decomposition_route_seed,delta_frozen_nh_g60,NH_G60 - Frozen。
+source_change,target,目标机（machine-3-1 等）。
+source_change,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+source_change,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+source_change,old_source,换源前组内源（m2 为 machine-2-1；m3 旧为 machine-3-1）。
+source_change,own_source,换源后本组源（m2 仍 2-1；m3 为新源）。
+source_change,m1_source,对照源 machine-1-1。
+source_change,before_source,换源前源；m2 与 after 相同。
+source_change,before_frozen,换源前该源 Frozen。
+source_change,before_score,换源前该源组分数。
+source_change,before_adaptation_gain,换源前组分数 - 换源前 Frozen。
+source_change,after_source,换源后源。
+source_change,after_frozen,换源后该源 Frozen。
+source_change,after_score,换源后该源组分数。
+source_change,after_adaptation_gain,换源后组分数 - 换源后 Frozen。
+source_change,gain_change,after_adaptation_gain - before_adaptation_gain。
+source_change,m1_frozen,1-1 源 Frozen。
+source_change,m1_score,1-1 源该组分数。
+source_change,m1_adaptation_gain,1-1 源适应增量。
+source_change,old_3_1_frozen,旧 3-1 源 Frozen（无记录，NA）。
+source_change,old_3_1_score,旧 3-1 源组分数（NA）。
+source_change,old_3_1_adaptation_gain,旧 3-1 源适应增量（NA）。
+source_change,n_seeds_before,换源前有效种子数。
+source_change,n_seeds_after,换源后有效种子数。
+source_change,n_seeds_m1,1-1 有效种子数。
+source_change,n_seeds_old_3_1,旧 3-1 有效种子数（0）。
+dual_source_machine,target,目标机（machine-3-1 等）。
+dual_source_machine,own_source,换源后本组源（m2 仍 2-1；m3 为新源）。
+dual_source_machine,m1_source,对照源 machine-1-1。
+dual_source_machine,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+dual_source_machine,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+dual_source_machine,own_frozen,本组源 Frozen。
+dual_source_machine,m1_frozen,1-1 源 Frozen。
+dual_source_machine,frozen_cross_source_change,own_frozen - m1_frozen。
+dual_source_machine,own_score,本组源该组分数。
+dual_source_machine,m1_score,1-1 源该组分数。
+dual_source_machine,score_cross_source_change,own_score - m1_score。
+dual_source_machine,own_adaptation_gain,本组源适应增量 own_score-own_frozen。
+dual_source_machine,m1_adaptation_gain,1-1 源适应增量。
+dual_source_machine,adaptation_gain_cross_source_change,own_adaptation_gain - m1_adaptation_gain。
+dual_source_machine,n_seeds_own,本组源有效种子数。
+dual_source_machine,n_seeds_m1,1-1 有效种子数。
+dual_source_contrasts,target,目标机（machine-3-1 等）。
+dual_source_contrasts,own_source,换源后本组源（m2 仍 2-1；m3 为新源）。
+dual_source_contrasts,m1_source,对照源 machine-1-1。
+dual_source_contrasts,family,重点对比族。
+dual_source_contrasts,contrast,对比名 前组-后组。
+dual_source_contrasts,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+dual_source_contrasts,base,配对后项组名。
+dual_source_contrasts,metric,指标名：best_f1/macro_f1/ap/auroc，均越大越好。
+dual_source_contrasts,own_frozen,本组源 Frozen。
+dual_source_contrasts,m1_frozen,1-1 源 Frozen。
+dual_source_contrasts,frozen_cross_source_change,own_frozen - m1_frozen。
+dual_source_contrasts,own_group_score,本组源 group 分数。
+dual_source_contrasts,m1_group_score,1-1 源 group 分数。
+dual_source_contrasts,group_score_cross_source_change,own_group_score - m1_group_score。
+dual_source_contrasts,own_base_score,本组源 base 分数。
+dual_source_contrasts,m1_base_score,1-1 源 base 分数。
+dual_source_contrasts,base_score_cross_source_change,own_base_score - m1_base_score。
+dual_source_contrasts,own_group_adaptation_gain,本组源 group 适应增量。
+dual_source_contrasts,m1_group_adaptation_gain,1-1 源 group 适应增量。
+dual_source_contrasts,group_adaptation_gain_cross_source_change,两者之差。
+dual_source_contrasts,own_base_adaptation_gain,本组源 base 适应增量。
+dual_source_contrasts,m1_base_adaptation_gain,1-1 源 base 适应增量。
+dual_source_contrasts,base_adaptation_gain_cross_source_change,两者之差。
+dual_source_contrasts,own_method_diff,本组源 group-base 方法差。
+dual_source_contrasts,m1_method_diff,1-1 源 group-base 方法差。
+dual_source_contrasts,method_diff_cross_source_change,own_method_diff - m1_method_diff。
+dual_source_contrasts,own_adaptation_diff,本组源 group/base 适应增量之差。
+dual_source_contrasts,m1_adaptation_diff,1-1 源 group/base 适应增量之差。
+dual_source_contrasts,adaptation_diff_cross_source_change,两者之差。
+dual_source_contrasts,n_seeds_own_group,本组源 group 有效种子数。
+dual_source_contrasts,n_seeds_own_base,本组源 base 有效种子数。
+dual_source_contrasts,n_seeds_m1_group,1-1 源 group 有效种子数。
+dual_source_contrasts,n_seeds_m1_base,1-1 源 base 有效种子数。
+runs,source,源机器（machine-3-3 等）。
+runs,target,目标机（machine-3-1 等）。
+runs,seed,随机种子 42/1234/2026。
+runs,group,方法/来源组（17 个组名之一，含 Match 平均后名称）。
+runs,rep,重复编号。
+runs,best_f1,Best F1：TS17 升序 PR 阈值中首次最大异常 F1 点。
+runs,macro_f1,Macro-F1：在该阈值上严格大于判别后计算。
+runs,ap,AUPR / average_precision_score。
+runs,auroc,AUROC / roc_auc_score。
+runs,threshold,TS17 评价得到的最佳阈值；单类目标/旧 3-1 为 NA。
+runs,error,TS17 双实现四指标最大绝对差。
+runs,missing,缺失原因；旧 3-1 组内为 single-class source validation，单类目标为 single-class target。
+runs,origin,行来源：TS17_reused / TS17_old_3_1_NA / TS18A_new。
+counts,source,源机器（machine-3-3 等）。
+counts,target,目标机（machine-3-1 等）。
+counts,negative,目标窗标签阴性数（TS17 口径，窗口任一点异常即正）。
+counts,positive,目标窗标签阳性数。
+dacadr,source,源机器（machine-3-3 等）。
+dacadr,target,目标机（machine-3-1 等）。
+dacadr,protocol,DACAD-R 协议标记：code-margin2 Best。
+dacadr,available,DACAD-R 是否有已有记录。
+dacadr,best_f1,Best F1：TS17 升序 PR 阈值中首次最大异常 F1 点。
+dacadr,macro_f1,Macro-F1：在该阈值上严格大于判别后计算。
+dacadr,ap,AUPR / average_precision_score。
+dacadr,auroc,AUROC / roc_auc_score。
+audit_summary,check_id,审计检查标识。
+audit_summary,scope,统计范围名；详见 scopes.csv。
+audit_summary,subject,审计对象（源/目标/种子等）。
+audit_summary,status,PASS/FAIL/PENDING/SKIP。
+audit_summary,detail,说明/错误详情。
+audit_summary,path,相关文件路径。
+audit_files,scope,统计范围名；详见 scopes.csv。
+audit_files,path,相关文件路径。
+audit_files,expected_sha,期望 SHA256。
+audit_files,actual_sha,实际 SHA256。
+audit_files,status,PASS/FAIL/PENDING/SKIP。
+audit_files,detail,说明/错误详情。
+audit_weights,scope,统计范围名；详见 scopes.csv。
+audit_weights,source,源机器（machine-3-3 等）。
+audit_weights,seed,随机种子 42/1234/2026。
+audit_weights,path,相关文件路径。
+audit_weights,sha256,实际权重 SHA256。
+audit_weights,expected_sha,期望 SHA256。
+audit_weights,bytes,文件字节数。
+audit_weights,state_dict_digest,纯 state_dict 摘要。
+audit_weights,expected_digest,run.json 记录摘要。
+audit_weights,no_bn,纯 state_dict 中无 BatchNorm running/buffer/键。
+audit_weights,bn_keys,发现的 BN 键。
+audit_weights,status,PASS/FAIL/PENDING/SKIP。
+audit_weights,detail,说明/错误详情。
+audit_seeds,scope,统计范围名；详见 scopes.csv。
+audit_seeds,source,源机器（machine-3-3 等）。
+audit_seeds,seed,随机种子 42/1234/2026。
+audit_seeds,weight_path,权重文件。
+audit_seeds,run_json_path,run.json。
+audit_seeds,epochs_path,epochs.json。
+audit_seeds,selected_epoch,run.json 记录选中轮。
+audit_seeds,recomputed_epoch,按 TS18 AUROC→AP→最早轮重算选中轮。
+audit_seeds,selection_rule,run.json 选轮规则文本。
+audit_seeds,epochs_count,epochs.json 轮数（期望 20）。
+audit_seeds,status,PASS/FAIL/PENDING/SKIP。
+audit_seeds,detail,说明/错误详情。
+audit_bn,scope,统计范围名；详见 scopes.csv。
+audit_bn,source,源机器（machine-3-3 等）。
+audit_bn,seed,随机种子 42/1234/2026。
+audit_bn,path,相关文件路径。
+audit_bn,bn_keys,发现的 BN 键。
+audit_bn,bn_buffers,BN buffer 数量（期望 0）。
+audit_bn,expected_bn_free,协议预期无 BN。
+audit_bn,status,PASS/FAIL/PENDING/SKIP。
+audit_bn,detail,说明/错误详情。
+audit_results,scope,统计范围名；详见 scopes.csv。
+audit_results,source,源机器（machine-3-3 等）。
+audit_results,target,目标机（machine-3-1 等）。
+audit_results,seed,随机种子 42/1234/2026。
+audit_results,scores_path,scores_path
+audit_results,keys_ok,scores.npz 17 个组名与长度/范围检查。
+audit_results,n,目标窗总数。
+audit_results,min,最小值。
+audit_results,max,最大值。
+audit_results,finite,是否有限。
+audit_results,hash_ok,权重/结果封存哈希一致。
+audit_results,done_ok,done.json 文件哈希一致。
+audit_results,state_ok,state.json 身份/源/计划哈希一致。
+audit_results,frozen_direction_status,Frozen 分数方向独立重算状态。
+audit_results,frozen_direction_error,重算 Frozen 最大绝对误差。
+audit_results,status,PASS/FAIL/PENDING/SKIP。
+audit_results,detail,说明/错误详情。
+audit_pools,scope,统计范围名；详见 scopes.csv。
+audit_pools,source,源机器（machine-3-3 等）。
+audit_pools,target,目标机（machine-3-1 等）。
+audit_pools,seed,随机种子 42/1234/2026。
+audit_pools,pool,池名 UU/D60/G60/TP/TPr/G_TP/MatchTP_1..3/MatchTPr_1..3。
+audit_pools,n,目标窗总数。
+audit_pools,size,池大小。
+audit_pools,k,TP 相对 L 的补入预算。
+audit_pools,added,池中不在 L 的窗口数。
+audit_pools,overlap_added_TP,新增窗口与 TP 新增窗口交集。
+audit_pools,distinct_draws,对齐流中不同窗口数。
+audit_pools,hash,池索引 SHA256。
+audit_pools,status,PASS/FAIL/PENDING/SKIP。
+audit_pools,detail,说明/错误详情。
+audit_refs,scope,统计范围名；详见 scopes.csv。
+audit_refs,source,源机器（machine-3-3 等）。
+audit_refs,target,目标机（machine-3-1 等）。
+audit_refs,seed,随机种子 42/1234/2026。
+audit_refs,n,目标窗总数。
+audit_refs,ref_present,index.npz 是否含 ref 参照索引。
+audit_refs,ref_shape,ref 形状。
+audit_refs,ref_hash,ref 内容 SHA256。
+audit_refs,expected_ref_hash,独立重建的 TS3 参照索引 SHA256。
+audit_refs,ref_match,ref 与独立重建一致。
+audit_refs,lq_ok,L/Q 池大小与 Frozen+seed 排名规则一致。
+audit_refs,frozen_score_ok,index.npz 的 Frozen 与 scores.npz 的 Frozen 一致。
+audit_refs,status,PASS/FAIL/PENDING/SKIP。
+audit_refs,detail,说明/错误详情。
+audit_standardization,scope,统计范围名；详见 scopes.csv。
+audit_standardization,source,源机器（machine-3-3 等）。
+audit_standardization,target,目标机（machine-3-1 等）。
+audit_standardization,check,check
+audit_standardization,n,目标窗总数。
+audit_standardization,detail,说明/错误详情。
+audit_standardization,status,PASS/FAIL/PENDING/SKIP。
+audit_standardization,path,相关文件路径。

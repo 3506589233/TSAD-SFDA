@@ -1,0 +1,101 @@
+{
+  "elapsed_seconds": 3.418,
+  "numpy_version": "1.26.4",
+  "ok": true,
+  "schema": "ts18-b-synthetic-tests-v1",
+  "tests": {
+    "alignment_snapshots_and_reset": {
+      "combos": {
+        "NH_P10_fixed_UU": {
+          "final_digest": "76c7f33890132c33f651926dd9dd4d9b29275ff248564e10d6aff5ec3e1ea587",
+          "grad_min": 1.6104251371844807
+        },
+        "NH_P10_shared_UU": {
+          "final_digest": "db1d6436d4928d37d4e273fdaac4ac0ea1111d3ff7d2bf89bffdb7d04df98fd2",
+          "grad_min": 1.1299095579276912
+        },
+        "raw_fixed_UU": {
+          "final_digest": "648e6d8011073d36f61a7eeed716510b29bc4f9aa359727e0cf0a606ff5641ab",
+          "grad_min": 1.6651500085590196
+        },
+        "raw_shared_UU": {
+          "final_digest": "a07c068124f07d0486151d32dc3d0df84b847f868aa66e9c9c7e7767173b23ee",
+          "grad_min": 1.4318631114824638
+        }
+      },
+      "deterministic_reset": true,
+      "ok": true,
+      "reuse_helper": true,
+      "source_unchanged": true
+    },
+    "locked_config_contract": {
+      "config_sha256": "3d45efed07b1799166eb998e5f516c5a8bc287e051bfe82f60303a6762157081",
+      "ok": true
+    },
+    "mmd_and_gradients": {
+      "fixed_grad_norm": 1.7575629771455776,
+      "identical_batch_grad_norm": 7.335189078453552e-07,
+      "identical_batch_grad_tiny": false,
+      "identical_batch_grad_zero": false,
+      "identical_batch_loss": 0.0,
+      "mmd_impl": 0.08326750993728638,
+      "mmd_reference": 0.0832674503326416,
+      "ok": true,
+      "shared_grad_norm": 2.2691717024030598
+    },
+    "nh_p10_tiny_recovery": {
+      "nh_batch": 4,
+      "nh_first_losses": [
+        [
+          0.9349783658981323,
+          1.3643627166748047
+        ],
+        [
+          0.9418553113937378,
+          1.288156509399414
+        ]
+      ],
+      "nh_k": 3,
+      "nh_loss_first": 2.2993412017822266,
+      "nh_loss_last": 2.2300119400024414,
+      "nh_recovered_sha256": "b87222b6a3079e672065634ec90a7e0e6138a043bf19993f5e13c20c590c9168",
+      "nh_reference_feature_sha256": "a2afcd4df678c36a9b4164e51661173b29d69fda76d6f42d850d6e10d9347de7",
+      "nh_steps": 2,
+      "ok": true
+    },
+    "oracle_pools_and_u_mapping": {
+      "normal_pool": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "ok": true,
+      "paired_target_flows_checked": 4,
+      "random_hashes": {
+        "random1": "7f80b6ff08279a38514d0701f8f6273e0f829ebe3c0731c868557761ec1a9174",
+        "random2": "f2e95df928c9196d9280484455866e8bc5ab8c9b71abbcd139ba01bb6614ca07",
+        "random3": "4e6d8ed18d584cff3b4341c751f943dbd3f1c78c11545e545e59a96db0059dc5"
+      },
+      "u_shape": [
+        200,
+        128
+      ]
+    },
+    "resume_done_contract": {
+      "ok": true
+    },
+    "target_standardization": {
+      "constant_channel_zero": true,
+      "ok": true,
+      "shape": [
+        120,
+        100,
+        38
+      ]
+    }
+  },
+  "torch_version": "2.7.1+cpu"
+}

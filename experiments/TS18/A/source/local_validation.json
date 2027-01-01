@@ -1,0 +1,368 @@
+{
+ "schema": "ts18-source-local-validation-v1",
+ "all_passed": true,
+ "n_checks": 62,
+ "environment": {
+  "python": "3.12.16",
+  "numpy": "1.26.4",
+  "torch": "2.7.1+cpu",
+  "cuda_used": false,
+  "device": "cpu"
+ },
+ "selected_source": "machine-3-3",
+ "bounds": [
+  0,
+  16592,
+  20147,
+  23703
+ ],
+ "window_counts": {
+  "train": {
+   "points": 16592,
+   "point_normal": 16496,
+   "point_anomaly": 96,
+   "windows": 16492,
+   "window_normal": 14605,
+   "window_anomaly": 1887,
+   "anomaly_events": 19
+  },
+  "val": {
+   "points": 3555,
+   "point_normal": 3064,
+   "point_anomaly": 491,
+   "windows": 3455,
+   "window_normal": 2667,
+   "window_anomaly": 788,
+   "anomaly_events": 3
+  }
+ },
+ "anomaly_events": {
+  "train": 19,
+  "val": 3
+ },
+ "selection_rule": "max val_auroc, then max val_average_precision, then earliest epoch",
+ "target_labels_read": false,
+ "source_test_labels_read": false,
+ "real_training_performed": false,
+ "checks": [
+  {
+   "check": "config schema",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "single locked source",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed list",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "window/channel constants",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "model config equals TS1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "optimization config equals TS17/source (TS1)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "configured AUROC-first selection metadata",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TCN byte-identical to TS1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source scripts parse",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "cloud_data strict selected-source allowlist",
+   "passed": true,
+   "detail": [
+    "machine-3-3/source_sequence.npy",
+    "machine-3-3/source_trainval_labels.npy",
+    "manifest.json"
+   ]
+  },
+  {
+   "check": "no target/test files in cloud_data",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "manifest schema/source",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "no local training outputs",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "selected source sequence valid",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "TS1 70/85 chronological split bounds",
+   "passed": true,
+   "detail": [
+    0,
+    16592,
+    20147,
+    23703
+   ]
+  },
+  {
+   "check": "selected source trainval label prefix only",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "cloud sequence equals raw selected source sequence",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "cloud labels are exact train+val prefix [0,b2)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "screening audit matches independent train/val window/event counts",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "manifest window counts match",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "manifest anomaly event counts match",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "selected source train and val both classes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "positive anomaly events in train and val",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "independent train window labels (convolve vs sliding)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "train window count len-100",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "independent val window labels (convolve vs sliding)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "val window count len-100",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source standardizer train-only formula",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "source standardization independent recompute",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "train standardized window tensor shape",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "window slice endpoints",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "load_training_data train/val window shapes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "loaded class counts",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "selection: AUROC first, AP tie-break (beats higher AP lower AUROC)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "selection: exact AUROC/AP ties use earliest epoch",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "explicit change versus historical AP-first verified on same rows",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed42 order shape",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed42 each epoch visits every train window once",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed42 batch count keeps last short batch",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed42 order deterministic",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed1234 order shape",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed1234 each epoch visits every train window once",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed1234 batch count keeps last short batch",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed2026 order shape",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed2026 each epoch visits every train window once",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "seed2026 batch count keeps last short batch",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "model encode/logits shapes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "encoder L2 unit norm",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "forward equals classifier on unit features",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pure tensor state_dict matches TS3/run5 architecture (32 keys)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "pure model.pt round-trip digest",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "run5.make_s1_model loads pure weights and reproduces forward",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "metadata wrapper checkpoint rejected",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17/source: model.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17/source: tcn_no_norm.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: run5.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: engine.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: recovery.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: base9.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: protocol.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: align/bank.py",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "check": "byte-identical to TS17: recover/ops.py",
+   "passed": true,
+   "detail": null
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+scope,source,target,check,n,detail,status,path
+A,machine-3-3,,source_standardization,23703,"bounds=[0, 16592, 20147, 23703] shape=(23703, 38) mean_abs=2.575e-06 finite=True",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\source\cloud_data\machine-3-3\source_sequence.npy
+A,machine-3-3,machine-3-1,target_standardization,28700,"shape=(28700, 38) windows=(28600, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-1.npy
+A,machine-3-3,machine-3-2,target_standardization,23703,"shape=(23703, 38) windows=(23603, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-2.npy
+A,machine-3-3,machine-3-4,target_standardization,23687,"shape=(23687, 38) windows=(23587, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-4.npy
+A,machine-3-3,machine-3-5,target_standardization,23691,"shape=(23691, 38) windows=(23591, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-5.npy
+A,machine-3-3,machine-3-6,target_standardization,28726,"shape=(28726, 38) windows=(28626, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-6.npy
+A,machine-3-3,machine-3-7,target_standardization,28705,"shape=(28705, 38) windows=(28605, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-7.npy
+A,machine-3-3,machine-3-8,target_standardization,28704,"shape=(28704, 38) windows=(28604, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-8.npy
+A,machine-3-3,machine-3-9,target_standardization,28713,"shape=(28713, 38) windows=(28613, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-9.npy
+A,machine-3-3,machine-3-10,target_standardization,23693,"shape=(23693, 38) windows=(23593, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-10.npy
+A,machine-3-3,machine-3-11,target_standardization,28696,"shape=(28696, 38) windows=(28596, 100, 38)",PASS,D:\CodePeojects\TSAD-SFDA\experiments\TS18\A\bundle\cloud_data\targets\machine-3-11.npy

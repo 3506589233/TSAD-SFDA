@@ -1,0 +1,215 @@
+{
+ "schema": "ts3-protocol-v1",
+ "experiment": "TS3",
+ "title": "已有 S1 的无源遮挡恢复与对齐",
+ "window": {
+  "length": 100,
+  "stride": 1,
+  "channels": 38,
+  "rule": "all N-100 windows, natural sampling, no filtering"
+ },
+ "model": {
+  "architecture": "TS1TemporalClassifier",
+  "temporal_conv": {
+   "num_inputs": 38,
+   "num_channels": [
+    128,
+    256,
+    512
+   ],
+   "kernel_size": 7,
+   "dilation_factor": 3,
+   "stride": 1,
+   "dropout": 0.1
+  },
+  "classifier": "Linear(512, 2)",
+  "num_classes": 2,
+  "layernorm": false,
+  "feature": "last_step_L2_unit",
+  "normal_class": 0,
+  "anomaly_class": 1,
+  "eval_mode": true
+ },
+ "seeds": [
+  42,
+  1234,
+  2026
+ ],
+ "groups": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "alignment_groups": [
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "target_standardization": {
+  "kind": "TS1_DS2_K0_pure_target",
+  "source_fallback": false,
+  "q_low": 0.01,
+  "q_high": 0.99,
+  "std_ddof": 0,
+  "eps": 1e-08
+ },
+ "recovery": {
+  "groups": [
+   "C",
+   "D",
+   "E"
+  ],
+  "n_blocks": 10,
+  "mask_blocks": 3,
+  "random_block_mask": true,
+  "block_order": "time",
+  "all_channels_zero": true,
+  "mask_channel": true,
+  "recoverer": {
+   "in_channels": 39,
+   "hidden_channels": [
+    64,
+    64
+   ],
+   "out_channels": 38,
+   "kernel_size": 5,
+   "padding": 2,
+   "relu_layers": 2
+  },
+  "optimizer": {
+   "name": "Adam",
+   "lr": 0.001,
+   "weight_decay": 0.0,
+   "betas": [
+    0.9,
+    0.999
+   ],
+   "eps": 1e-08
+  },
+  "batch_size": 128,
+  "steps": 500,
+  "replacement": true,
+  "checkpoint_every": 50,
+  "update_scope": "recoverer_only",
+  "gradient_through_frozen_model_to_input": true,
+  "same_init_batch_mask_across_C_D_E": true,
+  "init_seed_rule": "sha256('ts3-recoverer-init-v1|machine|seed')",
+  "reconstruction": {
+   "loss": "smooth_l1",
+   "beta": 1.0,
+   "reduction": "masked_element_mean"
+  },
+  "smooth_l1_beta": 1.0,
+  "tau": {
+   "percentile": 25,
+   "interpolation": "linear",
+   "reference": "A_original_windows_normal_class_ce",
+   "per_machine_per_seed": true
+  },
+  "constraints": {
+   "C": "none",
+   "D": "mean_normal_ce",
+   "E": "mean_relu_normal_ce_minus_tau"
+  },
+  "log_all_steps": true
+ },
+ "alignment": {
+  "groups": [
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "batch_size": 128,
+  "steps": 200,
+  "checkpoint_every": 50,
+  "trend_steps": [
+   50
+  ],
+  "snapshots": [
+   0,
+   50,
+   200
+  ],
+  "sampling_with_replacement": true,
+  "shared_orig_and_ref_index_streams_across_B_C_D_E": true,
+  "reference": {
+   "fixed_recoverer": true,
+   "one_generation_per_window": true,
+   "common_new_mask_for_C_D_E": true,
+   "cached_features": true,
+   "detached": true
+  },
+  "target_encoder": {
+   "copy_from_s1_per_group": true,
+   "classifier_frozen": true,
+   "eval_mode": true,
+   "update_encoder_only": true
+  },
+  "optimizer": {
+   "name": "Adam",
+   "lr": 1e-05,
+   "weight_decay": 0.0,
+   "betas": [
+    0.9,
+    0.999
+   ],
+   "eps": 1e-08
+  },
+  "mmd": {
+   "type": "biased_mmd2_with_diagonal",
+   "kernel": "rbf",
+   "sigmas": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+   ],
+   "sigma_weighting": "equal",
+   "sigma_aggregation": "mean_of_four_sigma_mmd2",
+   "include_diagonal": true,
+   "formula": "Kxx.mean()+Kyy.mean()-2*Kxy.mean(), each mean over all n*n pairs including i==j",
+   "distance": "squared_euclidean",
+   "mean": "n_squared_mean"
+  },
+  "inference_input": "unmasked_original_windows_only"
+ },
+ "sampling": {
+  "algorithm": "numpy PCG64; SeedSequence from sha256('ts3-sampling-v1|machine|seed')",
+  "arrays": {
+   "recovery_orig_idx": [
+    500,
+    128
+   ],
+   "recovery_blocks": [
+    500,
+    128,
+    3
+   ],
+   "reference_blocks": [
+    "N-100",
+    3
+   ],
+   "alignment_orig_idx": [
+    200,
+    128
+   ],
+   "alignment_ref_idx": [
+    200,
+    128
+   ]
+  }
+ },
+ "states": {
+  "include_step000": true,
+  "include_step050": true,
+  "include_step200": true,
+  "step000_is_s1": true
+ },
+ "label_access": "TS3 code contains no label reader; scores sealed before any external label use",
+ "device": "auto: cuda if available else cpu",
+ "eval_batch_size": 512
+}

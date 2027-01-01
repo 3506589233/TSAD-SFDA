@@ -1,0 +1,58 @@
+{
+ "schema": "ts18-source-screen-v1",
+ "candidate": "machine-3-3",
+ "points": 23703,
+ "channels": 38,
+ "split_bounds_points": [
+  0,
+  16592,
+  20147,
+  23703
+ ],
+ "segment_points": {
+  "train": 16592,
+  "val": 3555,
+  "test": 3556
+ },
+ "train": {
+  "points": 16592,
+  "point_normal": 16496,
+  "point_anomaly": 96,
+  "windows": 16492,
+  "window_normal": 14605,
+  "window_anomaly": 1887,
+  "anomaly_events": 19
+ },
+ "val": {
+  "points": 3555,
+  "point_normal": 3064,
+  "point_anomaly": 491,
+  "windows": 3455,
+  "window_normal": 2667,
+  "window_anomaly": 788,
+  "anomaly_events": 3
+ },
+ "train_window_counts": [
+  14605,
+  1887
+ ],
+ "val_window_counts": [
+  2667,
+  788
+ ],
+ "train_anomaly_events": 19,
+ "val_anomaly_events": 3,
+ "train_both_classes": true,
+ "val_both_classes": true,
+ "eligible": true,
+ "reasons": [],
+ "sequence_sha256": "ecc3140ce24869a44ebac9b03ca372fb1a6eb7e5bde96946f1a350283d4b152a",
+ "trainval_label_prefix_sha256": "58d007cd10b4a462387895624f8a1325c833bc7a0f12e32531c6de765be32340",
+ "labels_read_range": [
+  0,
+  20147
+ ],
+ "test_labels_read": false,
+ "target_labels_read": false,
+ "rule": "TS1 chronological split [0,int(.70N),int(.85N),N]; window 100 stride 1; 1 iff any point label in window is 1"
+}

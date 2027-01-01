@@ -1,0 +1,34 @@
+{
+  "elapsed_seconds": 4.858,
+  "formal": {
+    "bytes": 32489,
+    "config_sha256": "7adcff969bfb9c4bb26632aac64f344489465acede933bcee71fed11ed6f0eec",
+    "max_reuse_mae": 0.1869775801897049,
+    "n_snapshot_rows": 24,
+    "n_trajectory_rows": 16,
+    "n_units": 1,
+    "ok": true,
+    "reuse_mae": {
+      "source-0-1/target-0-2/seed42": {
+        "NH_P10_fixed_G60": 0.1869775801897049,
+        "NH_P10_fixed_UU": 0.12298797816038132
+      }
+    },
+    "schema": "ts18-b-verify-formal-v1",
+    "zip_sha256": "73ce459f0af21147d85412b56ba34fecec662c87308faf0f9a89b178d3abbf27"
+  },
+  "formal_zip_sha256": "73ce459f0af21147d85412b56ba34fecec662c87308faf0f9a89b178d3abbf27",
+  "ok": true,
+  "oracle": {
+    "bytes": 31853,
+    "config_sha256": "7adcff969bfb9c4bb26632aac64f344489465acede933bcee71fed11ed6f0eec",
+    "n_snapshot_rows": 24,
+    "n_trajectory_rows": 16,
+    "n_units": 1,
+    "ok": true,
+    "schema": "ts18-b-verify-oracle-v1",
+    "zip_sha256": "81fe391b34c41b7f799b3f015370b752c4970d4c3620c5f4d9b120c77a4b6591"
+  },
+  "oracle_zip_sha256": "81fe391b34c41b7f799b3f015370b752c4970d4c3620c5f4d9b120c77a4b6591",
+  "schema": "ts18-b-pipeline-synthetic-v1"
+}
