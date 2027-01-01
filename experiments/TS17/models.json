@@ -1,0 +1,11 @@
+{
+ "weights/machine-2-1/1234.pt": "5f4558cd99b3e6f1fd299023931fe68126be98ff8239093c89470a159b699314",
+ "weights/machine-2-1/1234.json": "787748013794cf692f50199308885b07df60e0af3f425fbd12649ace12cee59d",
+ "weights/machine-2-1/1234.epochs.json": "e1ba92fcf078ef373ad5b9b4e918495fd17878b2648a2ae57a3feea9403e543f",
+ "weights/machine-2-1/42.pt": "8d966d53d589fccce6bf610dd306cc61312d9f1f43a4a469fe9b116666572d1d",
+ "weights/machine-2-1/42.json": "cb837920c37c14961ac480aab51c3788456c7a9e35c8a6fa2cdf3667fede2ba4",
+ "weights/machine-2-1/42.epochs.json": "dd292f688bc3db9f60f1824161712278ffc13613f2ba0a542d933be485b4a0d0",
+ "weights/machine-2-1/2026.pt": "54a790cec1867596a325ecee5a727fc55fa23c119cd275a073ce9325161341f5",
+ "weights/machine-2-1/2026.json": "5fa6ebb052ae24d2685f4cb66810f59c977443bf79ffb9193691b2c1195cd1a7",
+ "weights/machine-2-1/2026.epochs.json": "548a365c9f42aac27571f735041e35606b24c3999c525a5ce4dbec8451db9c92"
+}

@@ -1,0 +1,4 @@
+# Preserve the exact byte streams referenced by plan.json and seal.json.
+*.py -text
+*.json -text
+*.csv -text

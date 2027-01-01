@@ -1,0 +1,277 @@
+{
+ "machine-1-2": {
+  "path": "cloud_data/targets/machine-1-2.npy",
+  "sha256": "a55c371bb30607b33bee7e4d278d0491b73d4ce366ec5a6def86f1f2d768a927",
+  "shape": [
+   23694,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7203104,
+  "raw_sha": "f409991af7c049d3f286a8cf89dc2fa99114bea8753f6c3aea4bd24cb03eb015"
+ },
+ "machine-1-3": {
+  "path": "cloud_data/targets/machine-1-3.npy",
+  "sha256": "aecb9f705dc8a2fa89413f751689e1b8f6b7b045a353af8a01e5570f8e21cba5",
+  "shape": [
+   23703,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7205840,
+  "raw_sha": "f3c134d45ffa7aed66587dba893111396c8c7ea3b6fa7f76895955b26b1a75ef"
+ },
+ "machine-1-4": {
+  "path": "cloud_data/targets/machine-1-4.npy",
+  "sha256": "d51bcca3ffc96e8d87f2f210d574b0a39680bade15900965f0eaf07242475355",
+  "shape": [
+   23707,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7207056,
+  "raw_sha": "98ade00e57eac63e8f81a506a8e848803b58590835ab2b3cf53d1f0459900bd3"
+ },
+ "machine-1-5": {
+  "path": "cloud_data/targets/machine-1-5.npy",
+  "sha256": "1db4c21bde1350282006a1e502d587668237ee20031360015471e2971d3c109e",
+  "shape": [
+   23706,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7206752,
+  "raw_sha": "98b8979f21b4b68c7308f38dd093b9bff4275814578365103c692f28f60f61c5"
+ },
+ "machine-1-6": {
+  "path": "cloud_data/targets/machine-1-6.npy",
+  "sha256": "f64cf9c564113435b6502aa4a0949ad576a44df38a380850756f984720f9226a",
+  "shape": [
+   23689,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7201584,
+  "raw_sha": "0797fe4bfd25ef13c830955cb9f2a36b4c9d5da265b8e91702408b6b048267f4"
+ },
+ "machine-1-7": {
+  "path": "cloud_data/targets/machine-1-7.npy",
+  "sha256": "648e3e81320b627c5109f7d1b22b583df692e15d67c447ff3c0f7e08f4e11011",
+  "shape": [
+   23697,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7204016,
+  "raw_sha": "785a3f542ef6ac171a3af55c534f9ca598d53fa0371010172c72e33af4588d16"
+ },
+ "machine-1-8": {
+  "path": "cloud_data/targets/machine-1-8.npy",
+  "sha256": "ed27e39d672c56d3cb6c77fdf3c475ee933d664c6f009b0b6a9e44d225d14e13",
+  "shape": [
+   23699,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7204624,
+  "raw_sha": "b8784c3b4169f8a0a2ed9f47b00070d72ed214dae0307553b8cfdb80c712d779"
+ },
+ "machine-2-2": {
+  "path": "cloud_data/targets/machine-2-2.npy",
+  "sha256": "d758902338c71748b9e18b174fe64f827e310262b13a9eb48a783c68103b6da0",
+  "shape": [
+   23700,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7204928,
+  "raw_sha": "1cb0dd0a4b8738b184c62bb07700e6800e029f7a76a715fe0ee147c603b2f2c8"
+ },
+ "machine-2-3": {
+  "path": "cloud_data/targets/machine-2-3.npy",
+  "sha256": "3fdc56b0b6e943cbaae4ae5f99882200292d8e16b7feccf202ae6a36c1c1fada",
+  "shape": [
+   23689,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7201584,
+  "raw_sha": "eaa24c78ff438eec2f847c09eb4de6ab8dbe8a0bb8d77b52ac4ecdee5bd21a7d"
+ },
+ "machine-2-4": {
+  "path": "cloud_data/targets/machine-2-4.npy",
+  "sha256": "06210a957d6575797bdc739a80051200d29ae13b9a2042e92d3eecf6d2fb7010",
+  "shape": [
+   23689,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7201584,
+  "raw_sha": "85ba3101b9ab6a7684cd897b2d4c78e85caa6f5ef1c4f0e153479f4fca01cf38"
+ },
+ "machine-2-5": {
+  "path": "cloud_data/targets/machine-2-5.npy",
+  "sha256": "c932b559d644f62d84e610d528492e27a68bb1e0eea921630118ec5e4413ad97",
+  "shape": [
+   23689,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7201584,
+  "raw_sha": "842588acfb9299735a785757fcadd98cc7f69b6a511d28e54e1af05c5e95137b"
+ },
+ "machine-2-6": {
+  "path": "cloud_data/targets/machine-2-6.npy",
+  "sha256": "17f9d16a1f586990063c18f5a95156dd2cc09f2757963245664393442fc51706",
+  "shape": [
+   28743,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8738000,
+  "raw_sha": "c895144b7c7fb1ff960f506132d5aeefebce4325efad908d071fb7df5b3b1cf1"
+ },
+ "machine-2-7": {
+  "path": "cloud_data/targets/machine-2-7.npy",
+  "sha256": "67d4f2a584ba986eb987ba13ec30684e1356886908636281ceb57360371e57c5",
+  "shape": [
+   23696,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7203712,
+  "raw_sha": "58c3dfd109437ccbedab9d36608d32874c2ae5473484c5941f85349baf32cef8"
+ },
+ "machine-2-8": {
+  "path": "cloud_data/targets/machine-2-8.npy",
+  "sha256": "65e8724d0f895f7d8378b40b8e9de449acd6c35b466b13aa335115b38cf5c456",
+  "shape": [
+   23703,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7205840,
+  "raw_sha": "846207955c546f0c3ea57aa7032b8e3c207ad67632a0605c8273f182059d1a72"
+ },
+ "machine-2-9": {
+  "path": "cloud_data/targets/machine-2-9.npy",
+  "sha256": "f30ecd0396a09033a0d979262a697543086b68e33e065227d2592a6abc29a565",
+  "shape": [
+   28722,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8731616,
+  "raw_sha": "8d93ccd1a6606de3f665cb2e905d206b60ad2b2a58f47e9561b9bb67a2cd4f28"
+ },
+ "machine-3-10": {
+  "path": "cloud_data/targets/machine-3-10.npy",
+  "sha256": "b01dab90c6d778cf14934b31eb97746ee0d18bffb63288a6b9c2af7584d0d6a8",
+  "shape": [
+   23693,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7202800,
+  "raw_sha": "febaf197d4a8864f3a70a5e5c0926d6dab8f1b515cf0d90d31ee81a22d80392f"
+ },
+ "machine-3-11": {
+  "path": "cloud_data/targets/machine-3-11.npy",
+  "sha256": "17fd870b3a464600da835e76e9ec3fb881797b365f63bb5c11d1e78c57623479",
+  "shape": [
+   28696,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8723712,
+  "raw_sha": "c62f52e65d1b892ef8c556b38aa5c1d3504cf0cdd97a94e7df08985b922d7af0"
+ },
+ "machine-3-2": {
+  "path": "cloud_data/targets/machine-3-2.npy",
+  "sha256": "1ea481bf37582bcffbca3a1b33e47a70b8cade12ddea7b5b18a6660372aa78e2",
+  "shape": [
+   23703,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7205840,
+  "raw_sha": "5f83ded5fbfb9b682030bdd7dd82eb53a77f9caa3773ddcc7e38db73c25db46e"
+ },
+ "machine-3-3": {
+  "path": "cloud_data/targets/machine-3-3.npy",
+  "sha256": "ed343edb803c19e5d1449868a6f8525d6ffec625a2bae750e289600876c688bf",
+  "shape": [
+   23703,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7205840,
+  "raw_sha": "ecc3140ce24869a44ebac9b03ca372fb1a6eb7e5bde96946f1a350283d4b152a"
+ },
+ "machine-3-4": {
+  "path": "cloud_data/targets/machine-3-4.npy",
+  "sha256": "2b135e6ac92a6da1dc88ecd7161f1c01f0c93179581324f7a3d7f366fa1376a9",
+  "shape": [
+   23687,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7200976,
+  "raw_sha": "07e1b43e20b7d8300fcd4b4f45ea47ea8c851f3dbd7d1fe971139c32f039357e"
+ },
+ "machine-3-5": {
+  "path": "cloud_data/targets/machine-3-5.npy",
+  "sha256": "3d1a1667aea4fdbefbf5f4c6bf66cc0eb432f8fb0197edb0da2fec2660e7de36",
+  "shape": [
+   23691,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 7202192,
+  "raw_sha": "85dbb13b3076981ad917f42081b71a1440d8b2aafd9bee626f0d1cacff43fcd6"
+ },
+ "machine-3-6": {
+  "path": "cloud_data/targets/machine-3-6.npy",
+  "sha256": "2c8779554394fa2ebfe6fb84396162dd45d236b5b48ba556eba9eaaeae5056ba",
+  "shape": [
+   28726,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8732832,
+  "raw_sha": "04f746a4dde41adbfe5727c6ff77839d1b0b21d6d65bdb0253557e0391c5d44c"
+ },
+ "machine-3-7": {
+  "path": "cloud_data/targets/machine-3-7.npy",
+  "sha256": "d36463512d15c52c556dae5590643465d3bff93f4d0c10fb57364d78d2b318ea",
+  "shape": [
+   28705,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8726448,
+  "raw_sha": "a4588c1f39905d03bd24fce65052e7b175fba336d081843325ef780c9ed8cdad"
+ },
+ "machine-3-8": {
+  "path": "cloud_data/targets/machine-3-8.npy",
+  "sha256": "70897b1c5658cc349d9c041d5421df0425355a7263b3d0914c4e3fce6ff027c2",
+  "shape": [
+   28704,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8726144,
+  "raw_sha": "fa79d5dad3a703fbc13faf0eab26d9466b74789f2bb0d22776f2adaa4236f085"
+ },
+ "machine-3-9": {
+  "path": "cloud_data/targets/machine-3-9.npy",
+  "sha256": "9068c9d7f74bc43fa46c63a1a067290c70e8087d5be8fb3aa95e799bd3b71e27",
+  "shape": [
+   28713,
+   38
+  ],
+  "dtype": "float64",
+  "bytes": 8728880,
+  "raw_sha": "5a8968c269a8a3562e54235aa05344b262f44829c2bae04cf9f5d364f388310d"
+ }
+}

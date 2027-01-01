@@ -1,0 +1,59 @@
+{
+ "machine-1-1": {
+  "bounds": [
+   0,
+   19935,
+   24207,
+   28479
+  ],
+  "raw": "bdb801d8d52ce6b0c4a20c310edf31b5cee9bc82eb84fb38e7d4a19309b16ddb",
+  "labels": "cddf33441ae480c6074e173c897d4715eb893f24a7078d3d3e1b79b200c7cd19",
+  "train": [
+   17414,
+   2421
+  ],
+  "val": [
+   3511,
+   661
+  ],
+  "eligible": true
+ },
+ "machine-2-1": {
+  "bounds": [
+   0,
+   16585,
+   20139,
+   23694
+  ],
+  "raw": "2d103661799271be958227907950a1c76803356442d60a4070671cc0abbefb20",
+  "labels": "416dd20a447f38b8d9394382293ed44f509c1c3f99c4aa2fbff179498626dbdc",
+  "train": [
+   15386,
+   1099
+  ],
+  "val": [
+   2914,
+   540
+  ],
+  "eligible": true
+ },
+ "machine-3-1": {
+  "bounds": [
+   0,
+   20090,
+   24395,
+   28700
+  ],
+  "raw": "b110b204ba4919250351eba7aa253d73ab54af0cf18e272b9b284de5fa7df88d",
+  "labels": "549348a9c63ed922e85157885bcb21289a8c9f5af94b50147a21cb7b928220ec",
+  "train": [
+   19510,
+   480
+  ],
+  "val": [
+   4205,
+   0
+  ],
+  "eligible": false
+ }
+}

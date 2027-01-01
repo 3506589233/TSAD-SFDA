@@ -1,0 +1,14 @@
+{
+ "files": {
+  "state.json": "2b86bf7b9e720ee1fd4ffcaf5dfeca6f6f2d855e709871e9dad69eccf667157e",
+  "index.npz": "376e72a1fecfc11213bf1a6aeadcbabc365b3b55c2b1fc0eeceb3c110e42f52d",
+  "scores.npz": "8ab0884ae0017d96dfe1cdfde062066d65953c55028f7066829d765ebdee822b"
+ },
+ "k": 5949,
+ "refs": {
+  "A0": "b5734c8cc37baa8d8f15fe63252f0c75986d522722dd2a8c7296cd975c957954",
+  "NH": "d7885ea99b967b4167aae436844a1bffe7a63ac8122bd45ac772ec914040ad57",
+  "B10": "d520bb8c20f388a65a955744ae9efd684e0368fae80422b914205a8b9c1ac099"
+ },
+ "time": 467.68272280693054
+}

@@ -1,0 +1,823 @@
+{
+  "schema": "ts17-source-local-validation-v1",
+  "all_passed": true,
+  "n_checks": 112,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cpu",
+    "cuda_used": false,
+    "device": "cpu"
+  },
+  "sources": {
+    "machine-2-1": {
+      "points": 23694,
+      "bounds": [
+        0,
+        16585,
+        20139,
+        23694
+      ],
+      "point_counts": {
+        "train": {
+          "points": 16585,
+          "normal": 15980,
+          "anomaly": 605
+        },
+        "val": {
+          "points": 3554,
+          "normal": 3410,
+          "anomaly": 144
+        },
+        "test": {
+          "points": 3555,
+          "normal": 3134,
+          "anomaly": 421
+        }
+      },
+      "window_counts": {
+        "train": {
+          "windows": 16485,
+          "normal": 15386,
+          "anomaly": 1099
+        },
+        "val": {
+          "windows": 3454,
+          "normal": 2914,
+          "anomaly": 540
+        },
+        "test": {
+          "windows": 3455,
+          "normal": 2737,
+          "anomaly": 718
+        }
+      },
+      "trainval_eligible": true,
+      "ineligible_reason": null,
+      "zero_std_train_channels": 5
+    },
+    "machine-3-1": {
+      "points": 28700,
+      "bounds": [
+        0,
+        20090,
+        24395,
+        28700
+      ],
+      "point_counts": {
+        "train": {
+          "points": 20090,
+          "normal": 19907,
+          "anomaly": 183
+        },
+        "val": {
+          "points": 4305,
+          "normal": 4305,
+          "anomaly": 0
+        },
+        "test": {
+          "points": 4305,
+          "normal": 4180,
+          "anomaly": 125
+        }
+      },
+      "window_counts": {
+        "train": {
+          "windows": 19990,
+          "normal": 19510,
+          "anomaly": 480
+        },
+        "val": {
+          "windows": 4205,
+          "normal": 4205,
+          "anomaly": 0
+        },
+        "test": {
+          "windows": 4205,
+          "normal": 3981,
+          "anomaly": 224
+        }
+      },
+      "trainval_eligible": false,
+      "ineligible_reason": "val has 0 positive windows",
+      "zero_std_train_channels": 7
+    }
+  },
+  "schedules": {
+    "machine-2-1_seed42": {
+      "n": 16485,
+      "epochs": 20,
+      "aggregate_sha256": "45d27c67e6553400624ce64e75f0e121df4c936f1baecfa78984687480857729",
+      "batches_per_epoch": 129,
+      "last_batch_size": 101
+    },
+    "machine-2-1_seed1234": {
+      "n": 16485,
+      "epochs": 20,
+      "aggregate_sha256": "99af20d54422f4940abae8ac07e9ca5aacca5991c52736e3e5febbc21326baa1",
+      "batches_per_epoch": 129,
+      "last_batch_size": 101
+    },
+    "machine-2-1_seed2026": {
+      "n": 16485,
+      "epochs": 20,
+      "aggregate_sha256": "0ef9200865501fb648b977703d5374ac17706bec8e1aaaeed97b71ea3b7f9735",
+      "batches_per_epoch": 129,
+      "last_batch_size": 101
+    },
+    "machine-3-1_seed42": {
+      "n": 19990,
+      "epochs": 20,
+      "aggregate_sha256": "20e3b13b6c1b7b37a9a75422922daef2384d24870d5ed7a01962d6081aed1a97",
+      "batches_per_epoch": 157,
+      "last_batch_size": 22
+    },
+    "machine-3-1_seed1234": {
+      "n": 19990,
+      "epochs": 20,
+      "aggregate_sha256": "4cf8145d1c7a8d07f78d210cf1d2eb9d3c20057a4ca428112b24c0c4469e7edf",
+      "batches_per_epoch": 157,
+      "last_batch_size": 22
+    },
+    "machine-3-1_seed2026": {
+      "n": 19990,
+      "epochs": 20,
+      "aggregate_sha256": "56173266cdb991cd6ab01c40b06084db19944078cf3d7f3b43f5524990273d1e",
+      "batches_per_epoch": 157,
+      "last_batch_size": 22
+    }
+  },
+  "metadata_required_fields": [
+    "anomaly_index",
+    "checkpoint_sha256",
+    "classes",
+    "completed",
+    "epochs_sha256",
+    "normal_class_count",
+    "order_aggregate_sha256",
+    "order_per_epoch_sha256",
+    "selected_epoch",
+    "split_bounds_points",
+    "state_dict_digest",
+    "val_auroc",
+    "val_average_precision",
+    "val_loss"
+  ],
+  "target_labels_read": false,
+  "real_training_performed": false,
+  "run5_compat": "pure state_dict loaded by TS5_v2/engine/run5.py make_s1_model (TS6 bundle protocol, 38 inputs, 2 classes)",
+  "checks": [
+    {
+      "check": "configured source order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "configured seeds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "window/channel constants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "model config equals TS1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "optimization config equals TS1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "only pure weights plus metadata files configured",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all source scripts parse",
+      "passed": true,
+      "detail": [
+        "protocol.py",
+        "model.py",
+        "tcn_no_norm.py",
+        "prepare_local.py",
+        "train.py",
+        "verify_local.py",
+        "pack_cloud.py"
+      ]
+    },
+    {
+      "check": "TCN source is byte-identical to TS1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cloud_data exact source-only allowlist",
+      "passed": true,
+      "detail": [
+        "machine-2-1/source_sequence.npy",
+        "machine-2-1/source_trainval_labels.npy",
+        "machine-3-1/source_sequence.npy",
+        "machine-3-1/source_trainval_labels.npy",
+        "manifest.json"
+      ]
+    },
+    {
+      "check": "no target files in cloud_data",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "local_private holds only source test labels",
+      "passed": true,
+      "detail": [
+        "source_test_labels/machine-2-1.npy",
+        "source_test_labels/machine-3-1.npy"
+      ]
+    },
+    {
+      "check": "no training outputs produced locally",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cloud manifest schema",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "local report config hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 raw source shapes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 70/85 chronological split bounds",
+      "passed": true,
+      "detail": [
+        0,
+        16585,
+        20139,
+        23694
+      ]
+    },
+    {
+      "check": "machine-2-1 cloud sequence equals raw source sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 cloud labels are exact prefix [0,b2)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 local source test labels are exact suffix [b2,b3)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 trainval+local test labels reconstruct source labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 finite source and binary source labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 independent train window labels match protocol",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 train window count is segment_points-100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 independent val window labels match protocol",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 val window count is segment_points-100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 independent test window labels match protocol",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 test window count is segment_points-100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 point class counts match independent reference",
+      "passed": true,
+      "detail": {
+        "train": {
+          "points": 16585,
+          "normal": 15980,
+          "anomaly": 605
+        },
+        "val": {
+          "points": 3554,
+          "normal": 3410,
+          "anomaly": 144
+        },
+        "test": {
+          "points": 3555,
+          "normal": 3134,
+          "anomaly": 421
+        }
+      }
+    },
+    {
+      "check": "machine-2-1 window class counts match independent reference",
+      "passed": true,
+      "detail": {
+        "train": {
+          "windows": 16485,
+          "normal": 15386,
+          "anomaly": 1099
+        },
+        "val": {
+          "windows": 3454,
+          "normal": 2914,
+          "anomaly": 540
+        },
+        "test": {
+          "windows": 3455,
+          "normal": 2737,
+          "anomaly": 718
+        }
+      }
+    },
+    {
+      "check": "machine-2-1 cloud labels exclude source test suffix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 zero-variance train channel count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 source standardizer independent formula",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 source standardization independent recompute",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 standardized window tensor shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 all standardized windows independently match direct slices",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 cloud manifest exposes no test/target fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 manifest eligibility flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 manifest val window counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 local report independent counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 local report train/val eligibility",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 passes train data load",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 loaded train/val window shapes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 loaded train class counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 loaded val class counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 loaded train/val labels match independent construction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 raw source shapes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 70/85 chronological split bounds",
+      "passed": true,
+      "detail": [
+        0,
+        20090,
+        24395,
+        28700
+      ]
+    },
+    {
+      "check": "machine-3-1 cloud sequence equals raw source sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 cloud labels are exact prefix [0,b2)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 local source test labels are exact suffix [b2,b3)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 trainval+local test labels reconstruct source labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 finite source and binary source labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 independent train window labels match protocol",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 train window count is segment_points-100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 independent val window labels match protocol",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 val window count is segment_points-100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 independent test window labels match protocol",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 test window count is segment_points-100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 point class counts match independent reference",
+      "passed": true,
+      "detail": {
+        "train": {
+          "points": 20090,
+          "normal": 19907,
+          "anomaly": 183
+        },
+        "val": {
+          "points": 4305,
+          "normal": 4305,
+          "anomaly": 0
+        },
+        "test": {
+          "points": 4305,
+          "normal": 4180,
+          "anomaly": 125
+        }
+      }
+    },
+    {
+      "check": "machine-3-1 window class counts match independent reference",
+      "passed": true,
+      "detail": {
+        "train": {
+          "windows": 19990,
+          "normal": 19510,
+          "anomaly": 480
+        },
+        "val": {
+          "windows": 4205,
+          "normal": 4205,
+          "anomaly": 0
+        },
+        "test": {
+          "windows": 4205,
+          "normal": 3981,
+          "anomaly": 224
+        }
+      }
+    },
+    {
+      "check": "machine-3-1 cloud labels exclude source test suffix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 zero-variance train channel count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 source standardizer independent formula",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 source standardization independent recompute",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 standardized window tensor shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 all standardized windows independently match direct slices",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 cloud manifest exposes no test/target fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 manifest eligibility flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 manifest val window counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 local report independent counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 local report train/val eligibility",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 original validation set is single-class (4205 normal, 0 anomaly)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 inability to select epoch explicitly recorded locally",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 inability to select epoch explicitly recorded in cloud manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 marked ineligible in cloud manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 training entry refuses before training",
+      "passed": true,
+      "detail": "SOURCE INELIGIBLE machine-3-1: val has 0 positive windows"
+    },
+    {
+      "check": "machine-2-1 seed42 order shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed42 orders visit every window once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed42 batch counts keep last short batch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed42 order determinism and aggregate hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed1234 order shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed1234 orders visit every window once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed1234 batch counts keep last short batch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed2026 order shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed2026 orders visit every window once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-2-1 seed2026 batch counts keep last short batch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed42 order shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed42 orders visit every window once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed42 batch counts keep last short batch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed42 order determinism and aggregate hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed1234 order shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed1234 orders visit every window once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed1234 batch counts keep last short batch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed2026 order shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed2026 orders visit every window once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "machine-3-1 seed2026 batch counts keep last short batch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selection prioritizes AP",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selection breaks AP ties by AUROC then earliest epoch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TS6 reference protocol is 38-channel 2-class",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "model encode/logits shapes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "model encode is L2 unit norm",
+      "passed": true,
+      "detail": 1.1920928955078125e-07
+    },
+    {
+      "check": "synthetic forward finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "forward equals linear classifier of unit features",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "forward on real standardized source windows finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "state_dict keys match TS3/run5 make_s1_model architecture",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "state_dict is a pure tensor mapping with 32 keys",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pure model.pt round-trips with tensor-only dict and matching digest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "metadata wrapper checkpoint is rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pure checkpoint reload reproduces forward",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TS5_v2 run5.make_s1_model loads pure weights and reproduces forward",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "run5.make_s1_model returns frozen eval model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "one synthetic Adam step finite (no real training)",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "note": "CPU synthetic/real-source forward checks only; no training and no target labels read."
+}

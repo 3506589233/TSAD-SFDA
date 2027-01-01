@@ -1,0 +1,117 @@
+{
+  "schema": "ts17-source-s1-config-v1",
+  "experiment": "TS17",
+  "version": "1.0",
+  "sources": {
+    "machine-2-1": {
+      "sequence_file": "machine-2-1.txt",
+      "label_file": "machine-2-1.txt",
+      "split_bounds_points": [0, 16585, 20139, 23694]
+    },
+    "machine-3-1": {
+      "sequence_file": "machine-3-1.txt",
+      "label_file": "machine-3-1.txt",
+      "split_bounds_points": [0, 20090, 24395, 28700]
+    }
+  },
+  "source_order": ["machine-2-1", "machine-3-1"],
+  "source_split": {
+    "segments": ["train", "val", "test"],
+    "fractions": [0.70, 0.15, 0.15],
+    "bounds_rule": "[0, int(0.70*N), int(0.85*N), N]; chronological, no segment overlap",
+    "reference": "TS1 config.json source.split_bounds_points [0,19935,24207,28479] for machine-1-1"
+  },
+  "data": {
+    "window": 100,
+    "stride": 1,
+    "window_builder": "numpy.lib.stride_tricks.sliding_window_view(segment,100,axis=0)[:-1].swapaxes(1,2)",
+    "window_count": "len(segment)-100; starts 0..len(segment)-101",
+    "window_label": "1 iff any point label in [start,start+100) equals 1",
+    "source_standardization": {
+      "fit": "source train raw points [bounds[0]:bounds[1]] only",
+      "mean_std": "float64; population std ddof=0; std == 0 becomes 1",
+      "transform": "(raw - mean) / std -> float32; raw values are not clipped",
+      "statistics_shared_by": ["source_train", "source_val", "source_test"]
+    },
+    "cloud_upload_allowlist": [
+      "configured source full sequences",
+      "configured source point labels for train+val only [0,bounds[2])"
+    ],
+    "cloud_forbidden": [
+      "source test point labels",
+      "all target sequences and labels"
+    ]
+  },
+  "model": {
+    "implementation": "model.TS1TemporalClassifier",
+    "tcn_file": "tcn_no_norm.py",
+    "tcn_sha256": "05db7a4c7004ad4ced610430b561b9325187ae248b0e2bd2965b58b4a826c092",
+    "tcn_channels": [128, 256, 512],
+    "kernel_size": 7,
+    "dilation_factor": 3,
+    "stride": 1,
+    "dropout": 0.1,
+    "input_channels": 38,
+    "num_classes": 2,
+    "normal_class_count": 1,
+    "anomaly_index": 1,
+    "readout": "encoder(x.transpose(1,2))[:, :, -1]; F.normalize(features, p=2, dim=1)",
+    "classifier": "single torch.nn.Linear(512, 2, bias=True)",
+    "removed_components": [
+      "projector",
+      "predictor",
+      "CEC center/radius",
+      "contrastive loss",
+      "feature injection",
+      "MLP hidden layer"
+    ]
+  },
+  "optimization": {
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "adam_betas": [0.5, 0.99],
+    "batch_size": 128,
+    "eval_batch_size": 256,
+    "epochs_per_config": 20,
+    "loss": "torch.nn.functional.cross_entropy with mean reduction; natural all-window class frequencies; no class weights",
+    "shuffle_each_epoch": true,
+    "drop_last": false,
+    "keep_last_short_batch": true,
+    "scheduler": null,
+    "gradient_clip": null,
+    "batch_order": "for each (source,seed,epoch): torch.Generator(device='cpu').manual_seed(seed*1000+epoch); torch.randperm(n_train_windows, generator=g, dtype=torch.int64)",
+    "order_hash": "SHA256 of little-endian int64 permutation bytes per epoch; aggregate is canonical JSON SHA256 of the per-epoch hashes"
+  },
+  "seeds": [42, 1234, 2026],
+  "source_eligibility": {
+    "train_val_requirements": [
+      "sequence is 2-D with 38 channels, matches split end, finite",
+      "point labels are binary and match sequence length",
+      "train and val each contain at least one normal and one anomaly window"
+    ],
+    "selection_requirement": "TS1 original selection requires source-validation average_precision_score and roc_auc_score; both classes are necessary",
+    "known_ineligible": {
+      "machine-3-1": "validation segment [20090,24395) has 0 positive point labels; 4205 validation windows are all normal (0 positive windows), so AP/AUROC and epoch selection are undefined"
+    },
+    "policy": "prepare_local.py writes both source datasets but marks machine-3-1 ineligible in cloud_data/manifest.json and local_prep_report.json; train.py refuses before training"
+  },
+  "selection": {
+    "fields": ["val_average_precision", "val_auroc", "epoch"],
+    "within_run": "maximum source-validation average_precision_score, then maximum AUROC, then earliest epoch",
+    "val_metrics": "binary AP/AUROC from softmax anomaly probability; val_loss is binary CE of logit(anomaly)-logsumexp(normal logits), recorded but not used for selection"
+  },
+  "outputs": {
+    "root": "outputs/s1",
+    "run_dir": "outputs/s1/<source>/seed<seed>",
+    "files": ["model.pt", "run.json", "epochs.json"],
+    "checkpoint_format": "torch.save(state_dict): pure tensor mapping only; no wrapper dict, metadata, optimizer state, or order arrays",
+    "metadata": [
+      "num classes",
+      "split bounds points",
+      "validation performance and selected epoch",
+      "per-epoch metrics",
+      "checkpoint/epochs/order/config/data sha256 hashes"
+    ]
+  }
+}
