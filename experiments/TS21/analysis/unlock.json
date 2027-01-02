@@ -1,0 +1,9 @@
+{
+ "schema": "ts21-unlock-v1",
+ "unlocked_utc": 1798887271.1328857,
+ "seal_file": "seal.json",
+ "seal_sha256": "837f1010d578ebcdeb4f117004a39028b1b83a23a4c892eb66adb5f5599f2d2d",
+ "plan_sha256": "a8f1e8791bfcb0b7f34fb70b99352be8f3c090668e6bd66be07e6fa5e740afd7",
+ "verified_files": 457,
+ "labels_loaded_after_hash_verification": true
+}

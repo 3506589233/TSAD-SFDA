@@ -1,0 +1,49 @@
+{
+ "schema": "ts21-validation-v1",
+ "generated_utc": 1798887351.5585961,
+ "root": ".",
+ "plan_sha256": "a8f1e8791bfcb0b7f34fb70b99352be8f3c090668e6bd66be07e6fa5e740afd7",
+ "seal_file": "seal.json",
+ "seal_sha256": "837f1010d578ebcdeb4f117004a39028b1b83a23a4c892eb66adb5f5599f2d2d",
+ "verified_files": 457,
+ "selected_datasets": [
+  "SMD",
+  "Boiler",
+  "MSL"
+ ],
+ "labels_loaded_after_hash_verification": true,
+ "row_counts": {
+  "counts.csv": 45,
+  "scopes.csv": 14,
+  "runs.csv": 1440,
+  "machines.csv": 480,
+  "summary.csv": 150,
+  "paired.csv": 1064,
+  "pairs.csv": 14412,
+  "leaveout.csv": 5224,
+  "diagnostics.csv": 1440,
+  "diagnostics_summary.csv": 150,
+  "diagnostics_paired.csv": 4788,
+  "diagnostics_pairs.csv": 64226,
+  "diagnostics_leaveout.csv": 23508,
+  "index_diagnostics.csv": 228
+ },
+ "outputs": [
+  "counts.csv",
+  "scopes.csv",
+  "runs.csv",
+  "machines.csv",
+  "summary.csv",
+  "paired.csv",
+  "pairs.csv",
+  "leaveout.csv",
+  "diagnostics.csv",
+  "diagnostics_summary.csv",
+  "diagnostics_paired.csv",
+  "diagnostics_pairs.csv",
+  "diagnostics_leaveout.csv",
+  "index_diagnostics.csv",
+  "unlock.json",
+  "validation.json"
+ ]
+}

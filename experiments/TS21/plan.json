@@ -1,0 +1,3269 @@
+{
+ "model": {
+  "num_inputs": {
+   "SMD": 38,
+   "Boiler": 20,
+   "MSL": 55
+  },
+  "num_classes": 2,
+  "channels": [
+   128,
+   256,
+   512
+  ],
+  "kernel_size": 7,
+  "dilation_factor": 3,
+  "stride": 1,
+  "dropout": 0.1
+ },
+ "seeds": [
+  42,
+  1234,
+  2026
+ ],
+ "adaptation": "S_target winsor statistics (1/99), original values. N-100 x 100 stride1; independent encoder Adam lr1e-5 200 x128, eval, fixed head, each loss mean coefficient 1; MMD biased sigmas .25/.5/1/2; F detached S1 NH, J shared both sides. TS17 full NH Fill P10 500 steps; raw controls independent samples.",
+ "source_training": "TS17 S1 ordinary train z-score, CE, 20 epochs Adam 1e-4 betas 0.5/0.99 wd 1e-4 batch128 keep short, source validation AP then AUROC then earliest",
+ "streams": "TS17 PCG64 using target name and seed, suffix jitter seed+100000*numeric suffix, TS19 independent P, 50 bins. G60 ties seeded, H ties by start.",
+ "parent": "0ac45557661eab75328f47c64f7f8911a183986e",
+ "tasks": [
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-3",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-4",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-5",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-6",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-7",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-8",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-5",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-8",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-5",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-8",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "3",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "1",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "3",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "1",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00",
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "C-1",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "C-2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "D-14",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "D-15",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "D-16",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "F-4",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "F-7",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "F-8",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-1",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-3",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-4",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-5",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-6",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-7",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-10",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-11",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-14",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-15",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "S-2",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-12",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-13",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-4",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-5",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-8",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-9",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-3",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-4",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-6",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-7",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-9",
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "C-2",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-14",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-15",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-16",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-4",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-5",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-7",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-8",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-1",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-2",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-3",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-4",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-5",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-6",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-7",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-10",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-11",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-14",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-15",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "S-2",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-12",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-13",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-4",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-5",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-8",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-9",
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-2",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-2",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-2",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-3",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-3",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-3",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-4",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-4",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-4",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-5",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-5",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-5",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-6",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-6",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-6",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-7",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-7",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-7",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-8",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-8",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-8",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-2",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-2",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-2",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-5",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-5",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-5",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-8",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-8",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-8",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-2",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-2",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-2",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-5",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-5",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-5",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-8",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-8",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-8",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "2",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "2",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "2",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "3",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "3",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "3",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "1",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "1",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "1",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "3",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "3",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "3",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "1",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "1",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "1",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "2",
+   "seed": 42,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "2",
+   "seed": 1234,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "2",
+   "seed": 2026,
+   "groups": [
+    "0C",
+    "0R",
+    "AC",
+    "AR",
+    "SC",
+    "SR",
+    "Ah",
+    "Sh"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-3",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-3",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-3",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-4",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-4",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-4",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-6",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-6",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-6",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-7",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-7",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-7",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-9",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-9",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-9",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "F0",
+    "A0",
+    "S0",
+    "00"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "C-2",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "C-2",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "C-2",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-14",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-14",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-14",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-15",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-15",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-15",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-16",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-16",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "D-16",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-4",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-4",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-4",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-5",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-5",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-5",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-7",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-7",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-7",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-8",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-8",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "F-8",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-1",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-1",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-1",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-2",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-2",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-2",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-3",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-3",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-3",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-4",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-4",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-4",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-5",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-5",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-5",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-6",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-6",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-6",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-7",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-7",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "M-7",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-10",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-10",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-10",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-11",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-11",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-11",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-14",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-14",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-14",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-15",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-15",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "P-15",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "S-2",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "S-2",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "S-2",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-12",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-12",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-12",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-13",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-13",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-13",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-4",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-4",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-4",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-5",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-5",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-5",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-8",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-8",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-8",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-9",
+   "seed": 42,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-9",
+   "seed": 1234,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "C-1",
+   "target": "T-9",
+   "seed": 2026,
+   "groups": [
+    "Frozen",
+    "00",
+    "A0"
+   ]
+  }
+ ],
+ "source": "C-1",
+ "ts20_plan": "f3f9e4e7ebaff2075dafaac8c7e25a4bbd6a30eb24a0b47471c33538e9ba05b3",
+ "reuse": "2ba3dd407540c2c4b79216910f1d7b0c07c8d857c8b38f31ce1f2c6f9a36e81e",
+ "qualification": "5aae69903f2c2059ce295422832ca8526929640cf42ed88a4db96f9d906b83aa",
+ "inputs": {
+  "history/Boiler/1/2/seed1234/flows.npz": "d469a0304b767c0a635ea2618619ba9ac81fa7aef424c2f8e83cc9e57cacf507",
+  "history/Boiler/1/2/seed1234/index.npz": "c2aad5bfd0c13d5b3b44b3642496e597e05ef2debc30422af6d4003ff0572ac1",
+  "history/Boiler/1/2/seed1234/meta.json": "4c7ad41bcb5758918accc2192818c7132ac2d0c09b81ed5586746ae93d340ba3",
+  "history/Boiler/1/2/seed2026/flows.npz": "66dc43edaccb208d0bd426f9e7dccc6ed7f7b5db88886fa90039664e63a3a3d6",
+  "history/Boiler/1/2/seed2026/index.npz": "5621ce283b8476f0e6c1f22e9fed3f85a0d30de1a3c8314db8832c9669605859",
+  "history/Boiler/1/2/seed2026/meta.json": "03a9082c3e5592063687c5626518510413d0184dd1b6a724e9fe438d81eff26f",
+  "history/Boiler/1/2/seed42/flows.npz": "3fa06fbe6bb7176ba99a073a9f4331b81c2343cd1aa9c9ca5e0509bc7045bcaa",
+  "history/Boiler/1/2/seed42/index.npz": "c53fdeb27d99431ef0f0190d7f06af4a5a0fc6ab3ab7e7a9f84917a60bbf4dd2",
+  "history/Boiler/1/2/seed42/meta.json": "02a1409bec7cc89aa3abec1fa1a1e76dae2b19de6bce22e4ad034fe230c6024e",
+  "history/Boiler/1/3/seed1234/flows.npz": "69b1b3bc3e517202182bad55895b97cc41078f27b413f414a4bbd8a7fc431995",
+  "history/Boiler/1/3/seed1234/index.npz": "5ec17367295afbcd8d4aebfc118855e4ab8dd8273ce94601386adc35d4a91b61",
+  "history/Boiler/1/3/seed1234/meta.json": "af7fea34ca4f854993a9d4e2ceec743646a068c5702006b68bf72c071389d960",
+  "history/Boiler/1/3/seed2026/flows.npz": "be619995d6cf9369f0398c8bce0fdb72676d832f395536aeee8098e7929248b0",
+  "history/Boiler/1/3/seed2026/index.npz": "77e8aee28371f3f7de6b8add9afb943d89484219224ebdcc3ebd2bb49c9bcdbb",
+  "history/Boiler/1/3/seed2026/meta.json": "2d8b36238ade77150c4c5439e0327fa34438028d93f37a55e911009f8c8a2ab3",
+  "history/Boiler/1/3/seed42/flows.npz": "6df6be8f3af2266db0b53a19fa2d94b931ab35d2cf2fac9a06b848f7a07dd5eb",
+  "history/Boiler/1/3/seed42/index.npz": "d3a188c42ff3c1fd67a680ac86fde91a8b70347465949dfeb22529a34bf31656",
+  "history/Boiler/1/3/seed42/meta.json": "589673d0436adcec775cfa12256e0f97c9c05c55845562c7cd6961148803d075",
+  "history/Boiler/2/1/seed1234/flows.npz": "d9d2b94b700a314245f64199ed95b80f9f6d2ec5a89d76d1b3b659e4551a43ab",
+  "history/Boiler/2/1/seed1234/index.npz": "6d045807dd37be7d77d4666fe00db96d183fd3d9e85da14c1ed1e7f8f203820a",
+  "history/Boiler/2/1/seed1234/meta.json": "585b2e5f371835c894fe7443c6606555407ae168860cf55441021258d2878c21",
+  "history/Boiler/2/1/seed2026/flows.npz": "4c4d3e63c208737ae091f91c5318475c67ad931651c0c4e9c5c227e629f2bb8e",
+  "history/Boiler/2/1/seed2026/index.npz": "6af2533e2483c440df3b955f5428a772f89ce8079f2fe1077d619bed97ada3c6",
+  "history/Boiler/2/1/seed2026/meta.json": "ee10a13e20886d42297bc3bfcf88cd0a5614232a7236363bd870f04c8d5ad7fb",
+  "history/Boiler/2/1/seed42/flows.npz": "60c83091887ea75759de2fe932d572c7370f02e35e424c53f385f5793dba76a6",
+  "history/Boiler/2/1/seed42/index.npz": "6e0ca130cd69c889ae151d61080bd44a27d2f8a68687ddaba227da2b0aeb3e88",
+  "history/Boiler/2/1/seed42/meta.json": "ac9bb294187686650b2291f040465c8744202a1477e21419ee49358dc2452100",
+  "history/Boiler/2/3/seed1234/flows.npz": "c39c483485c4b91846a437ac8e650390c6049f84dde78743b6a15906eeedeb57",
+  "history/Boiler/2/3/seed1234/index.npz": "53f64d473b5d5f641a4aab5bec42b22c2f0390be9c070ec681b727e376dcf5b0",
+  "history/Boiler/2/3/seed1234/meta.json": "a0c3a6db12dc0fec350fdd9baa777b1ba605a8285776458be25ade3a8cca65c6",
+  "history/Boiler/2/3/seed2026/flows.npz": "7a488e6117cc11edf7a12a7c3c7a2b5d3ccc066a90bff706d94d7c278137a9ea",
+  "history/Boiler/2/3/seed2026/index.npz": "52326687040031051809671a23a890de2c4d9e175d4da3c93e2934d3fb5e492b",
+  "history/Boiler/2/3/seed2026/meta.json": "49d06b439fd60e83915acc6b70111c66442658173dd5e81321daa890775791d7",
+  "history/Boiler/2/3/seed42/flows.npz": "3d0e78f7710175cf279794c172a139eeca9dfb206b266d24cba0e3a8c91066bf",
+  "history/Boiler/2/3/seed42/index.npz": "9182be180986495006986eb79ae0d17767b62dc53fdafb462dcf0297c205a561",
+  "history/Boiler/2/3/seed42/meta.json": "c4267413f51372f5fa01bad71178e59e919a2834f2e2c77733bc3f7dbf937ab4",
+  "history/Boiler/3/1/seed1234/flows.npz": "fa4d7f50fb1a525d8057153d0bcab47d4d730dbdefe8fae00fb3c73a40ec5f12",
+  "history/Boiler/3/1/seed1234/index.npz": "04ea15266f4ed8be81bfec2cf719beebaf12d077b1150c990ea7c5cecf822a97",
+  "history/Boiler/3/1/seed1234/meta.json": "25176378b08e39ce8a653708120e7bacb8ad94c04a70d1a9508ed8bd185c6a63",
+  "history/Boiler/3/1/seed2026/flows.npz": "c6b9d144bc365ff06a017c567df1f108ccb67b6271c7e2e11040b675b0c3feb5",
+  "history/Boiler/3/1/seed2026/index.npz": "83967339c962eed0977408a0baafbaf941495a2c5d3028e9e8afab8d4073a6ca",
+  "history/Boiler/3/1/seed2026/meta.json": "4026cfc130b27bab0db2ea0de66c4076b5c1c77471a7b21c1c0eb359cb9bb241",
+  "history/Boiler/3/1/seed42/flows.npz": "29d86e47a3b2b6ddb1ce604b7bfe0f176fc1ef9bc059df887e961832b47fb912",
+  "history/Boiler/3/1/seed42/index.npz": "460d3b4e9fe9e191649182e17268b8651d0855fcd9e4c520fdc0757e820725e8",
+  "history/Boiler/3/1/seed42/meta.json": "8d1cda8285a596910f167375c22d3db242a0041b0eac5df7b2929d322260f286",
+  "history/Boiler/3/2/seed1234/flows.npz": "f67dd4fa5547878c7b37ce7ccb306f583df7092bde7b32065a7b0055abd2eb6d",
+  "history/Boiler/3/2/seed1234/index.npz": "7273c15583af2940acb4323089d43cdd2c6e44b3348accbb168415f1a2bb0efc",
+  "history/Boiler/3/2/seed1234/meta.json": "cad4a1d06167fbcae627442b6762d7d11bb1f2a2e15cf56053fe53c226b3bcf6",
+  "history/Boiler/3/2/seed2026/flows.npz": "402f9d4855591831d6111ed254fc0991a5f9abbf572bf4f800f4c00d879b63b1",
+  "history/Boiler/3/2/seed2026/index.npz": "6ed2e9fb894a0e6e0797d74fd5a8bbf939ec7b651a6089bcf466e5dfd879174d",
+  "history/Boiler/3/2/seed2026/meta.json": "e73f30a83eb3119b6cf256de77c67c381104d08301c97e0b04474e8570819712",
+  "history/Boiler/3/2/seed42/flows.npz": "478cbe84959fc15e21d5b92fb6526b5c734a9729201f68fefe4770274257f3e5",
+  "history/Boiler/3/2/seed42/index.npz": "3e3e2080ccb543efbc9e039c0fe762c186b977aa935b6f9a396de4adb512741e",
+  "history/Boiler/3/2/seed42/meta.json": "c88122f2f3e6a8e96675f542e024469f5c5a11490e370e90129d493340ba996e",
+  "history/SMD/machine-1-1/machine-1-2/seed1234/flows.npz": "009adeb78e2995998a21f5ff07970aee8ad61954142846f0f50d23e508dc707d",
+  "history/SMD/machine-1-1/machine-1-2/seed1234/index.npz": "0e5cda8dcc511e63800105df9923034e648a2739557faef2a98fe109f9ddc4ea",
+  "history/SMD/machine-1-1/machine-1-2/seed1234/meta.json": "1c2db61f94baa6d214ca161e6339d86dcf36d948febb3df85361543591382c56",
+  "history/SMD/machine-1-1/machine-1-2/seed2026/flows.npz": "6dc95bf93d33a07aaeaa42a78a01b4140587f4a780d046f3b2c71483b7b1987e",
+  "history/SMD/machine-1-1/machine-1-2/seed2026/index.npz": "3f6778ab44b726b49449aa24f7dd367b41c11916ecef787559cc130f90f99c14",
+  "history/SMD/machine-1-1/machine-1-2/seed2026/meta.json": "9779b1efe5c22226aa05f1a1e2d11247c32e4e33028751629bf05ea16c630e43",
+  "history/SMD/machine-1-1/machine-1-2/seed42/flows.npz": "72dceb2d6d864e1c6e92a34d1e1b3451f4a223278b0763fa7d3e06e81ac28e1d",
+  "history/SMD/machine-1-1/machine-1-2/seed42/index.npz": "84fd01071e86984019fa5bab8df8ea761c4cb9d6082116eaae8c41d3e088eba8",
+  "history/SMD/machine-1-1/machine-1-2/seed42/meta.json": "d72f2cc4f500b9fccaf19b29941ae177769307890a0fb0fd1f075434dcd1d624",
+  "history/SMD/machine-1-1/machine-1-3/seed1234/flows.npz": "0130e016ac485e57fafdce2f6fc6675a0fd26dd7df129a5b772b3052cf037685",
+  "history/SMD/machine-1-1/machine-1-3/seed1234/index.npz": "03947f99579a00031f76a9559dcfef0994d414be51e29e41057a4a06bcba7e0a",
+  "history/SMD/machine-1-1/machine-1-3/seed1234/meta.json": "549d5100b2bd7cea46a38f24a836d98344302fe422b344b49a3f12340dab83ad",
+  "history/SMD/machine-1-1/machine-1-3/seed2026/flows.npz": "11436019da016219a8b7010d954c241a29b966a01fed850305602c0dad973035",
+  "history/SMD/machine-1-1/machine-1-3/seed2026/index.npz": "e4acf87e777317fb7d7f013dec02dc4a7ac6375d1769a558c43ddaaf01ca6435",
+  "history/SMD/machine-1-1/machine-1-3/seed2026/meta.json": "2ba13117ce914b093c7f79c8de095fd6b2ec30c45d0f03e8474a2f437853ee9a",
+  "history/SMD/machine-1-1/machine-1-3/seed42/flows.npz": "a81677cb35f438f153ca2007f043b3abe769a6e88ce6a9e79d15e3f40281d530",
+  "history/SMD/machine-1-1/machine-1-3/seed42/index.npz": "d3e3530e04ecf4c3cb8c928f486068416d4516ac730b0e24b9fe12108bab00ec",
+  "history/SMD/machine-1-1/machine-1-3/seed42/meta.json": "3e72315c57ef16c586c1d790ef0006973eb4a2c1a55e0ce10cfb5ea09474f8f9",
+  "history/SMD/machine-1-1/machine-1-4/seed1234/flows.npz": "517bc9015e2945bd721c400dc09621b482ed23c68ce0f3943f918c4f5cd76705",
+  "history/SMD/machine-1-1/machine-1-4/seed1234/index.npz": "6bb3b7c3c2b3abc7c3456a8fe8aee022951814652302134df4517c018b8427ca",
+  "history/SMD/machine-1-1/machine-1-4/seed1234/meta.json": "fbe4681f49175dcdf876c2869161905aa06a9d917c69bc07d3728053ca1f97b3",
+  "history/SMD/machine-1-1/machine-1-4/seed2026/flows.npz": "105cdd8b9e1a8ea9dfaafea0e8a2f9dbd3848bacba7053eadbadacd52d9ff1a2",
+  "history/SMD/machine-1-1/machine-1-4/seed2026/index.npz": "fd50f691675629d4621fdaee1d2a81b45dd2d4eda7ed480226c3c58d1216843a",
+  "history/SMD/machine-1-1/machine-1-4/seed2026/meta.json": "17bc85c74a29b2293eee551b0ce7f15dd1c1c17f93dde3f49c005ca34a3eca73",
+  "history/SMD/machine-1-1/machine-1-4/seed42/flows.npz": "51e4c5af80597238a4a7e54b382d8a278a340c94122f8b40266048763b24f4bd",
+  "history/SMD/machine-1-1/machine-1-4/seed42/index.npz": "fafc6542a9569abd076456e2dfec174ae1814273f4f431146802773b29f81b99",
+  "history/SMD/machine-1-1/machine-1-4/seed42/meta.json": "0ecac4278b8d3a04e8e8e36ee9f1a6803fa5e2f3942a7730097a9982281d2139",
+  "history/SMD/machine-1-1/machine-1-5/seed1234/flows.npz": "2a9e8bd9eb9b733ef35f50b51f37253e15c2f788108c99c8d8a22649f464c14d",
+  "history/SMD/machine-1-1/machine-1-5/seed1234/index.npz": "11f98c91b6d6b55c44ddc6ce4d13db349a449d3dc1e71b0bd8d0f44a7442c8e5",
+  "history/SMD/machine-1-1/machine-1-5/seed1234/meta.json": "06fc1b233bedc2053562c5e8bb0a75547230c5a0dd57111ceb082820ad99c866",
+  "history/SMD/machine-1-1/machine-1-5/seed2026/flows.npz": "cd9fe4afe6656188a0aed7e79e00ad550e73cc2379dc02375099f2430f7f1d58",
+  "history/SMD/machine-1-1/machine-1-5/seed2026/index.npz": "c84263b50e568009a5d906efa69a7c6d978f0bc0b4043ce97c7cd11a840d9fdc",
+  "history/SMD/machine-1-1/machine-1-5/seed2026/meta.json": "2872fe8fc31a2a6aa0bf467925c80a67af551ded667f57d60d84378bddfe9e00",
+  "history/SMD/machine-1-1/machine-1-5/seed42/flows.npz": "b0ac69ee5516507ebd26d88c80a213444a0395e38f62796704efc9fe87dc887f",
+  "history/SMD/machine-1-1/machine-1-5/seed42/index.npz": "24cd2850e3caf22809b9a8a73e5ea90b8e805b8b9753e021c990d0c398a0ebcf",
+  "history/SMD/machine-1-1/machine-1-5/seed42/meta.json": "a1ce30ce31c4c048068e5e90e35f81332393e4fcd51ce05509cd62847b5463d1",
+  "history/SMD/machine-1-1/machine-1-6/seed1234/flows.npz": "59b3dee853db69c2b4a82836511e0c9c1eb4c4e76e82bbbd410e8f2535aa6e83",
+  "history/SMD/machine-1-1/machine-1-6/seed1234/index.npz": "9a1168aef09da3c51fb3ce90734a7e2b3276ba39774fb4849cf8cd7899fa1ebc",
+  "history/SMD/machine-1-1/machine-1-6/seed1234/meta.json": "822c558065b809fdf566db56037d9dd9bfd6e3628ccc90c47e20555f97137498",
+  "history/SMD/machine-1-1/machine-1-6/seed2026/flows.npz": "90cb1b65c3dfae558b3b51a2ce062d32c7ad8626010b8d052a5525be5aa2fe93",
+  "history/SMD/machine-1-1/machine-1-6/seed2026/index.npz": "61185dbad4154cd5f0c7c5bcc95f1e47c9750ceaecf03e2188b0505b7b180970",
+  "history/SMD/machine-1-1/machine-1-6/seed2026/meta.json": "04c001287eaa130e1060b9a58931cefe3bbabf380c8ec0c9558bd3f0348b83cd",
+  "history/SMD/machine-1-1/machine-1-6/seed42/flows.npz": "aeb5fec8b31c58839a29ecf6427448197276ee3b6f43884af8becc9e93725de3",
+  "history/SMD/machine-1-1/machine-1-6/seed42/index.npz": "fe58493c5b3058188f9f50ed72593a57efee890e5b6bed12e30e11a6e084ef89",
+  "history/SMD/machine-1-1/machine-1-6/seed42/meta.json": "4b8f4a6910bfc25088a6b2878d9382a0a17f072ecde164db99046763144a6033",
+  "history/SMD/machine-1-1/machine-1-7/seed1234/flows.npz": "c5c0716ba577fc5c237644c5d4a08516d0291552f2536e1e68bc593f1c17aa8f",
+  "history/SMD/machine-1-1/machine-1-7/seed1234/index.npz": "296573d9876fc706fd7294c4270ed38fab3c4fcf6221ebbdfbb45127c7ba1320",
+  "history/SMD/machine-1-1/machine-1-7/seed1234/meta.json": "878d89e0d01feeec1df26370f844fa9b28dda57fe2e3aca0cbd1dd0ec92d9353",
+  "history/SMD/machine-1-1/machine-1-7/seed2026/flows.npz": "efe2f5f7b6c9121171315343a66fd2b1a00a2a2ae4436fe7c9e037a9f675ba4b",
+  "history/SMD/machine-1-1/machine-1-7/seed2026/index.npz": "1271450cb43114729c0b61573a4897840c23d00c63d47104677fdd97cdf2e334",
+  "history/SMD/machine-1-1/machine-1-7/seed2026/meta.json": "aa38603ca36a404acdcbb36738e435c364b6558a7290b318c550f96e36d156f5",
+  "history/SMD/machine-1-1/machine-1-7/seed42/flows.npz": "4ce1da4cb8e652c65d84bff92d22c85d087e7f288207cf48a01f1a3f8ff5af34",
+  "history/SMD/machine-1-1/machine-1-7/seed42/index.npz": "2e609cc2e5bbba36f9e8d5dba890ae2c86fd340e305e6363c3cdf996d34cad39",
+  "history/SMD/machine-1-1/machine-1-7/seed42/meta.json": "45b03cb18829cf69e94480c4d7fed70b83a9c22375313493271fe8d426d346b3",
+  "history/SMD/machine-1-1/machine-1-8/seed1234/flows.npz": "561881f7eca92f37dca4bdd4d93f3ae29221ae05644242ceee32c354ab2ac1e7",
+  "history/SMD/machine-1-1/machine-1-8/seed1234/index.npz": "c8da971942d523d75dd65c73dc8785471ddfb8bb07443e4b7c12fd0dcbd4598c",
+  "history/SMD/machine-1-1/machine-1-8/seed1234/meta.json": "97b58f197065fe1bd564cd26fa25ca7311db3bf70a4911f488aade370e572370",
+  "history/SMD/machine-1-1/machine-1-8/seed2026/flows.npz": "9e5763845002ca279af534a1cea368a7a86b4be52563b9a08f32e521c2f8d3bc",
+  "history/SMD/machine-1-1/machine-1-8/seed2026/index.npz": "7bb9450f880e1c5c4044789910fd4da5c8fc2384a4712736cc408ced20bee33f",
+  "history/SMD/machine-1-1/machine-1-8/seed2026/meta.json": "6c1775f051ee875ca1fd2dfd2c2efbf266527267fa9cef55f29e851c6a7ba01d",
+  "history/SMD/machine-1-1/machine-1-8/seed42/flows.npz": "e172a5e7c01e1b0d80818f46a7e863c058eba202da62ba0d827f6b9ca2dbe01a",
+  "history/SMD/machine-1-1/machine-1-8/seed42/index.npz": "1ef0110e9fcd0072110309aa25143a83e6e8474b71dddbad0c71945238b65f2e",
+  "history/SMD/machine-1-1/machine-1-8/seed42/meta.json": "6907e5082a81f07f6042092cba0e5a3e21d8e299e42b6f2a46f73253eb7c4ec0",
+  "history/SMD/machine-1-1/machine-2-2/seed1234/flows.npz": "c096743d6a8c6fba04114b8ecdd6748518660e5fc7ef328a8aed2103b15eba6d",
+  "history/SMD/machine-1-1/machine-2-2/seed1234/index.npz": "6bfeceaebcaa64534e36f767177db3aa8dd1be6d76aba49ea3ee7d92f9d97654",
+  "history/SMD/machine-1-1/machine-2-2/seed1234/meta.json": "b6e24df1f784c5f3dcad4a7d0d0dd9521278abe5e1dad42ddf259c2dddde8bc3",
+  "history/SMD/machine-1-1/machine-2-2/seed2026/flows.npz": "02055ee301fb83a674eeb3c7421ee9f9b74fdcca5725cb1210c005aa187bc4fb",
+  "history/SMD/machine-1-1/machine-2-2/seed2026/index.npz": "077e46b9d351fde2cff7db405fcc94fc341234f0238fb5238954b3aaf8c1dfda",
+  "history/SMD/machine-1-1/machine-2-2/seed2026/meta.json": "5c029e7798b878755d90d2c14c1e942b0d3deb5a467c8717b4fc7a6c7807efda",
+  "history/SMD/machine-1-1/machine-2-2/seed42/flows.npz": "6dfa5aa99411bacdd9a76c55fa793c76c48cd97093ea7abd0cf8f2de45f38125",
+  "history/SMD/machine-1-1/machine-2-2/seed42/index.npz": "db29c5f0f1a21c6ba2df730933d0bc8d8ced3339ed4aebd96394ee736fd94448",
+  "history/SMD/machine-1-1/machine-2-2/seed42/meta.json": "bbb2855a14b072a329eddac5d73055ea6cc081f8bf9533a7b4f5b038106e08fc",
+  "history/SMD/machine-1-1/machine-2-5/seed1234/flows.npz": "18daebf0159069c2d283edac2ed12a2884215b96f6924b2f72f718e967a69a63",
+  "history/SMD/machine-1-1/machine-2-5/seed1234/index.npz": "9f197d9656b129ee650214a1f7ac27d2e537edffacf5368a79b0001fc19ad418",
+  "history/SMD/machine-1-1/machine-2-5/seed1234/meta.json": "e434a8ba5189d331841323c613fffb117a7d3ed607293c4b3d4ed5d90bc9c09c",
+  "history/SMD/machine-1-1/machine-2-5/seed2026/flows.npz": "2427a7aeef3755e732ae93bd18347b696d0eecba8644dc8c9ece7e09debf6092",
+  "history/SMD/machine-1-1/machine-2-5/seed2026/index.npz": "5b62a468d1715846f22b247c80f37109b9331c6dd67fab4a7c1a16715bd2a5d3",
+  "history/SMD/machine-1-1/machine-2-5/seed2026/meta.json": "51bd0543ff79750e9ab0c94b520a22cac3f5379df5a5739ea465706f2becc5bf",
+  "history/SMD/machine-1-1/machine-2-5/seed42/flows.npz": "dfe8860ba4e8bd19c2649d4d63c3071f992053e3f7b8f1ebccf5b35ef56c7f74",
+  "history/SMD/machine-1-1/machine-2-5/seed42/index.npz": "3e9a82a8c67920ea503ae696b4acf36f11451e0186fdb45a7955439f53c8370d",
+  "history/SMD/machine-1-1/machine-2-5/seed42/meta.json": "ac35e856ea7e617dbd3003f664ee785b5b3af30a2cf9af912a73b9fe4961d88a",
+  "history/SMD/machine-1-1/machine-2-8/seed1234/flows.npz": "f61d3e7c0c273c451d018d95d2212dc1d9f91d2e0c1187104a8363d261bd71b4",
+  "history/SMD/machine-1-1/machine-2-8/seed1234/index.npz": "2c2e4e2e9b67bb733b15b2a580111cdbb36f270b66739f08c60c7983fe172591",
+  "history/SMD/machine-1-1/machine-2-8/seed1234/meta.json": "8440a6437fe0f842a1660cf5798e2c1da7afb7c027a8a45a9e8ea25d5958cc9f",
+  "history/SMD/machine-1-1/machine-2-8/seed2026/flows.npz": "3a5230abb9118a29cf6f8a4f3b03ca22f9a7eb15bb1b71123ce704df8d653e2e",
+  "history/SMD/machine-1-1/machine-2-8/seed2026/index.npz": "5627dd283c8e671ca51e6db201febcd8bb7557ae2909173d4374e17f678b115e",
+  "history/SMD/machine-1-1/machine-2-8/seed2026/meta.json": "8ae91cd1718f04525b4aef525b0169cb29d8a5b586eb2f0ac6f2fb5e9dc0e7ef",
+  "history/SMD/machine-1-1/machine-2-8/seed42/flows.npz": "c4065a0dd4f76d02e61c2cd161235c872f7e1b1fe394037ba094e6851d2bf255",
+  "history/SMD/machine-1-1/machine-2-8/seed42/index.npz": "fcd40bb3d7407f32cd41dfc2db51fc9eba5a94befe162b766573215136217f99",
+  "history/SMD/machine-1-1/machine-2-8/seed42/meta.json": "80eec6dd6c361cdbfb77e33454e62e72bd0d04dce9d5b3edb4c47b3917efae30",
+  "history/SMD/machine-2-1/machine-2-2/seed1234/flows.npz": "c96dbddcfc9f9293d3f809cbd90d4858c4b0f1ad57a07869c9a4bda071aa9a28",
+  "history/SMD/machine-2-1/machine-2-2/seed1234/index.npz": "0dd2f0f4db3c92d47605fe216ed276d0a6092af373f350b303c99ae8f0b88290",
+  "history/SMD/machine-2-1/machine-2-2/seed1234/meta.json": "3825751536e72c6126b0c62718e494cb031a3010c8882185cb3c3d4d80b40fc0",
+  "history/SMD/machine-2-1/machine-2-2/seed2026/flows.npz": "bdc696bcffb25a62743683468811b30d67f2ce5ccfa40d850103c9ab3c9872b4",
+  "history/SMD/machine-2-1/machine-2-2/seed2026/index.npz": "38fb1d26f34286de2175b7a1494820c73ab6749c6cc5474e9e2a1ffc1c2a4176",
+  "history/SMD/machine-2-1/machine-2-2/seed2026/meta.json": "2136eaee663e3464cff0caffe6bdd67d7cab5dd93328b5464aced49223077886",
+  "history/SMD/machine-2-1/machine-2-2/seed42/flows.npz": "537c719d26dc7fd4f9b5dc649d9df193866c4d8bc21adc9f0d1acf647ef773fb",
+  "history/SMD/machine-2-1/machine-2-2/seed42/index.npz": "6d3dc39a0193659636e2867f4e8b9759d6f982e04b1f8768b4e38bcf5dead850",
+  "history/SMD/machine-2-1/machine-2-2/seed42/meta.json": "4c5d04bc35fb8da864a3753eebabd4a918fffe22e6d6f43a6a0dbac8e647c6b4",
+  "history/SMD/machine-2-1/machine-2-5/seed1234/flows.npz": "a3955f236d93bd261bea6484f7e442f2e52b6f18e3468d2ac7e9a7cb1d8e536c",
+  "history/SMD/machine-2-1/machine-2-5/seed1234/index.npz": "d7a93be80d94449ac6445d0e24fa82fac6aa870c85124210034a912546e4c54b",
+  "history/SMD/machine-2-1/machine-2-5/seed1234/meta.json": "4c1d9d9b21ec7b50376f86647227171dddf832f638148c6af4a26051e1288b65",
+  "history/SMD/machine-2-1/machine-2-5/seed2026/flows.npz": "724b09b2239498281ea0309cee58fe72bf21c7acfff41ae3b052878c500b5ff2",
+  "history/SMD/machine-2-1/machine-2-5/seed2026/index.npz": "0a18f9eaeb4fede00407b24294f8d3b4564abde44879618b2de85dec0dd977c4",
+  "history/SMD/machine-2-1/machine-2-5/seed2026/meta.json": "2b4575e0504ca61bf7a71a478255a4f4e3c32dba0330fd57dc73e6a9bbece9b4",
+  "history/SMD/machine-2-1/machine-2-5/seed42/flows.npz": "2e793c1df2292eaf75ceb14ceec37c0ec5cafd4e0e94a29f15a57baebd09fc55",
+  "history/SMD/machine-2-1/machine-2-5/seed42/index.npz": "a4841f1ef01cc49620b040ab4895691fad4c28847e48667b67577dbfde74691f",
+  "history/SMD/machine-2-1/machine-2-5/seed42/meta.json": "af0e2f7266dc63a61814c6e5eb7f40373ebca4f2cc7bd638f432bfb602d2cef3",
+  "history/SMD/machine-2-1/machine-2-8/seed1234/flows.npz": "dc95c05affd49e366e56e3f77076e05231be35f57107661eb7ad146db1ceae11",
+  "history/SMD/machine-2-1/machine-2-8/seed1234/index.npz": "df007ddf92876453c295ad1d1787735b6289815c8eea19fea56bbcf64277f3b1",
+  "history/SMD/machine-2-1/machine-2-8/seed1234/meta.json": "51e0f0099f13b452e41183c92ce171943e0d603f4a56ea02b2d64cad02486a2d",
+  "history/SMD/machine-2-1/machine-2-8/seed2026/flows.npz": "1854aaef36b3dce72bde90b4613b8ede0e0031f2ec68c544a4f8a2629f7798b6",
+  "history/SMD/machine-2-1/machine-2-8/seed2026/index.npz": "284ee5c747f982c36ef5a907557de80d2c6720acae55169a8e8005a71e20907b",
+  "history/SMD/machine-2-1/machine-2-8/seed2026/meta.json": "260fb7a2e9b8edd41416488df6762ea58b6efdf3e1925ca511478b4416e1996d",
+  "history/SMD/machine-2-1/machine-2-8/seed42/flows.npz": "1a835b5f715ce961cd06ba4f085221d5f5bca4d406ef6536c35273169ab3ae56",
+  "history/SMD/machine-2-1/machine-2-8/seed42/index.npz": "ace70142ef7704aba11386e0423c51149a2cf7a7d37ad9c7bdfaf1de3aa60322",
+  "history/SMD/machine-2-1/machine-2-8/seed42/meta.json": "399b2137e8df3f0ef38aff81b7b7efb69d30d21018c3feec34dc1624e9591440",
+  "weights/Boiler/1/seed1234.pt": "d1fa10699a2948e72fe9d9c9ef54feac3eb01f94a01d44f93fe46849226f40a8",
+  "weights/Boiler/1/seed2026.pt": "90d5ed4ef3351208d7acf1795120c2a26625382eb77ac7ee0986fab229041437",
+  "weights/Boiler/1/seed42.pt": "ed8c442760413eed511f51464a2c7c772dcd1480dfd7d3becc342bab11b4246e",
+  "weights/Boiler/2/seed1234.pt": "b2e19a8fcb8ffa793e1c8113116dcad106f5c7a993a50472b6f0da73f3843635",
+  "weights/Boiler/2/seed2026.pt": "053d5f95dcb4383732c32edc6347079ef1a640b24d4ebd1d472e6f6937a660d7",
+  "weights/Boiler/2/seed42.pt": "69d22afd41f2243d69f0a35dcb8c90013826f144f7a9baa0febb65c9aed6994b",
+  "weights/Boiler/3/seed1234.pt": "2439561507a0556411296870e7a0e5437ed99dd7ad094dc3d0aa49f1083e6b52",
+  "weights/Boiler/3/seed2026.pt": "e854200a4e843bf281f30d2c023d1ad929d21e2cb0cb3c6c552ea83b8cf62fde",
+  "weights/Boiler/3/seed42.pt": "284464ce8a4a29689db8af19247bbb3684ad697e1239dffbf5ed796c2d705a43",
+  "weights/SMD/machine-1-1/seed1234.pt": "0ba630663fd7969a24f8e17b7f925796e2e0947305f368c75e98df711e55e746",
+  "weights/SMD/machine-1-1/seed2026.pt": "3a1ae4db6edc40f2a68eaced4d3217065a2f17d2601d9a762fad4827ecfa527c",
+  "weights/SMD/machine-1-1/seed42.pt": "0db58b24ffb43f6c175bb013a4af1f5e4225cf1c947006cf10c9a8679bf66ed0",
+  "weights/SMD/machine-2-1/seed1234.pt": "5f4558cd99b3e6f1fd299023931fe68126be98ff8239093c89470a159b699314",
+  "weights/SMD/machine-2-1/seed2026.pt": "54a790cec1867596a325ecee5a727fc55fa23c119cd275a073ce9325161341f5",
+  "weights/SMD/machine-2-1/seed42.pt": "8d966d53d589fccce6bf610dd306cc61312d9f1f43a4a469fe9b116666572d1d",
+  "inputs/Boiler/1.npy": "55bcffdcf3931ddc5042c693cfc539e8c7c9cfe37b139c747c600a9a60eab595",
+  "inputs/Boiler/2.npy": "8b7e8585afb50ea04e8fbe746124890445a7e9805fcfa922acc92e80f0b2a16e",
+  "inputs/Boiler/3.npy": "25cb34a37edc680c48933f7dfad89a34be547c3df0e9560dd3225e077be612c1",
+  "inputs/MSL/C-2.npy": "dca3a5cc07ec3899c2b9c6bc28a889d9872a670d08677065d39da1326c14c2b4",
+  "inputs/MSL/D-14.npy": "65400342172e5a01f36c389bd85b8bedce410965e155a10cc600c3c3834d8bc7",
+  "inputs/MSL/D-15.npy": "0c5691a3fc17b87d06eb23548931ffa589a5f4bed608b6db40ac976cd5695acd",
+  "inputs/MSL/D-16.npy": "85d98f5b6223a10d5ac1c881872cd7c6b93f288236632c282093a41dbba31490",
+  "inputs/MSL/F-4.npy": "6b9610c11604ecc64ee537533d7392b4337a0d50ef4bf9ae84783e7262fa9612",
+  "inputs/MSL/F-5.npy": "4ab308e3835547b8144acf8df136c9895ce759b30de0851fb23eca999877036e",
+  "inputs/MSL/F-7.npy": "8474d57429c8541ad5efd4635c8751e3d90fb1feeba3a4b94958cada77f90665",
+  "inputs/MSL/F-8.npy": "ebb950663e30ec91e52b6b422528bc4025563506af7fea6303eeabe5b2cd674e",
+  "inputs/MSL/M-1.npy": "58e16675dc0bada099130d02bd29279ea20c764bf3415bb5adefd626ef94dd56",
+  "inputs/MSL/M-2.npy": "1bee2419bc4b5d9a7a71e830c1af5c98837ab31640da553f8f0d3eff9e86af49",
+  "inputs/MSL/M-3.npy": "3c43c068fddbf661c6e7cbd933f8b10adcef9cd446818a160ef7c62994fb3d3a",
+  "inputs/MSL/M-4.npy": "bac52a304556631942d5e548a4ecc1cbf3aae3409aeb5c8eaaf3126b1ae83ac2",
+  "inputs/MSL/M-5.npy": "e4d8cf724bf78d94daae0dc66d5f1a3023545229e15ab9aa3877c267a41b57b5",
+  "inputs/MSL/M-6.npy": "4138b2b33f919eb0791b0d2f5337f605bcfc533b07ed91015bfbbcda1c08a612",
+  "inputs/MSL/M-7.npy": "28f065fa569a5073eca60f99dd2d3dc93b449ed61e53e543d36e43392fd27bf1",
+  "inputs/MSL/P-10.npy": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a",
+  "inputs/MSL/P-11.npy": "dad84034fd7ad1b2dd4bcbdaefc345719c2fb1b1d3a7713257c612fc995ecc44",
+  "inputs/MSL/P-14.npy": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a",
+  "inputs/MSL/P-15.npy": "2284348ac1fc998b5aa76c5bbfbeff977f36b17f9602b6654dc65552b50954ae",
+  "inputs/MSL/S-2.npy": "fb9651f2d378bfceef7d694cbe3cb7eafd36b8113241da247b98da53caefaeea",
+  "inputs/MSL/T-12.npy": "6848f4f7eec6c086862e0daf766617994935e265f2cd9bf229282609c13986bf",
+  "inputs/MSL/T-13.npy": "ebdf225ad1b21faf4c0c3013de07f1ab77cefd1329587421cfa424128b9433a6",
+  "inputs/MSL/T-4.npy": "330499f248367f9bb3eae4eadc105fa9d44bfee3913a3d4b066f9dd3c43a4156",
+  "inputs/MSL/T-5.npy": "164cc73b9f82861959f61c54828c3ac70e6ffcc005b38c84a620c125106a6041",
+  "inputs/MSL/T-8.npy": "5778979c00621904c36f09bc432b462b87623b7ebc0255dcb4829895b2359b34",
+  "inputs/MSL/T-9.npy": "4746b631cc292906c2cbc3ede7d472268f2c799bca41e13f2b0253bf016617b4",
+  "inputs/SMD/machine-1-2.npy": "a55c371bb30607b33bee7e4d278d0491b73d4ce366ec5a6def86f1f2d768a927",
+  "inputs/SMD/machine-1-3.npy": "aecb9f705dc8a2fa89413f751689e1b8f6b7b045a353af8a01e5570f8e21cba5",
+  "inputs/SMD/machine-1-4.npy": "d51bcca3ffc96e8d87f2f210d574b0a39680bade15900965f0eaf07242475355",
+  "inputs/SMD/machine-1-5.npy": "1db4c21bde1350282006a1e502d587668237ee20031360015471e2971d3c109e",
+  "inputs/SMD/machine-1-6.npy": "f64cf9c564113435b6502aa4a0949ad576a44df38a380850756f984720f9226a",
+  "inputs/SMD/machine-1-7.npy": "648e3e81320b627c5109f7d1b22b583df692e15d67c447ff3c0f7e08f4e11011",
+  "inputs/SMD/machine-1-8.npy": "ed27e39d672c56d3cb6c77fdf3c475ee933d664c6f009b0b6a9e44d225d14e13",
+  "inputs/SMD/machine-2-1/machine-2-3/seed1234.npz": "37cc126076f956a3407c47d381a9fe15e451d5d7b2ebd87333b7c1325f25ae1d",
+  "inputs/SMD/machine-2-1/machine-2-3/seed2026.npz": "094b813158c688cb022bc0255d4c08946ee8055449479f810e3360c8d0999d8e",
+  "inputs/SMD/machine-2-1/machine-2-3/seed42.npz": "ac55b084cd943f2f616b0328b7c851f7dd0697e19812fa7c2c82e0f854af8b8f",
+  "inputs/SMD/machine-2-1/machine-2-4/seed1234.npz": "1897c97ac146fe567843b97cae87fb948dace46b0b8c442caf9278eb1baf1d4e",
+  "inputs/SMD/machine-2-1/machine-2-4/seed2026.npz": "bcc68e9223fe76aba41dfcec93416f598cecd7fce6c5fe26ee9b9fe0caf31393",
+  "inputs/SMD/machine-2-1/machine-2-4/seed42.npz": "72d26d5f3bcc4df596220e9d37b0d4dfb81610fe8bd1fa035a8347c9fcb8004c",
+  "inputs/SMD/machine-2-1/machine-2-6/seed1234.npz": "97bb75080055341cd219ab3f776f4c32b34989bd5db372d04ab48537f5d4cd7d",
+  "inputs/SMD/machine-2-1/machine-2-6/seed2026.npz": "1d128b08492169a6ca8804da5c3ab0fd13a3e0f71e4fe7f09754a5ec55bc39f5",
+  "inputs/SMD/machine-2-1/machine-2-6/seed42.npz": "35a709925a95651cc7142b8e0cd0581c877f480c9f8055d6399204488693b2e9",
+  "inputs/SMD/machine-2-1/machine-2-7/seed1234.npz": "e52e63fdd1a6cfef8316cb5bf7afdcd4f4c12eb54dc2ea77dee662785e1aed13",
+  "inputs/SMD/machine-2-1/machine-2-7/seed2026.npz": "cd877ec772febd3eaba89783267e391ef6f5a8543e758097e2e01eeef23d5b23",
+  "inputs/SMD/machine-2-1/machine-2-7/seed42.npz": "4670afbc64e52ea4206b118d0105ada0c771b3816a253b3f49906dc347811585",
+  "inputs/SMD/machine-2-1/machine-2-9/seed1234.npz": "a6f6b06959137f8e396fd76b601d42b74e9ef3c1dfaa4ba90576182d39b902c3",
+  "inputs/SMD/machine-2-1/machine-2-9/seed2026.npz": "0bc3835de25bbdfaefa3b1b34c2c123f1b58b7ea99c5a47520cecba584e7aa03",
+  "inputs/SMD/machine-2-1/machine-2-9/seed42.npz": "56f273f55ac314064f2948f41154fac2c48e24ca3b36053cfb131b574523383e",
+  "inputs/SMD/machine-2-2.npy": "d758902338c71748b9e18b174fe64f827e310262b13a9eb48a783c68103b6da0",
+  "inputs/SMD/machine-2-3.npy": "3fdc56b0b6e943cbaae4ae5f99882200292d8e16b7feccf202ae6a36c1c1fada",
+  "inputs/SMD/machine-2-4.npy": "06210a957d6575797bdc739a80051200d29ae13b9a2042e92d3eecf6d2fb7010",
+  "inputs/SMD/machine-2-5.npy": "c932b559d644f62d84e610d528492e27a68bb1e0eea921630118ec5e4413ad97",
+  "inputs/SMD/machine-2-6.npy": "17f9d16a1f586990063c18f5a95156dd2cc09f2757963245664393442fc51706",
+  "inputs/SMD/machine-2-7.npy": "67d4f2a584ba986eb987ba13ec30684e1356886908636281ceb57360371e57c5",
+  "inputs/SMD/machine-2-8.npy": "65e8724d0f895f7d8378b40b8e9de449acd6c35b466b13aa335115b38cf5c456",
+  "inputs/SMD/machine-2-9.npy": "f30ecd0396a09033a0d979262a697543086b68e33e065227d2592a6abc29a565"
+ },
+ "aliases": {
+  "Frozen": "Frozen",
+  "F0": "F_UU_0",
+  "A0": "J_UU_A",
+  "S0": "J_UU_S",
+  "00": "J_UU_0"
+ },
+ "rule": "TS20 NH J_UU, H frozen top40% most stable 10%, N lowest floor20% by p then start excluding H, independent N draws, A CE1 S relu(p0-p)^2 C CE0 R relu(p-p0-0.05)^2, means weight 1 or h half anomalous only. If NH differs replay matched 00r/A0r/S0r for branch only.",
+ "analysis": "All test N-100 stride 1, any positive, no PA. TS20 first ascending PR F1 max, macro strict >, AP, ROC. Equal seeds then directed tasks. Frozen q95 all windows strict >, FPR at min 80% recall. Main 00-Frozen,00-F0,A0-00,S0-00; branch AR-A0,SR-S0,interactions vs 0R-00 and CE/half controls. No pooled datasets."
+}

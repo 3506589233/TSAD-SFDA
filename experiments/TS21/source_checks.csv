@@ -1,0 +1,6 @@
+dataset,source,channels,cut,points,train_normal,train_pos,val_normal,val_pos,events,train_events_touched,val_events_touched,event_disjoint,overlap
+Boiler,1,20,52210,72096,43076,9034,19785,1,41,40,1,True,0
+Boiler,2,20,56570,70712,54644,1826,13942,100,11,10,1,True,0
+Boiler,3,20,8179,17926,142,7937,9574,73,53,52,1,True,0
+MSL,F-5,55,3625,3922,3451,74,121,76,1,1,1,False,0
+MSL,C-1,55,1811,2264,1411,300,190,163,2,1,1,True,0
