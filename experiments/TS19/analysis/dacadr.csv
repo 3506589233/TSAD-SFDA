@@ -1,0 +1,32 @@
+source,target,protocol,available,best_f1,macro_f1,ap,auroc,note
+machine-1-1,machine-1-2,code-margin2 Best,True,0.5750839886137762,0.77250643412,0.4757634712749781,0.8592555703375918,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-1-3,code-margin2 Best,True,0.3460885841418145,0.6063132592795554,0.1847411253049815,0.774865870548949,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-1-4,code-margin2 Best,True,0.3748172070623905,0.6293018681402387,0.2256525754736459,0.7363945595527707,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-1-5,code-margin2 Best,True,0.6444442682544717,0.8161619217792007,0.5428239341073615,0.8579421790484393,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-1-6,code-margin2 Best,True,0.8284089432500098,0.8804949971989752,0.8889311530567464,0.9309148520053542,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-1-7,code-margin2 Best,True,0.7693418283263466,0.8665043858469472,0.8200210205209083,0.9088824576137348,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-1-8,code-margin2 Best,True,0.5674283095314913,0.756992241021098,0.4865940880039709,0.7960162787133439,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。
+machine-1-1,machine-2-2,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-1-1,machine-2-5,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-1-1,machine-2-8,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-1-1,machine-3-2,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-1-1,machine-3-5,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-1-1,machine-3-8,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-2,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-3,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-4,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-5,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-6,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-7,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-8,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-2-1,machine-2-9,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-1,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-10,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-11,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-2,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-4,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-5,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-6,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-7,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-8,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
+machine-3-3,machine-3-9,code-margin2 Best,False,,,,,同任务官方选轮结果缺失，按协议记 NA。
