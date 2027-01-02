@@ -1,0 +1,46 @@
+dataset,source,target,protocol,available,best_f1,macro_f1,ap,auroc,note
+SMD,machine-1-1,machine-1-2,code-margin2 Best,True,0.5750839886137762,0.77250643412,0.4757634712749781,0.8592555703375918,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-1-3,code-margin2 Best,True,0.3460885841418145,0.6063132592795554,0.1847411253049815,0.774865870548949,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-1-4,code-margin2 Best,True,0.3748172070623905,0.6293018681402387,0.2256525754736459,0.7363945595527707,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-1-5,code-margin2 Best,True,0.6444442682544717,0.8161619217792007,0.5428239341073615,0.8579421790484393,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-1-6,code-margin2 Best,True,0.8284089432500098,0.8804949971989752,0.8889311530567464,0.9309148520053542,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-1-7,code-margin2 Best,True,0.7693418283263466,0.8665043858469472,0.8200210205209083,0.9088824576137348,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-1-8,code-margin2 Best,True,0.5674283095314913,0.756992241021098,0.4865940880039709,0.7960162787133439,联合训练、使用目标真值选轮且有截尾；与 TS19 冻结源适配协议不同，仅作参照。；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-2-2,code-margin2 Best,False,NA,NA,NA,NA,同任务官方选轮结果缺失，按协议记 NA。；结果缺失记 NA；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-2-5,code-margin2 Best,False,NA,NA,NA,NA,同任务官方选轮结果缺失，按协议记 NA。；结果缺失记 NA；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-1-1,machine-2-8,code-margin2 Best,False,NA,NA,NA,NA,同任务官方选轮结果缺失，按协议记 NA。；结果缺失记 NA；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-2-1,machine-2-2,code-margin2 Best,False,NA,NA,NA,NA,同任务官方选轮结果缺失，按协议记 NA。；结果缺失记 NA；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-2-1,machine-2-5,code-margin2 Best,False,NA,NA,NA,NA,同任务官方选轮结果缺失，按协议记 NA。；结果缺失记 NA；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+SMD,machine-2-1,machine-2-8,code-margin2 Best,False,NA,NA,NA,NA,同任务官方选轮结果缺失，按协议记 NA。；结果缺失记 NA；协议差异：DACAD-R 使用联合训练、目标真值选轮且有截尾，TS20 为冻结源、目标无标签适配的本地协议，仅作参照，不能直接等同。
+Boiler,1,2,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+Boiler,1,3,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+Boiler,2,1,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+Boiler,2,3,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+Boiler,3,1,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+Boiler,3,2,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,C-1,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,C-2,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,D-14,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,D-15,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,D-16,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,F-4,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,F-7,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,F-8,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-1,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-2,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-3,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-4,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-5,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-6,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,M-7,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,P-10,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,P-11,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,P-14,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,P-15,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,S-2,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,T-12,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,T-13,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,T-4,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,T-5,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,T-8,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。
+MSL,F-5,T-9,DACAD-R (absent),False,NA,NA,NA,NA,DACAD-R 参考表仅覆盖 TS19 的 SMD 路线，本数据集无同任务官方选轮结果，NA；与 TS20 协议不同，未补造数值。

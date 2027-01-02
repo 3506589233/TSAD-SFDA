@@ -1,0 +1,1 @@
+# vendored TS17 selector dependency

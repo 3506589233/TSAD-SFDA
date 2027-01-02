@@ -1,0 +1,1795 @@
+{
+ "version": "TS20.1",
+ "parent": "0a81931ddf5446e8c25d19d581cdbb77f3e2e277",
+ "seeds": [
+  42,
+  1234,
+  2026
+ ],
+ "tasks": [
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-2",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-3",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-4",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-5",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-6",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-7",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-1-8",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-2",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-5",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "target": "machine-2-8",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-2",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-5",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "target": "machine-2-8",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "2",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "target": "3",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "1",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "target": "3",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "1",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "target": "2",
+   "extra": true,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A",
+    "J_UU_A_top",
+    "J_UU_A_stable",
+    "J_UU_A_match1",
+    "J_UU_A_match2",
+    "J_UU_A_match3",
+    "Only_A",
+    "J_UU_0_raw",
+    "J_UU_A_raw"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "C-1",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "C-2",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "D-14",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "D-15",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "D-16",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "F-4",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "F-7",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "F-8",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-1",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-2",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-3",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-4",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-5",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-6",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "M-7",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-10",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-11",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-14",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "P-15",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "S-2",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-12",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-13",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-4",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-5",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-8",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "target": "T-9",
+   "extra": false,
+   "groups": [
+    "Frozen",
+    "F_UU_0",
+    "F_UU_S",
+    "F_UU_A",
+    "F_G60_0",
+    "F_G60_S",
+    "F_G60_A",
+    "J_UU_0",
+    "J_UU_S",
+    "J_UU_A",
+    "J_G60_0",
+    "J_G60_S",
+    "J_G60_A"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "dataset": "SMD",
+   "source": "machine-1-1",
+   "channels": 38,
+   "split": "historical S1"
+  },
+  {
+   "dataset": "SMD",
+   "source": "machine-2-1",
+   "channels": 38,
+   "split": "historical S1"
+  },
+  {
+   "dataset": "Boiler",
+   "source": "1",
+   "split": [
+    0,
+    52210,
+    72096
+   ],
+   "channels": 20,
+   "window_counts": {
+    "train": {
+     "windows": 52110,
+     "normal": 43076,
+     "anomaly": 9034
+    },
+    "val": {
+     "windows": 19786,
+     "normal": 19785,
+     "anomaly": 1
+    }
+   }
+  },
+  {
+   "dataset": "Boiler",
+   "source": "2",
+   "split": [
+    0,
+    56570,
+    70712
+   ],
+   "channels": 20,
+   "window_counts": {
+    "train": {
+     "windows": 56470,
+     "normal": 54644,
+     "anomaly": 1826
+    },
+    "val": {
+     "windows": 14042,
+     "normal": 13942,
+     "anomaly": 100
+    }
+   }
+  },
+  {
+   "dataset": "Boiler",
+   "source": "3",
+   "split": [
+    0,
+    8179,
+    17926
+   ],
+   "channels": 20,
+   "window_counts": {
+    "train": {
+     "windows": 8079,
+     "normal": 142,
+     "anomaly": 7937
+    },
+    "val": {
+     "windows": 9647,
+     "normal": 9574,
+     "anomaly": 73
+    }
+   }
+  },
+  {
+   "dataset": "MSL",
+   "source": "F-5",
+   "split": [
+    0,
+    3625,
+    3922
+   ],
+   "channels": 55,
+   "window_counts": {
+    "train": {
+     "windows": 3525,
+     "normal": 3451,
+     "anomaly": 74
+    },
+    "val": {
+     "windows": 197,
+     "normal": 121,
+     "anomaly": 76
+    }
+   }
+  }
+ ],
+ "origin": {
+  "SMD/machine-1-2.txt": "f409991af7c049d3f286a8cf89dc2fa99114bea8753f6c3aea4bd24cb03eb015",
+  "SMD/machine-1-3.txt": "f3c134d45ffa7aed66587dba893111396c8c7ea3b6fa7f76895955b26b1a75ef",
+  "SMD/machine-1-4.txt": "98ade00e57eac63e8f81a506a8e848803b58590835ab2b3cf53d1f0459900bd3",
+  "SMD/machine-1-5.txt": "98b8979f21b4b68c7308f38dd093b9bff4275814578365103c692f28f60f61c5",
+  "SMD/machine-1-6.txt": "0797fe4bfd25ef13c830955cb9f2a36b4c9d5da265b8e91702408b6b048267f4",
+  "SMD/machine-1-7.txt": "785a3f542ef6ac171a3af55c534f9ca598d53fa0371010172c72e33af4588d16",
+  "SMD/machine-1-8.txt": "b8784c3b4169f8a0a2ed9f47b00070d72ed214dae0307553b8cfdb80c712d779",
+  "SMD/machine-2-2.txt": "1cb0dd0a4b8738b184c62bb07700e6800e029f7a76a715fe0ee147c603b2f2c8",
+  "SMD/machine-2-5.txt": "842588acfb9299735a785757fcadd98cc7f69b6a511d28e54e1af05c5e95137b",
+  "SMD/machine-2-8.txt": "846207955c546f0c3ea57aa7032b8e3c207ad67632a0605c8273f182059d1a72",
+  "Boiler/2.csv": "14f9c77c5cc5f2353532642064fa67a28843e73007522309d80861d3b3a46640",
+  "Boiler/3.csv": "57d0f3c228e8dc8ddcdcf18a7d142e01897cdc7db4e6ea786036fad47d045cb2",
+  "Boiler/1.csv": "5eabbc5dec321dd18abe045d69210c806d353f5501eae5468ee8272ec731c6f3",
+  "MSL_SMAP/test/C-1.npy": "ea8bf028555a09a45b5fd5003958c8500da46b12178c963186293db14e3c8aab",
+  "MSL_SMAP/test/C-2.npy": "dca3a5cc07ec3899c2b9c6bc28a889d9872a670d08677065d39da1326c14c2b4",
+  "MSL_SMAP/test/D-14.npy": "65400342172e5a01f36c389bd85b8bedce410965e155a10cc600c3c3834d8bc7",
+  "MSL_SMAP/test/D-15.npy": "0c5691a3fc17b87d06eb23548931ffa589a5f4bed608b6db40ac976cd5695acd",
+  "MSL_SMAP/test/D-16.npy": "85d98f5b6223a10d5ac1c881872cd7c6b93f288236632c282093a41dbba31490",
+  "MSL_SMAP/test/F-4.npy": "6b9610c11604ecc64ee537533d7392b4337a0d50ef4bf9ae84783e7262fa9612",
+  "MSL_SMAP/test/F-7.npy": "8474d57429c8541ad5efd4635c8751e3d90fb1feeba3a4b94958cada77f90665",
+  "MSL_SMAP/test/F-8.npy": "ebb950663e30ec91e52b6b422528bc4025563506af7fea6303eeabe5b2cd674e",
+  "MSL_SMAP/test/M-1.npy": "58e16675dc0bada099130d02bd29279ea20c764bf3415bb5adefd626ef94dd56",
+  "MSL_SMAP/test/M-2.npy": "1bee2419bc4b5d9a7a71e830c1af5c98837ab31640da553f8f0d3eff9e86af49",
+  "MSL_SMAP/test/M-3.npy": "3c43c068fddbf661c6e7cbd933f8b10adcef9cd446818a160ef7c62994fb3d3a",
+  "MSL_SMAP/test/M-4.npy": "bac52a304556631942d5e548a4ecc1cbf3aae3409aeb5c8eaaf3126b1ae83ac2",
+  "MSL_SMAP/test/M-5.npy": "e4d8cf724bf78d94daae0dc66d5f1a3023545229e15ab9aa3877c267a41b57b5",
+  "MSL_SMAP/test/M-6.npy": "4138b2b33f919eb0791b0d2f5337f605bcfc533b07ed91015bfbbcda1c08a612",
+  "MSL_SMAP/test/M-7.npy": "28f065fa569a5073eca60f99dd2d3dc93b449ed61e53e543d36e43392fd27bf1",
+  "MSL_SMAP/test/P-10.npy": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a",
+  "MSL_SMAP/test/P-11.npy": "dad84034fd7ad1b2dd4bcbdaefc345719c2fb1b1d3a7713257c612fc995ecc44",
+  "MSL_SMAP/test/P-14.npy": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a",
+  "MSL_SMAP/test/P-15.npy": "2284348ac1fc998b5aa76c5bbfbeff977f36b17f9602b6654dc65552b50954ae",
+  "MSL_SMAP/test/S-2.npy": "fb9651f2d378bfceef7d694cbe3cb7eafd36b8113241da247b98da53caefaeea",
+  "MSL_SMAP/test/T-12.npy": "6848f4f7eec6c086862e0daf766617994935e265f2cd9bf229282609c13986bf",
+  "MSL_SMAP/test/T-13.npy": "ebdf225ad1b21faf4c0c3013de07f1ab77cefd1329587421cfa424128b9433a6",
+  "MSL_SMAP/test/T-4.npy": "330499f248367f9bb3eae4eadc105fa9d44bfee3913a3d4b066f9dd3c43a4156",
+  "MSL_SMAP/test/T-5.npy": "164cc73b9f82861959f61c54828c3ac70e6ffcc005b38c84a620c125106a6041",
+  "MSL_SMAP/test/T-8.npy": "5778979c00621904c36f09bc432b462b87623b7ebc0255dcb4829895b2359b34",
+  "MSL_SMAP/test/T-9.npy": "4746b631cc292906c2cbc3ede7d472268f2c799bca41e13f2b0253bf016617b4",
+  "_raw/SASA_Boiler/1/train.csv": "3fbec337a83f9c8c510c611088b5c5872064586ac375c672101ba28164eaa1c1",
+  "_raw/SASA_Boiler/2/train.csv": "a4ff02ce343546ced399ff7261b717de29d382bc066fa376dbb09c23f54ad1b6",
+  "_raw/SASA_Boiler/3/train.csv": "f6c49cbd5c9f425acb671017908f76021bc43d5a2f4af730201cac283696f961",
+  "MSL_SMAP/test/F-5.npy": "4ab308e3835547b8144acf8df136c9895ce759b30de0851fb23eca999877036e",
+  "MSL_SMAP/labeled_anomalies.csv": "057ce2d6c8875982bf4e5404aefea14efdcbce413d80826d2b737c95b59b7539"
+ },
+ "mapping": {
+  "SMD/machine-1-2": {
+   "channels": "SMD test, original order",
+   "points": 23694,
+   "windows": 23594,
+   "shape": [
+    23694,
+    38
+   ],
+   "sha256": "a55c371bb30607b33bee7e4d278d0491b73d4ce366ec5a6def86f1f2d768a927"
+  },
+  "SMD/machine-1-3": {
+   "channels": "SMD test, original order",
+   "points": 23703,
+   "windows": 23603,
+   "shape": [
+    23703,
+    38
+   ],
+   "sha256": "aecb9f705dc8a2fa89413f751689e1b8f6b7b045a353af8a01e5570f8e21cba5"
+  },
+  "SMD/machine-1-4": {
+   "channels": "SMD test, original order",
+   "points": 23707,
+   "windows": 23607,
+   "shape": [
+    23707,
+    38
+   ],
+   "sha256": "d51bcca3ffc96e8d87f2f210d574b0a39680bade15900965f0eaf07242475355"
+  },
+  "SMD/machine-1-5": {
+   "channels": "SMD test, original order",
+   "points": 23706,
+   "windows": 23606,
+   "shape": [
+    23706,
+    38
+   ],
+   "sha256": "1db4c21bde1350282006a1e502d587668237ee20031360015471e2971d3c109e"
+  },
+  "SMD/machine-1-6": {
+   "channels": "SMD test, original order",
+   "points": 23689,
+   "windows": 23589,
+   "shape": [
+    23689,
+    38
+   ],
+   "sha256": "f64cf9c564113435b6502aa4a0949ad576a44df38a380850756f984720f9226a"
+  },
+  "SMD/machine-1-7": {
+   "channels": "SMD test, original order",
+   "points": 23697,
+   "windows": 23597,
+   "shape": [
+    23697,
+    38
+   ],
+   "sha256": "648e3e81320b627c5109f7d1b22b583df692e15d67c447ff3c0f7e08f4e11011"
+  },
+  "SMD/machine-1-8": {
+   "channels": "SMD test, original order",
+   "points": 23699,
+   "windows": 23599,
+   "shape": [
+    23699,
+    38
+   ],
+   "sha256": "ed27e39d672c56d3cb6c77fdf3c475ee933d664c6f009b0b6a9e44d225d14e13"
+  },
+  "SMD/machine-2-2": {
+   "channels": "SMD test, original order",
+   "points": 23700,
+   "windows": 23600,
+   "shape": [
+    23700,
+    38
+   ],
+   "sha256": "d758902338c71748b9e18b174fe64f827e310262b13a9eb48a783c68103b6da0"
+  },
+  "SMD/machine-2-5": {
+   "channels": "SMD test, original order",
+   "points": 23689,
+   "windows": 23589,
+   "shape": [
+    23689,
+    38
+   ],
+   "sha256": "c932b559d644f62d84e610d528492e27a68bb1e0eea921630118ec5e4413ad97"
+  },
+  "SMD/machine-2-8": {
+   "channels": "SMD test, original order",
+   "points": 23703,
+   "windows": 23603,
+   "shape": [
+    23703,
+    38
+   ],
+   "sha256": "65e8724d0f895f7d8378b40b8e9de449acd6c35b466b13aa335115b38cf5c456"
+  },
+  "Boiler/2": {
+   "id": 8,
+   "channels": [
+    "Steam Pressure_Main Header",
+    "outdoor temperature",
+    "Temperature_Concentrated Water",
+    "Operating Time_Feed water",
+    "Temperature_Exhaust Gas",
+    "Volume_Feed water_delta",
+    "Temperature_Feed water",
+    "Temperature_Tube Wall",
+    "Damper Angle",
+    "Temperature_Scale",
+    "Temperature_External",
+    "Operating Status",
+    "Operating Code",
+    "Input Status",
+    "Power Usage_Meter",
+    "Steam Pressure",
+    "Operating Time_Chemical Injection",
+    "Combustion time",
+    "Number of Ignition",
+    "Gas consumption"
+   ],
+   "time_step_not_15min": 240,
+   "unit": "CSV row, file order, no interpolation or concatenation",
+   "points": 88390,
+   "windows": 88290,
+   "shape": [
+    88390,
+    20
+   ],
+   "sha256": "8b7e8585afb50ea04e8fbe746124890445a7e9805fcfa922acc92e80f0b2a16e"
+  },
+  "Boiler/3": {
+   "id": 10,
+   "channels": [
+    "Steam Pressure_Main Header",
+    "outdoor temperature",
+    "Temperature_Concentrated Water",
+    "Operating Time_Feed water",
+    "Temperature_Exhaust Gas",
+    "Volume_Feed water_delta",
+    "Temperature_Feed water",
+    "Temperature_Tube Wall",
+    "Damper Angle",
+    "Temperature_Scale",
+    "Temperature_External",
+    "Operating Status",
+    "Operating Code",
+    "Input Status",
+    "Power Usage_Meter",
+    "Steam Pressure",
+    "Operating Time_Chemical Injection",
+    "Combustion time",
+    "Number of Ignition",
+    "Gas consumption"
+   ],
+   "time_step_not_15min": 352,
+   "unit": "CSV row, file order, no interpolation or concatenation",
+   "points": 89639,
+   "windows": 89539,
+   "shape": [
+    89639,
+    20
+   ],
+   "sha256": "25cb34a37edc680c48933f7dfad89a34be547c3df0e9560dd3225e077be612c1"
+  },
+  "Boiler/1": {
+   "id": 3,
+   "channels": [
+    "Steam Pressure_Main Header",
+    "outdoor temperature",
+    "Temperature_Concentrated Water",
+    "Operating Time_Feed water",
+    "Temperature_Exhaust Gas",
+    "Volume_Feed water_delta",
+    "Temperature_Feed water",
+    "Temperature_Tube Wall",
+    "Damper Angle",
+    "Temperature_Scale",
+    "Temperature_External",
+    "Operating Status",
+    "Operating Code",
+    "Input Status",
+    "Power Usage_Meter",
+    "Steam Pressure",
+    "Operating Time_Chemical Injection",
+    "Combustion time",
+    "Number of Ignition",
+    "Gas consumption"
+   ],
+   "time_step_not_15min": 110,
+   "unit": "CSV row, file order, no interpolation or concatenation",
+   "points": 90120,
+   "windows": 90020,
+   "shape": [
+    90120,
+    20
+   ],
+   "sha256": "55bcffdcf3931ddc5042c693cfc539e8c7c9cfe37b139c747c600a9a60eab595"
+  },
+  "MSL/C-1": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2264,
+   "windows": 2164,
+   "shape": [
+    2264,
+    55
+   ],
+   "sha256": "ea8bf028555a09a45b5fd5003958c8500da46b12178c963186293db14e3c8aab"
+  },
+  "MSL/C-2": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2051,
+   "windows": 1951,
+   "shape": [
+    2051,
+    55
+   ],
+   "sha256": "dca3a5cc07ec3899c2b9c6bc28a889d9872a670d08677065d39da1326c14c2b4"
+  },
+  "MSL/D-14": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2625,
+   "windows": 2525,
+   "shape": [
+    2625,
+    55
+   ],
+   "sha256": "65400342172e5a01f36c389bd85b8bedce410965e155a10cc600c3c3834d8bc7"
+  },
+  "MSL/D-15": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2158,
+   "windows": 2058,
+   "shape": [
+    2158,
+    55
+   ],
+   "sha256": "0c5691a3fc17b87d06eb23548931ffa589a5f4bed608b6db40ac976cd5695acd"
+  },
+  "MSL/D-16": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2191,
+   "windows": 2091,
+   "shape": [
+    2191,
+    55
+   ],
+   "sha256": "85d98f5b6223a10d5ac1c881872cd7c6b93f288236632c282093a41dbba31490"
+  },
+  "MSL/F-4": {
+   "channels": "telemetry and command context in stored order",
+   "points": 3422,
+   "windows": 3322,
+   "shape": [
+    3422,
+    55
+   ],
+   "sha256": "6b9610c11604ecc64ee537533d7392b4337a0d50ef4bf9ae84783e7262fa9612"
+  },
+  "MSL/F-7": {
+   "channels": "telemetry and command context in stored order",
+   "points": 5054,
+   "windows": 4954,
+   "shape": [
+    5054,
+    55
+   ],
+   "sha256": "8474d57429c8541ad5efd4635c8751e3d90fb1feeba3a4b94958cada77f90665"
+  },
+  "MSL/F-8": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2487,
+   "windows": 2387,
+   "shape": [
+    2487,
+    55
+   ],
+   "sha256": "ebb950663e30ec91e52b6b422528bc4025563506af7fea6303eeabe5b2cd674e"
+  },
+  "MSL/M-1": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2277,
+   "windows": 2177,
+   "shape": [
+    2277,
+    55
+   ],
+   "sha256": "58e16675dc0bada099130d02bd29279ea20c764bf3415bb5adefd626ef94dd56"
+  },
+  "MSL/M-2": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2277,
+   "windows": 2177,
+   "shape": [
+    2277,
+    55
+   ],
+   "sha256": "1bee2419bc4b5d9a7a71e830c1af5c98837ab31640da553f8f0d3eff9e86af49"
+  },
+  "MSL/M-3": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2127,
+   "windows": 2027,
+   "shape": [
+    2127,
+    55
+   ],
+   "sha256": "3c43c068fddbf661c6e7cbd933f8b10adcef9cd446818a160ef7c62994fb3d3a"
+  },
+  "MSL/M-4": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2038,
+   "windows": 1938,
+   "shape": [
+    2038,
+    55
+   ],
+   "sha256": "bac52a304556631942d5e548a4ecc1cbf3aae3409aeb5c8eaaf3126b1ae83ac2"
+  },
+  "MSL/M-5": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2303,
+   "windows": 2203,
+   "shape": [
+    2303,
+    55
+   ],
+   "sha256": "e4d8cf724bf78d94daae0dc66d5f1a3023545229e15ab9aa3877c267a41b57b5"
+  },
+  "MSL/M-6": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2049,
+   "windows": 1949,
+   "shape": [
+    2049,
+    55
+   ],
+   "sha256": "4138b2b33f919eb0791b0d2f5337f605bcfc533b07ed91015bfbbcda1c08a612"
+  },
+  "MSL/M-7": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2156,
+   "windows": 2056,
+   "shape": [
+    2156,
+    55
+   ],
+   "sha256": "28f065fa569a5073eca60f99dd2d3dc93b449ed61e53e543d36e43392fd27bf1"
+  },
+  "MSL/P-10": {
+   "channels": "telemetry and command context in stored order",
+   "points": 6100,
+   "windows": 6000,
+   "shape": [
+    6100,
+    55
+   ],
+   "sha256": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a"
+  },
+  "MSL/P-11": {
+   "channels": "telemetry and command context in stored order",
+   "points": 3535,
+   "windows": 3435,
+   "shape": [
+    3535,
+    55
+   ],
+   "sha256": "dad84034fd7ad1b2dd4bcbdaefc345719c2fb1b1d3a7713257c612fc995ecc44"
+  },
+  "MSL/P-14": {
+   "channels": "telemetry and command context in stored order",
+   "points": 6100,
+   "windows": 6000,
+   "shape": [
+    6100,
+    55
+   ],
+   "sha256": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a"
+  },
+  "MSL/P-15": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2856,
+   "windows": 2756,
+   "shape": [
+    2856,
+    55
+   ],
+   "sha256": "2284348ac1fc998b5aa76c5bbfbeff977f36b17f9602b6654dc65552b50954ae"
+  },
+  "MSL/S-2": {
+   "channels": "telemetry and command context in stored order",
+   "points": 1827,
+   "windows": 1727,
+   "shape": [
+    1827,
+    55
+   ],
+   "sha256": "fb9651f2d378bfceef7d694cbe3cb7eafd36b8113241da247b98da53caefaeea"
+  },
+  "MSL/T-12": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2430,
+   "windows": 2330,
+   "shape": [
+    2430,
+    55
+   ],
+   "sha256": "6848f4f7eec6c086862e0daf766617994935e265f2cd9bf229282609c13986bf"
+  },
+  "MSL/T-13": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2430,
+   "windows": 2330,
+   "shape": [
+    2430,
+    55
+   ],
+   "sha256": "ebdf225ad1b21faf4c0c3013de07f1ab77cefd1329587421cfa424128b9433a6"
+  },
+  "MSL/T-4": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2217,
+   "windows": 2117,
+   "shape": [
+    2217,
+    55
+   ],
+   "sha256": "330499f248367f9bb3eae4eadc105fa9d44bfee3913a3d4b066f9dd3c43a4156"
+  },
+  "MSL/T-5": {
+   "channels": "telemetry and command context in stored order",
+   "points": 2218,
+   "windows": 2118,
+   "shape": [
+    2218,
+    55
+   ],
+   "sha256": "164cc73b9f82861959f61c54828c3ac70e6ffcc005b38c84a620c125106a6041"
+  },
+  "MSL/T-8": {
+   "channels": "telemetry and command context in stored order",
+   "points": 1519,
+   "windows": 1419,
+   "shape": [
+    1519,
+    55
+   ],
+   "sha256": "5778979c00621904c36f09bc432b462b87623b7ebc0255dcb4829895b2359b34"
+  },
+  "MSL/T-9": {
+   "channels": "telemetry and command context in stored order",
+   "points": 1096,
+   "windows": 996,
+   "shape": [
+    1096,
+    55
+   ],
+   "sha256": "4746b631cc292906c2cbc3ede7d472268f2c799bca41e13f2b0253bf016617b4"
+  }
+ },
+ "inputs": {
+  "inputs/Boiler/1.npy": "55bcffdcf3931ddc5042c693cfc539e8c7c9cfe37b139c747c600a9a60eab595",
+  "inputs/Boiler/2.npy": "8b7e8585afb50ea04e8fbe746124890445a7e9805fcfa922acc92e80f0b2a16e",
+  "inputs/Boiler/3.npy": "25cb34a37edc680c48933f7dfad89a34be547c3df0e9560dd3225e077be612c1",
+  "inputs/MSL/C-1.npy": "ea8bf028555a09a45b5fd5003958c8500da46b12178c963186293db14e3c8aab",
+  "inputs/MSL/C-2.npy": "dca3a5cc07ec3899c2b9c6bc28a889d9872a670d08677065d39da1326c14c2b4",
+  "inputs/MSL/D-14.npy": "65400342172e5a01f36c389bd85b8bedce410965e155a10cc600c3c3834d8bc7",
+  "inputs/MSL/D-15.npy": "0c5691a3fc17b87d06eb23548931ffa589a5f4bed608b6db40ac976cd5695acd",
+  "inputs/MSL/D-16.npy": "85d98f5b6223a10d5ac1c881872cd7c6b93f288236632c282093a41dbba31490",
+  "inputs/MSL/F-4.npy": "6b9610c11604ecc64ee537533d7392b4337a0d50ef4bf9ae84783e7262fa9612",
+  "inputs/MSL/F-7.npy": "8474d57429c8541ad5efd4635c8751e3d90fb1feeba3a4b94958cada77f90665",
+  "inputs/MSL/F-8.npy": "ebb950663e30ec91e52b6b422528bc4025563506af7fea6303eeabe5b2cd674e",
+  "inputs/MSL/M-1.npy": "58e16675dc0bada099130d02bd29279ea20c764bf3415bb5adefd626ef94dd56",
+  "inputs/MSL/M-2.npy": "1bee2419bc4b5d9a7a71e830c1af5c98837ab31640da553f8f0d3eff9e86af49",
+  "inputs/MSL/M-3.npy": "3c43c068fddbf661c6e7cbd933f8b10adcef9cd446818a160ef7c62994fb3d3a",
+  "inputs/MSL/M-4.npy": "bac52a304556631942d5e548a4ecc1cbf3aae3409aeb5c8eaaf3126b1ae83ac2",
+  "inputs/MSL/M-5.npy": "e4d8cf724bf78d94daae0dc66d5f1a3023545229e15ab9aa3877c267a41b57b5",
+  "inputs/MSL/M-6.npy": "4138b2b33f919eb0791b0d2f5337f605bcfc533b07ed91015bfbbcda1c08a612",
+  "inputs/MSL/M-7.npy": "28f065fa569a5073eca60f99dd2d3dc93b449ed61e53e543d36e43392fd27bf1",
+  "inputs/MSL/P-10.npy": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a",
+  "inputs/MSL/P-11.npy": "dad84034fd7ad1b2dd4bcbdaefc345719c2fb1b1d3a7713257c612fc995ecc44",
+  "inputs/MSL/P-14.npy": "2a34698f41fd1a16324f26d86a9443f3c633e7554f524e53d4773b40ca83a52a",
+  "inputs/MSL/P-15.npy": "2284348ac1fc998b5aa76c5bbfbeff977f36b17f9602b6654dc65552b50954ae",
+  "inputs/MSL/S-2.npy": "fb9651f2d378bfceef7d694cbe3cb7eafd36b8113241da247b98da53caefaeea",
+  "inputs/MSL/T-12.npy": "6848f4f7eec6c086862e0daf766617994935e265f2cd9bf229282609c13986bf",
+  "inputs/MSL/T-13.npy": "ebdf225ad1b21faf4c0c3013de07f1ab77cefd1329587421cfa424128b9433a6",
+  "inputs/MSL/T-4.npy": "330499f248367f9bb3eae4eadc105fa9d44bfee3913a3d4b066f9dd3c43a4156",
+  "inputs/MSL/T-5.npy": "164cc73b9f82861959f61c54828c3ac70e6ffcc005b38c84a620c125106a6041",
+  "inputs/MSL/T-8.npy": "5778979c00621904c36f09bc432b462b87623b7ebc0255dcb4829895b2359b34",
+  "inputs/MSL/T-9.npy": "4746b631cc292906c2cbc3ede7d472268f2c799bca41e13f2b0253bf016617b4",
+  "inputs/SMD/machine-1-2.npy": "a55c371bb30607b33bee7e4d278d0491b73d4ce366ec5a6def86f1f2d768a927",
+  "inputs/SMD/machine-1-3.npy": "aecb9f705dc8a2fa89413f751689e1b8f6b7b045a353af8a01e5570f8e21cba5",
+  "inputs/SMD/machine-1-4.npy": "d51bcca3ffc96e8d87f2f210d574b0a39680bade15900965f0eaf07242475355",
+  "inputs/SMD/machine-1-5.npy": "1db4c21bde1350282006a1e502d587668237ee20031360015471e2971d3c109e",
+  "inputs/SMD/machine-1-6.npy": "f64cf9c564113435b6502aa4a0949ad576a44df38a380850756f984720f9226a",
+  "inputs/SMD/machine-1-7.npy": "648e3e81320b627c5109f7d1b22b583df692e15d67c447ff3c0f7e08f4e11011",
+  "inputs/SMD/machine-1-8.npy": "ed27e39d672c56d3cb6c77fdf3c475ee933d664c6f009b0b6a9e44d225d14e13",
+  "inputs/SMD/machine-2-2.npy": "d758902338c71748b9e18b174fe64f827e310262b13a9eb48a783c68103b6da0",
+  "inputs/SMD/machine-2-5.npy": "c932b559d644f62d84e610d528492e27a68bb1e0eea921630118ec5e4413ad97",
+  "inputs/SMD/machine-2-8.npy": "65e8724d0f895f7d8378b40b8e9de449acd6c35b466b13aa335115b38cf5c456",
+  "inputs/SMD/machine-1-1/machine-1-2/seed1234.npz": "957ae542081eb66a9ffd5af63a97f21060c8aca9113c939f3e3aa2ae3b619f51",
+  "inputs/SMD/machine-1-1/machine-1-2/seed2026.npz": "6a7d6c810e7f4445eafa42795900abe58f5d81f179a9ee347ef1fb95f9e999a8",
+  "inputs/SMD/machine-1-1/machine-1-2/seed42.npz": "dee70b9531f1a027488f0a240a28828e2a4dee89c7c7bd059a3d5c02c87a1326",
+  "inputs/SMD/machine-1-1/machine-1-3/seed1234.npz": "eba95efe75fbd558e87a3268329202c1f945838f8dd5e905ac231e42adff23c5",
+  "inputs/SMD/machine-1-1/machine-1-3/seed2026.npz": "dcff3710c5b1ba29b9a9a888a3682e5828ddf53cb88e910617373417cf95f7bd",
+  "inputs/SMD/machine-1-1/machine-1-3/seed42.npz": "4b14ffe1e8a139bf199dd645102339458a8b321b725595d3e910b01dc3112d30",
+  "inputs/SMD/machine-1-1/machine-1-4/seed1234.npz": "28e78c9adddbccb615c195f02a18b36079ae83158f30843ca1e91a0ba94ddd00",
+  "inputs/SMD/machine-1-1/machine-1-4/seed2026.npz": "eac6c933d9052008eac8e1b61f35e6c2d3393f98ffc1009cb19e42f2acd5e934",
+  "inputs/SMD/machine-1-1/machine-1-4/seed42.npz": "4eaf6451e7d99f6faaab448128ecfb92581ae38cb60ccfcac7727dfbf90531fe",
+  "inputs/SMD/machine-1-1/machine-1-5/seed1234.npz": "9e495a65d0463c2d0e6980bf45ddc9dbe74eb5f70abbef3e31dd183c9a6dd47c",
+  "inputs/SMD/machine-1-1/machine-1-5/seed2026.npz": "801f8c2fd88816eb632ec8d7c07a56f19f8d76998b6db8a9d373beaec2a53c80",
+  "inputs/SMD/machine-1-1/machine-1-5/seed42.npz": "900efc86c7853361e1b2c895a82d98d8bd066719b9906c65266a056fe360d77c",
+  "inputs/SMD/machine-1-1/machine-1-6/seed1234.npz": "87fd940ca8fbcce01850a9015ad8ff92e677afd55155302e6ef502e43d83ca4f",
+  "inputs/SMD/machine-1-1/machine-1-6/seed2026.npz": "7c5e987de28936ee82c97eeb87535f707ff74c0b0438650f562ac39525c00aa3",
+  "inputs/SMD/machine-1-1/machine-1-6/seed42.npz": "fb53004084333847721dfeb86e5c0b912662622f46f85be509e12b2113dc2b1c",
+  "inputs/SMD/machine-1-1/machine-1-7/seed1234.npz": "bd5fb250ac4ab655c8c7d8cf41bccd1470456007b5b62635361a6f3b277f48e5",
+  "inputs/SMD/machine-1-1/machine-1-7/seed2026.npz": "d509eecd5a7fae13419a121dd75cab2b700553600822ec47861421c4ddf5f250",
+  "inputs/SMD/machine-1-1/machine-1-7/seed42.npz": "e2f18529add4ce16015e535b9c7746ba9bd83a6530930406856cd35e7259fb3f",
+  "inputs/SMD/machine-1-1/machine-1-8/seed1234.npz": "207aab11d5a749b6b8aa69b75b28634aa58d5bb7d9a825818198052f3d038fb6",
+  "inputs/SMD/machine-1-1/machine-1-8/seed2026.npz": "ca5a16ef623415e61bab3ea8c2d1fb5a4d3a205d54531568a94ea600e7f62dba",
+  "inputs/SMD/machine-1-1/machine-1-8/seed42.npz": "8f1bc39f49ca76994ccd98937e95c26724d49e355ba13fba0814b7853a27d7cd",
+  "inputs/SMD/machine-1-1/machine-2-2/seed1234.npz": "6779e8002019d5390abbf743fae571e1581ff344dc0c0361d0a80a6692ac0592",
+  "inputs/SMD/machine-1-1/machine-2-2/seed2026.npz": "27e3767206f934907b4eb1774f1e7c8fc19716ad067fdd31b19f11f084419a7e",
+  "inputs/SMD/machine-1-1/machine-2-2/seed42.npz": "8511f3da507fac2999ce25deec98b3992a8471878758be4b33e0bc8bffd4f9c3",
+  "inputs/SMD/machine-1-1/machine-2-5/seed1234.npz": "2ee46d855a8f6ef5967a5928dc592049becc1284f8bf5a660556e324c4335b3b",
+  "inputs/SMD/machine-1-1/machine-2-5/seed2026.npz": "a7ea8d418c5d85866d442055c733b555c963fc01be2ce0f47a432420eb6ad28c",
+  "inputs/SMD/machine-1-1/machine-2-5/seed42.npz": "7ff322b5b6e1eabba336cb36710f60cd0b2a7c9c8275f8d92779d1a9ef1e1920",
+  "inputs/SMD/machine-1-1/machine-2-8/seed1234.npz": "41389c4fdb5fbf3d3981667332a70329278c1a6dc7600a67bc19f472354deab8",
+  "inputs/SMD/machine-1-1/machine-2-8/seed2026.npz": "f25ae9b97207a70d38b54a919c215b2371a68d0ee8ef8825d17a8defbd9b7f41",
+  "inputs/SMD/machine-1-1/machine-2-8/seed42.npz": "f1ea8e754800cfa7c78611f017ab4a0312a13419b578c28899393f960b992178",
+  "inputs/SMD/machine-2-1/machine-2-2/seed1234.npz": "804bf1efd9afa9eebd6930427e85131f1767c1790bb9313d94b292248dcd8bf8",
+  "inputs/SMD/machine-2-1/machine-2-2/seed2026.npz": "6eaa612e72c20c935e04334ed6f78f3ac91b463de90c016e58c89011ad0188be",
+  "inputs/SMD/machine-2-1/machine-2-2/seed42.npz": "58818384700ace6d77692b4d00c422813f1e4e50b43f9b2a6b21ade6b510a889",
+  "inputs/SMD/machine-2-1/machine-2-5/seed1234.npz": "23f232bf8d117c721177ce505bbbd9fe282b8aee74a593d44a874a5be6dcf88a",
+  "inputs/SMD/machine-2-1/machine-2-5/seed2026.npz": "48818431153d62efe8862b3b19d7ab10b31b2536095e91ef3232613a305da6a4",
+  "inputs/SMD/machine-2-1/machine-2-5/seed42.npz": "1bc2c84cc3454fc8dfee692f5a81e5fba97768dcb7964a3eac821da3d12d65f4",
+  "inputs/SMD/machine-2-1/machine-2-8/seed1234.npz": "369e1e2618fa1f901b0f16aecc27015d1f98deb658f1123cbad33ce7d9d6876f",
+  "inputs/SMD/machine-2-1/machine-2-8/seed2026.npz": "b5b7859c125a7e18b7f88612663caf9c723f107755fc728de8e2b61c89a1fa7a",
+  "inputs/SMD/machine-2-1/machine-2-8/seed42.npz": "be9a0df0ccabd6d2d53ab275c56c6049e01ac3c1c8a0281969a7c6a03bac291b",
+  "weights/SMD/machine-1-1/seed1234.pt": "0ba630663fd7969a24f8e17b7f925796e2e0947305f368c75e98df711e55e746",
+  "weights/SMD/machine-1-1/seed2026.pt": "3a1ae4db6edc40f2a68eaced4d3217065a2f17d2601d9a762fad4827ecfa527c",
+  "weights/SMD/machine-1-1/seed42.pt": "0db58b24ffb43f6c175bb013a4af1f5e4225cf1c947006cf10c9a8679bf66ed0",
+  "weights/SMD/machine-2-1/seed1234.pt": "5f4558cd99b3e6f1fd299023931fe68126be98ff8239093c89470a159b699314",
+  "weights/SMD/machine-2-1/seed2026.pt": "54a790cec1867596a325ecee5a727fc55fa23c119cd275a073ce9325161341f5",
+  "weights/SMD/machine-2-1/seed42.pt": "8d966d53d589fccce6bf610dd306cc61312d9f1f43a4a469fe9b116666572d1d"
+ },
+ "provenance": {
+  "SMD": "DACAD/SMD, TS19 sealed S1 weights and streams",
+  "Boiler": "SASA-pytorch 53b80ea8efd3483e113f2083363d11c11888f698, train for supervised sources, DACAD test for targets",
+  "MSL": "Telemanom via local DACAD Kaggle v1, DACAD/main/main_MSL.py F-5 to all other MSL, inclusive intervals"
+ },
+ "permissions": "Source train/validation labels only for S1. Separate target feature export. No target labels or source statistics for adaptation. Seal complete dataset before evaluation. Boiler source prefix overlaps other tasks: development only.",
+ "model": {
+  "num_inputs": {
+   "SMD": 38,
+   "Boiler": 20,
+   "MSL": 55
+  },
+  "num_classes": 2,
+  "channels": [
+   128,
+   256,
+   512
+  ],
+  "kernel_size": 7,
+  "dilation_factor": 3,
+  "stride": 1,
+  "dropout": 0.1
+ },
+ "source_training": "TS17 S1 ordinary train z-score, CE, 20 epochs Adam 1e-4 betas 0.5/0.99 wd 1e-4 batch128 keep short, source validation AP then AUROC then earliest",
+ "adaptation": "S_target winsor statistics (1/99), original values. N-100 x 100 stride1; independent encoder Adam lr1e-5 200 x128, eval, fixed head, each loss mean coefficient 1; MMD biased sigmas .25/.5/1/2; F detached S1 NH, J shared both sides. TS17 full NH Fill P10 500 steps; raw controls independent samples.",
+ "pools": "G60 smallest mean Euclidean 10NN gap>=100, TS17 tie RNG; H stable 10% inside top 40%, TS19 4x NoiseCos std .02 active channels, ties by start, 2% stratified match x3; S squared one-sided decrease, A CE1. Shared draws per branch, P independent.",
+ "emphasis": "J_UU_A",
+ "reuse": "SMD Frozen after replay; regenerate NH together per unit since historical reference windows not saved; no mixed-reference endpoints",
+ "evaluation": "PR ascending first maximum F1, macro strict >; AP and AUROC, NA single class, no PA; repeats then seeds then tasks equal; SMD7, six,1-7 and 2x3 separately, Boiler6 and by source, MSL26",
+ "streams": "TS17 PCG64 using target name and seed, suffix jitter seed+100000*numeric suffix, TS19 independent P, 50 bins. G60 ties seeded, H ties by start.",
+ "source_boundary": "Boiler admissible cut nearest 80% of SASA train without splitting anomaly event. F-5 cut 3625 mid single event, train/validation no common points.",
+ "dacad_commit": "8a2afa6fe0810c7b52a31f759e393312f28e0069",
+ "counts": {
+  "tasks": 45,
+  "units": 135,
+  "scores": 2067
+ }
+}

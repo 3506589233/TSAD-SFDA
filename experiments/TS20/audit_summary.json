@@ -1,0 +1,78 @@
+{
+  "scores": 2067,
+  "machine_rows": 663,
+  "contrast_rows": 2636,
+  "valid_contrasts": 2480,
+  "steps": 386400,
+  "zero_grad_steps": 0,
+  "units": 135,
+  "adaptations": 1932,
+  "anchor_checks": 270,
+  "max_error": 2.220446049250313e-16,
+  "plan_sha256": "f3f9e4e7ebaff2075dafaac8c7e25a4bbd6a30eb24a0b47471c33538e9ba05b3",
+  "datasets": {
+    "SMD": {
+      "seal_file": "seal_SMD.json",
+      "seal_sha256": "f999b0f040695059d927c63be9ab8a7128ff6662156a79bdaf8d6b22a7d26383",
+      "content_digest": "236817f15896535b03a06e0f9b640a2bacbf3ca9e926313b06893fe7b925c807",
+      "counts": {
+        "tasks": 13,
+        "seeds": [
+          42,
+          1234,
+          2026
+        ],
+        "units": 39,
+        "extra_tasks": 7,
+        "base_tasks": 6,
+        "score_group_rows": 675,
+        "expected_score_group_rows": 675,
+        "expected_groups_base": 13,
+        "expected_groups_extra": 21,
+        "targets": 10
+      }
+    },
+    "Boiler": {
+      "seal_file": "seal_Boiler.json",
+      "seal_sha256": "ba1f01226fee75b048c32bb2cf782b4ffeabdff17c494bc1508fad43d41246e6",
+      "content_digest": "bb4b66281bd766a63445d7d1a6a71af70befab294cc3c9cd9aa4bf3ea93e820a",
+      "counts": {
+        "tasks": 6,
+        "seeds": [
+          42,
+          1234,
+          2026
+        ],
+        "units": 18,
+        "extra_tasks": 6,
+        "base_tasks": 0,
+        "score_group_rows": 378,
+        "expected_score_group_rows": 378,
+        "expected_groups_base": 13,
+        "expected_groups_extra": 21,
+        "targets": 3
+      }
+    },
+    "MSL": {
+      "seal_file": "seal_MSL.json",
+      "seal_sha256": "00bcf2275b111e9a0a4e4b7743aa203fe04543279f21c4c8ad70ba7d2be294f8",
+      "content_digest": "d3912ba08f5a4c6d7c9f2b18150233b97d1076b272926af71fd67172f1a6b719",
+      "counts": {
+        "tasks": 26,
+        "seeds": [
+          42,
+          1234,
+          2026
+        ],
+        "units": 78,
+        "extra_tasks": 0,
+        "base_tasks": 26,
+        "score_group_rows": 1014,
+        "expected_score_group_rows": 1014,
+        "expected_groups_base": 13,
+        "expected_groups_extra": 21,
+        "targets": 26
+      }
+    }
+  }
+}

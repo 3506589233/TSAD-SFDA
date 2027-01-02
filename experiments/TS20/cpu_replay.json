@@ -1,0 +1,56 @@
+[
+ {
+  "source": "machine-1-1",
+  "target": "machine-2-2",
+  "seed": 42,
+  "probability_mae": 1.362524926662445e-06,
+  "mean_cos": 0.9999999070589061,
+  "min_cos": 0.9999988879759538,
+  "n": 32
+ },
+ {
+  "source": "machine-1-1",
+  "target": "machine-2-2",
+  "seed": 1234,
+  "probability_mae": 4.9211084842681885e-06,
+  "mean_cos": 0.9999972143450616,
+  "min_cos": 0.9999601941446363,
+  "n": 32
+ },
+ {
+  "source": "machine-1-1",
+  "target": "machine-2-2",
+  "seed": 2026,
+  "probability_mae": 1.830001565394923e-05,
+  "mean_cos": 0.9999555592897711,
+  "min_cos": 0.9985989233759434,
+  "n": 32
+ },
+ {
+  "source": "machine-2-1",
+  "target": "machine-2-2",
+  "seed": 42,
+  "probability_mae": 8.166534826159477e-06,
+  "mean_cos": 0.999999434445544,
+  "min_cos": 0.9999839542891537,
+  "n": 32
+ },
+ {
+  "source": "machine-2-1",
+  "target": "machine-2-2",
+  "seed": 1234,
+  "probability_mae": 3.8743019104003906e-07,
+  "mean_cos": 0.9999999753650708,
+  "min_cos": 0.9999998854051808,
+  "n": 32
+ },
+ {
+  "source": "machine-2-1",
+  "target": "machine-2-2",
+  "seed": 2026,
+  "probability_mae": 2.1513551473617554e-07,
+  "mean_cos": 0.9999999938849732,
+  "min_cos": 0.9999999659326888,
+  "n": 32
+ }
+]
